@@ -1440,3 +1440,70 @@ a:focus-visible, button:focus-visible {
 .thread { border-top-width: 3px; background: var(--white); }
 .theme { border-style: solid; border-color: var(--divider); opacity: 1; }
 .theme:not(.theme--mine) h4, .theme:not(.theme--mine) p { color: var(--text-light); }
+
+/* ══════════════════════════════════════════════
+   MINIMAL PASS: uniform galleries + list receipts
+══════════════════════════════════════════════ */
+/* three equal photos, caption underneath */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: .5rem 0 2.5rem;
+}
+.shot { min-width: 0; }
+.shot-img { aspect-ratio: 4 / 3; border-radius: 14px; }
+.shot-img > img { transition: transform .6s var(--ease); }
+.shot-img.zoomable:hover > img { transform: scale(1.02); }
+.shot figcaption {
+  margin-top: .6rem;
+  font-size: var(--fs-small);
+  font-weight: 500;
+  color: var(--text-mid);
+  line-height: 1.4;
+}
+.shot .ph b { font-size: .8125rem; }
+@media (max-width: 760px) {
+  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gallery .shot:first-child { grid-column: 1 / -1; }
+  .gallery .shot:first-child .shot-img { aspect-ratio: 16 / 10; }
+}
+
+/* receipts: a quiet two-column list with hairlines */
+.receipts {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 3rem;
+  row-gap: 0;
+}
+.receipt,
+.receipt--award,
+.receipt--wide,
+.receipt--full {
+  grid-column: auto;
+  background: none;
+  border: 0;
+  border-top: 1px solid var(--divider);
+  border-radius: 0;
+  box-shadow: none;
+  padding: .85rem 0;
+  gap: .15rem;
+}
+.receipt:hover { border-color: var(--divider); }
+.receipt-name { font-size: .9375rem; font-weight: 600; }
+.receipt-result { font-size: var(--fs-small); font-weight: 500; color: var(--accent); }
+.receipt-meta { font-size: .8125rem; color: var(--text-light); }
+.receipt-quote, .receipt .pivot { display: none; }
+.doc-link {
+  align-self: flex-start;
+  margin-top: .3rem;
+  font-size: .8125rem;
+  font-weight: 600;
+  color: var(--text-mid);
+  border-bottom: 1px solid var(--border-strong);
+  transition: color .2s, border-color .2s;
+}
+.doc-link:hover { color: var(--accent); border-color: var(--accent); }
+@media (max-width: 640px) { .receipts { grid-template-columns: 1fr; } }
+
+.subhead { margin: 0 0 .25rem; }
+.subhead::after { display: none; }
