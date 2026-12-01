@@ -1360,3 +1360,83 @@ a:focus-visible, button:focus-visible {
   .js .reveal { opacity: 1; transform: none; }
   .reflect-body { display: flex !important; }
 }
+
+/* ══════════════════════════════════════════════
+   CLEAN PASS: quieter surfaces, fewer outlines, more air
+══════════════════════════════════════════════ */
+.frame > section { padding-top: calc(var(--section-y) + 16px); }
+.frame > #gcsp { padding-top: 56px !important; }
+
+/* stats: one calm card style */
+.glance-stat:nth-child(even) { background: var(--surface); border-color: var(--divider); }
+.glance-stat { padding: 1.25rem; }
+
+/* mindset label: simple small caps, no stitching */
+.mtag { background: none; outline: none; padding: 0; gap: .55rem; letter-spacing: .14em; }
+.mtag b { color: var(--accent); }
+.mtag-sep { height: 1px; width: 18px; }
+.mindset-head .h2 { margin-top: .85rem; }
+
+/* the link line: thin accent rule instead of a pill */
+.connect {
+  display: block;
+  margin-top: 1.1rem;
+  padding-left: 1rem;
+  border-left: 2px solid var(--accent);
+  color: var(--text-mid);
+  font-size: 1.0625rem;
+}
+
+/* placeholders: soft, no stripes */
+.ph { background: var(--surface); gap: .3rem; }
+.ph::after {
+  content: ''; position: absolute; inset: 8px;
+  border: 1px dashed var(--border-strong); border-radius: 10px; pointer-events: none;
+}
+.ph::before { width: 22px; height: 22px; opacity: .45; }
+.ph b { font-weight: 500; font-size: .8125rem; }
+.ph code { background: none; border: 0; padding: 0; color: var(--text-light); opacity: .8; }
+
+/* tiles: no border on photos, softer caption */
+.mosaic { gap: .6rem; margin-bottom: 1.75rem; }
+.tile { border: 0; border-radius: 14px; }
+.tile:has(> img[hidden]) { border: 0; }
+.tile figcaption { font-weight: 500; padding: 2rem .9rem .75rem; background: linear-gradient(to top, rgba(20,16,14,.62), rgba(20,16,14,0)); }
+.tile--type { border: 0; }
+
+/* receipts: flat, white, hairline; no hang-tag hole */
+.subhead { margin: 2.25rem 0 .9rem; }
+.receipts { gap: .6rem; }
+.receipt {
+  background: var(--white);
+  border: 1px solid var(--divider);
+  border-radius: 12px;
+  padding: 1rem 1.15rem;
+  gap: .25rem;
+}
+.receipt::before { display: none; }
+.receipt:hover { transform: none; box-shadow: none; border-color: var(--border-strong); }
+.receipt--award { background: var(--white); border-color: var(--divider); box-shadow: inset 3px 0 0 var(--accent); }
+.receipt-name { font-size: .9688rem; }
+.receipt-result { font-weight: 500; }
+.receipt-meta { color: var(--text-light); }
+
+/* reflection toggle: lighter */
+.reflect { background: transparent; border-color: var(--divider); margin-top: 1rem; }
+.reflect summary::before { box-shadow: none; }
+
+/* featured card: a little more air */
+.featured-text { gap: 1rem; padding: 2rem; }
+.feature-list { gap: .7rem 1.5rem; }
+.role-card { background: transparent; box-shadow: none; }
+
+/* timeline: softer chips */
+.chip { font-weight: 500; padding: .35rem .75rem; border-radius: 100px; }
+.chip::before { display: none; }
+.chip--award { font-weight: 500; }
+.tl-year { padding: 1.4rem 0; }
+
+/* threads + GCSP card: calmer */
+.thread { border-top-width: 3px; background: var(--white); }
+.theme { border-style: solid; border-color: var(--divider); opacity: 1; }
+.theme:not(.theme--mine) h4, .theme:not(.theme--mine) p { color: var(--text-light); }
