@@ -48,6 +48,8 @@ Status: ✅ = file is here · ⬜ = still needed (placeholder showing)
 | `communityflow.jpg` | ✅ | Team photo, Intermountain Health hackathon (CommunityFlow AI) |
 | `wearth-model.jpg` | ✅ | Wearth × thrift stores partner model one-pager |
 | `kahlert-karl-sun.jpg` | ✅ | With Karl Sun (Lucid), Kahlert speaker series |
+| `kahlert-fireside.jpg` | ✅ | Diya hosting a fireside chat, Kahlert speaker series (Business photo pair) |
+| `kahlert-group.jpg` | ✅ | Group photo after a Kahlert speaker event (Business photo pair) |
 | `kahlert-william-barkley.jpg` | ✅ | With William Barkley (NVIDIA) |
 | `fintech-evidence.png` | ⬜ | A FinTech class paper, slide or presentation (the GCSP plan asks for this) |
 
