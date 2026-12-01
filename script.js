@@ -37,15 +37,15 @@ document.querySelectorAll('#hero .reveal').forEach(function (el, i) {
   setTimeout(function () { el.classList.add('visible'); }, 80 + i * 100);
 });
 
-/* ── PHOTOS: missing file → placeholder stays; loaded photo → zoomable ── */
+/* ── PHOTOS: missing file → placeholder stays; loaded photo → click to enlarge ── */
 document.querySelectorAll('.ph-wrap > img').forEach(function (img) {
-  var tile = img.parentElement;
+  var wrap = img.parentElement;
   function ok() {
-    if (!tile.classList.contains('tile')) return;
-    tile.classList.add('zoomable');
-    tile.setAttribute('tabindex', '0');
-    tile.setAttribute('role', 'button');
-    tile.setAttribute('aria-label', 'Enlarge: ' + (img.alt || 'photo'));
+    if (wrap.classList.contains('hero-photo-frame')) return;
+    wrap.classList.add('zoomable');
+    wrap.setAttribute('tabindex', '0');
+    wrap.setAttribute('role', 'button');
+    wrap.setAttribute('aria-label', 'Enlarge: ' + (img.alt || 'photo'));
   }
   function fail() { img.hidden = true; }
   if (img.complete) { img.naturalWidth ? ok() : fail(); }
@@ -66,7 +66,7 @@ document.querySelectorAll('.ph-wrap > img').forEach(function (img) {
     opener = tile;
     big.src = img.currentSrc || img.src;
     big.alt = img.alt;
-    var fc = tile.querySelector('figcaption');
+    var fig = tile.closest('figure'); var fc = fig && fig.querySelector(':scope > figcaption');
     cap.textContent = fc ? fc.textContent : img.alt;
     overlay.classList.add('open');
     overlay.removeAttribute('aria-hidden');
@@ -82,11 +82,11 @@ document.querySelectorAll('.ph-wrap > img').forEach(function (img) {
     opener = null;
   }
   document.addEventListener('click', function (e) {
-    var tile = e.target.closest('.tile.zoomable');
+    var tile = e.target.closest('.zoomable');
     if (tile) open(tile);
   });
   document.addEventListener('keydown', function (e) {
-    var tile = e.target.closest && e.target.closest('.tile.zoomable');
+    var tile = e.target.closest && e.target.closest('.zoomable');
     if (tile && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); open(tile); }
     if (e.key === 'Escape') close();
     if (e.key === 'Tab' && overlay.classList.contains('open')) { e.preventDefault(); closeBtn.focus(); }

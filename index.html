@@ -5,68 +5,60 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Diya Mandot · Grand Challenges Scholars Portfolio</title>
   <meta name="description" content="Grand Challenges Scholars Program final portfolio. Sustainability + Joy of Living: using AI to make sustainable fashion personal." />
-  <meta property="og:type" content="website" />
   <meta property="og:title" content="Diya Mandot · Grand Challenges Scholars Portfolio" />
   <meta property="og:description" content="Using AI to make sustainable fashion personal. The most sustainable outfit is the one already in your closet." />
   <meta property="og:image" content="images/headshot.jpg" />
-  <meta name="theme-color" content="#E5D9D3" />
   <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <script>
-    /* before paint: JS flag for reveal animations + saved theme (no flash) */
     document.documentElement.classList.add('js');
     try { var t = localStorage.getItem('theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,400;1,500;1,600&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
-  <!-- bump ?v= on both files after editing them so browsers fetch the new copy -->
-  <link rel="stylesheet" href="styles.css?v=3" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,700;1,400;1,500&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
+  <!-- bump ?v= on both files after editing them -->
+  <link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body>
   <a class="skip-link" href="#intro">Skip to content</a>
 
   <!--
-    Content rules (see CLAUDE.md):
-    · Every fact on this page comes from Diya's brief, her resume, her thesis, or her own files.
-    · Anything still missing is a visible gold <mark class="todo">. Search for class="todo".
-    · Photos live in images/ under fixed names (images/README.md). A missing file shows a labelled placeholder.
+    Same design system as diya-mandot.vercel.app.
+    Every mindset uses one template: header → feature card → two lists → photo pair → reflection.
+    Missing content: <mark class="todo">. Photos: images/README.md.
   -->
 
   <div class="frame">
 
     <!-- ── NAV ── -->
-    <nav id="navbar" aria-label="Sections">
-      <a class="logo" href="#hero" aria-label="Diya Mandot, back to top">dm.</a>
+    <nav id="navbar">
+      <a class="logo" href="#hero">dm.</a>
       <div class="nav-right">
         <ul class="nav-links" id="navLinks">
           <li><a href="#intro">Intro</a></li>
-          <li><a href="#research"><span class="nav-num">01</span>Research</a></li>
-          <li><a href="#multidisciplinary"><span class="nav-num">02</span>Multidisciplinary</a></li>
-          <li><a href="#business"><span class="nav-num">03</span>Business</a></li>
-          <li><a href="#multicultural"><span class="nav-num">04</span>Multicultural</a></li>
-          <li><a href="#service"><span class="nav-num">05</span>Service</a></li>
-          <li><a href="#closing">Closing</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#multidisciplinary">Multidisciplinary</a></li>
+          <li><a href="#business">Business</a></li>
+          <li><a href="#multicultural">Multicultural</a></li>
+          <li><a href="#service">Service</a></li>
+          <li><a href="#closing" class="nav-cta">Closing</a></li>
         </ul>
         <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
           <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
           <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
         </button>
-        <button class="hamburger" id="hamburger" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
           <span></span><span></span><span></span>
         </button>
       </div>
     </nav>
 
-    <!-- ══════════════════════════════════════
-         HERO
-    ══════════════════════════════════════ -->
+    <!-- ══════════════ HERO ══════════════ -->
     <section id="hero">
       <div class="hero-eyebrow-row">
         <span class="hero-eyebrow reveal">Grand Challenges Scholars Program · Final Portfolio · Fall 2026</span>
-        <div class="hero-pill reveal">
-          <span class="swatch-pair" aria-hidden="true"><i></i><i></i></span>Sustainability + Joy of Living
-        </div>
+        <div class="hero-available reveal"><span class="available-dot"></span>Sustainability + Joy of Living</div>
       </div>
       <div class="hero-body">
         <div class="hero-left">
@@ -74,14 +66,11 @@
             <span class="name-line name-first">Diya</span>
             <span class="name-line name-last">Mandot</span>
           </h1>
-          <p class="hero-challenge reveal">
-            <span class="eyebrow hero-challenge-label">My Grand Challenge</span>
-            Use AI to make sustainable fashion <em>personal.</em>
-          </p>
-          <p class="hero-desc body reveal"><q>The most sustainable outfit is the one already in your closet.</q> Everything below, from research to hackathons to service, feeds one capstone: Eco Stylist.</p>
+          <p class="hero-challenge reveal"><span class="section-label">My Grand Challenge</span>Use AI to make sustainable fashion <em>personal.</em></p>
+          <p class="hero-desc body reveal"><q>The most sustainable outfit is the one already in your closet.</q> Everything here, from research to hackathons to service, leads to one capstone: Eco Stylist.</p>
           <div class="hero-actions reveal">
             <a href="#research" class="btn btn-dark">See the work</a>
-            <a href="#eco" class="btn btn-outline">Eco Stylist</a>
+            <a href="#intro" class="btn btn-outline">Why this matters</a>
             <a href="https://www.linkedin.com/in/diya-mandot/" target="_blank" rel="noopener" class="btn btn-outline">LinkedIn</a>
           </div>
         </div>
@@ -90,480 +79,254 @@
             <div class="ph"><b>Headshot (required by GCSP)</b><code>headshot.jpg</code></div>
             <img src="images/headshot.jpg" alt="Diya Mandot" width="1000" height="1250" fetchpriority="high" onerror="this.hidden=true" />
           </div>
-          <div class="hero-photo-tag"><span class="pin-dot"></span>Bangalore → Salt Lake City</div>
+          <div class="hero-photo-tag"><span class="available-dot"></span>Bangalore → Salt Lake City</div>
         </div>
       </div>
       <div class="hero-stats">
-        <div class="hstat">
-          <strong><i class="hstat-dot" style="background:#7C9473"></i>Sustainability</strong>
-          <span>Theme 01</span>
-        </div>
+        <div class="hstat"><strong><i class="theme-dot" style="background:#7C9473"></i>Sustainability</strong><span>Theme one</span></div>
         <div class="hstat-divider"></div>
-        <div class="hstat">
-          <strong><i class="hstat-dot" style="background:#D9A85B"></i>Joy of Living</strong>
-          <span>Theme 02</span>
-        </div>
+        <div class="hstat"><strong><i class="theme-dot" style="background:#D9A85B"></i>Joy of Living</strong><span>Theme two</span></div>
         <div class="hstat-divider"></div>
-        <div class="hstat">
-          <strong>Eco Stylist</strong>
-          <span>Capstone + honors thesis</span>
-        </div>
+        <div class="hstat"><strong>Eco Stylist</strong><span>Capstone + honors thesis</span></div>
         <div class="hstat-divider"></div>
-        <div class="hstat">
-          <strong>Since Oct 2023</strong>
-          <span>Grand Challenges Scholar</span>
-        </div>
+        <div class="hstat"><strong>Since 2023</strong><span>Grand Challenges Scholar</span></div>
       </div>
     </section>
 
-    <!-- ══════════════════════════════════════
-         BY THE NUMBERS
-    ══════════════════════════════════════ -->
-    <section id="glance" aria-label="By the numbers">
-      <p class="eyebrow glance-eyebrow">By the numbers</p>
-      <div class="glance-inner">
-        <div class="glance-stat">
-          <span class="glance-num"><span class="sr-only">14</span><span aria-hidden="true"><span class="count" data-target="14">14</span></span></span>
-          <span class="glance-label">roles &amp; internships</span>
-        </div>
-        <div class="glance-stat">
-          <span class="glance-num"><span class="sr-only">7</span><span aria-hidden="true"><span class="count" data-target="7">7</span></span></span>
-          <span class="glance-label">hackathons &amp; challenges</span>
-        </div>
-        <div class="glance-stat">
-          <span class="glance-num"><span class="sr-only">5</span><span aria-hidden="true"><span class="count" data-target="5">5</span></span></span>
-          <span class="glance-label">top finishes</span>
-          <span class="glance-sub">two 1sts, a 2nd, Top 4, Top 5</span>
-        </div>
-        <div class="glance-stat">
-          <span class="glance-num"><span class="sr-only">10</span><span aria-hidden="true"><span class="count" data-target="10">10</span></span></span>
-          <span class="glance-label">certifications</span>
-        </div>
-        <div class="glance-stat">
-          <span class="glance-num">1<span class="glance-unit"> + </span>1</span>
-          <span class="glance-label">publication + conference talk</span>
-        </div>
-        <div class="glance-stat">
-          <span class="glance-num"><span class="sr-only">5</span><span aria-hidden="true"><span class="count" data-target="5">5</span></span></span>
-          <span class="glance-label">languages</span>
-        </div>
+    <!-- ══════════════ BY THE NUMBERS ══════════════ -->
+    <section id="glance">
+      <p class="glance-eyebrow">By the numbers</p>
+      <div class="glance-inner glance-inner--six">
+        <div class="glance-stat"><span class="glance-cat">Experience</span><span class="glance-num"><span class="count" data-target="14">14</span></span><span class="glance-label">roles &amp; internships</span></div>
+        <div class="glance-stat"><span class="glance-cat">Competitions</span><span class="glance-num"><span class="count" data-target="7">7</span></span><span class="glance-label">hackathons &amp; challenges</span></div>
+        <div class="glance-stat glance-stat--creative"><span class="glance-cat">Podium</span><span class="glance-num"><span class="count" data-target="5">5</span></span><span class="glance-label">top finishes: two 1sts, a 2nd, Top 4, Top 5</span></div>
+        <div class="glance-stat"><span class="glance-cat">Learning</span><span class="glance-num"><span class="count" data-target="10">10</span></span><span class="glance-label">certifications</span></div>
+        <div class="glance-stat"><span class="glance-cat">Research</span><span class="glance-num">1<span class="glance-unit"> + </span>1</span><span class="glance-label">publication + conference talk</span></div>
+        <div class="glance-stat glance-stat--creative"><span class="glance-cat">Culture</span><span class="glance-num"><span class="count" data-target="5">5</span></span><span class="glance-label">languages spoken</span></div>
       </div>
       <div class="glance-marquee">
         <div class="glance-marquee-track">
           <ul class="mq-group" aria-label="Where the work happened">
-            <li class="mq-pill"><img src="images/logos/goldman-sachs-gs.png" alt="" width="36" height="36" />Goldman Sachs</li>
-            <li class="mq-pill"><img src="images/logos/openai.svg" alt="" width="36" height="36" />OpenAI × U of U · 1st</li>
-            <li class="mq-pill"><span class="mq-icon">1st</span>Red Rocks AI Innovation Challenge</li>
-            <li class="mq-pill"><img src="images/logos/redo.png" alt="" width="36" height="36" />Redo</li>
-            <li class="mq-pill"><span class="mq-icon">2nd</span>Codex DevDay Utah</li>
-            <li class="mq-pill"><img src="images/logos/wgu.png" alt="" width="36" height="36" />Western Governors University</li>
-            <li class="mq-pill"><img src="images/logos/zions.png" alt="" width="36" height="36" />Zions Bancorporation</li>
-            <li class="mq-pill"><img src="images/logos/adobe.svg" alt="" width="36" height="36" />Adobe Creative Campus</li>
-            <li class="mq-pill"><img src="images/logos/courteasy.png" alt="" width="36" height="36" />CourtEasy.ai</li>
-            <li class="mq-pill"><span class="mq-icon">G</span>Goff Scholar</li>
+            <li class="mq-pill"><img src="images/logos/goldman-sachs-gs.png" alt="" width="40" height="40" />Goldman Sachs</li>
+            <li class="mq-pill"><img src="images/logos/openai.svg" alt="" width="40" height="40" style="padding:8px;background:#fff" />OpenAI × U of U · 1st</li>
+            <li class="mq-pill"><span class="mq-icon" style="font-weight:800;font-size:.8rem">1st</span>Red Rocks AI Challenge</li>
+            <li class="mq-pill"><img src="images/logos/redo.png" alt="" width="40" height="40" />Redo</li>
+            <li class="mq-pill"><span class="mq-icon" style="font-weight:800;font-size:.8rem">2nd</span>Codex DevDay Utah</li>
+            <li class="mq-pill"><img src="images/logos/wgu.png" alt="" width="40" height="40" style="padding:6px;background:#fff" />WGU</li>
+            <li class="mq-pill"><img src="images/logos/zions.png" alt="" width="40" height="40" style="padding:6px;background:#fff" />Zions Bancorporation</li>
+            <li class="mq-pill"><img src="images/logos/adobe.svg" alt="" width="40" height="40" style="padding:8px;background:#fff" />Adobe</li>
+            <li class="mq-pill"><img src="images/logos/courteasy.png" alt="" width="40" height="40" style="padding:6px;background:#fff" />CourtEasy.ai</li>
           </ul>
           <ul class="mq-group" aria-hidden="true">
-            <li class="mq-pill"><img src="images/logos/goldman-sachs-gs.png" alt="" width="36" height="36" />Goldman Sachs</li>
-            <li class="mq-pill"><img src="images/logos/openai.svg" alt="" width="36" height="36" />OpenAI × U of U · 1st</li>
-            <li class="mq-pill"><span class="mq-icon">1st</span>Red Rocks AI Innovation Challenge</li>
-            <li class="mq-pill"><img src="images/logos/redo.png" alt="" width="36" height="36" />Redo</li>
-            <li class="mq-pill"><span class="mq-icon">2nd</span>Codex DevDay Utah</li>
-            <li class="mq-pill"><img src="images/logos/wgu.png" alt="" width="36" height="36" />Western Governors University</li>
-            <li class="mq-pill"><img src="images/logos/zions.png" alt="" width="36" height="36" />Zions Bancorporation</li>
-            <li class="mq-pill"><img src="images/logos/adobe.svg" alt="" width="36" height="36" />Adobe Creative Campus</li>
-            <li class="mq-pill"><img src="images/logos/courteasy.png" alt="" width="36" height="36" />CourtEasy.ai</li>
-            <li class="mq-pill"><span class="mq-icon">G</span>Goff Scholar</li>
+            <li class="mq-pill"><img src="images/logos/goldman-sachs-gs.png" alt="" width="40" height="40" />Goldman Sachs</li>
+            <li class="mq-pill"><img src="images/logos/openai.svg" alt="" width="40" height="40" style="padding:8px;background:#fff" />OpenAI × U of U · 1st</li>
+            <li class="mq-pill"><span class="mq-icon" style="font-weight:800;font-size:.8rem">1st</span>Red Rocks AI Challenge</li>
+            <li class="mq-pill"><img src="images/logos/redo.png" alt="" width="40" height="40" />Redo</li>
+            <li class="mq-pill"><span class="mq-icon" style="font-weight:800;font-size:.8rem">2nd</span>Codex DevDay Utah</li>
+            <li class="mq-pill"><img src="images/logos/wgu.png" alt="" width="40" height="40" style="padding:6px;background:#fff" />WGU</li>
+            <li class="mq-pill"><img src="images/logos/zions.png" alt="" width="40" height="40" style="padding:6px;background:#fff" />Zions Bancorporation</li>
+            <li class="mq-pill"><img src="images/logos/adobe.svg" alt="" width="40" height="40" style="padding:8px;background:#fff" />Adobe</li>
+            <li class="mq-pill"><img src="images/logos/courteasy.png" alt="" width="40" height="40" style="padding:6px;background:#fff" />CourtEasy.ai</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- ══════════════════════════════════════
-         TIMELINE WALL
-    ══════════════════════════════════════ -->
-    <section id="timeline" aria-labelledby="timeline-title">
-      <div class="timeline-head reveal">
-        <div>
-          <p class="eyebrow">2023 → 2026</p>
-          <h2 class="h2" id="timeline-title" style="margin-top:.5rem">Three years, <em>one thread.</em></h2>
+    <!-- ══════════════ INTRODUCTION ══════════════ -->
+    <section id="intro">
+      <div class="about-layout about-layout--intro">
+        <div class="about-text">
+          <span class="section-label reveal">Introduction</span>
+          <h2 class="h2 reveal" style="margin-top:.75rem">A closet full of clothes <em>and nothing to wear.</em></h2>
+          <p class="body reveal">I'm Diya Mandot, a Computer Science student in the John and Marcia Price College of Engineering, with a second focus in Financial Technology at the Eccles School of Business and the Honors College. I graduate this fall.</p>
+          <p class="body reveal">Almost everyone has said it: I have a closet full of clothes and nothing to wear. The usual answer is to buy more, and fashion is a big source of textile waste. To me, <strong>Sustainability</strong> means helping people use what they own and buy less. <strong>Joy of Living</strong> means making getting dressed easier, more personal and more fun.</p>
+          <p class="body reveal">My mom was a textile designer and my dad works in tech. I ended up somewhere in between: someone who builds things and can't stop thinking about how they look and feel. I joined GCSP in October 2023 under Cybersecurity, and later defined my own challenge in Sustainability + Joy of Living.</p>
         </div>
-        <ul class="legend" aria-label="Legend">
-          <li><span class="swatch swatch--build"></span>Research &amp; building</li>
-          <li><span class="swatch swatch--role"></span>Jobs &amp; roles</li>
-          <li><span class="swatch swatch--award"></span>Awards</li>
+        <div class="card facts-card reveal">
+          <h3>At a glance</h3>
+          <p class="section-label">Background</p>
+          <ul class="facts-list">
+            <li><span>Major</span><span>Computer Science, Price College of Engineering</span></li>
+            <li><span>Focus</span><span>Financial Technology, Eccles School of Business</span></li>
+            <li><span>Honors</span><span>Honors College</span></li>
+            <li><span>Grew up</span><span>Bangalore · DPS Bangalore South, then Hillcrest High School, Utah (IB)</span></li>
+            <li><span>Speaks</span><span>English, Urdu, Hindi, Kannada, German</span></li>
+            <li><span>Awards</span><span>Utah Academic Merit Scholarship ($20,000) · Hansen &amp; Case Endowed Scholarship ($2,000) · Verified Influential Woman (2026)</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="partner-callout intro-callout reveal">
+        <svg class="partner-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="color:var(--accent)"><circle cx="12" cy="12" r="9"/><path d="M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18M3 12h18"/></svg>
+        <div class="partner-text">
+          <p><strong>About GCSP.</strong> In 2008 the National Academy of Engineering named 14 Grand Challenges for Engineering across four themes: Sustainability, Health, Security and Joy of Living. The program runs at 100+ universities; scholars build their degree around one challenge across five mindsets.</p>
+          <span class="partner-with">Five mindsets · 60 service hours · a check-in every semester · a final portfolio graded out of 25</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════ TIMELINE ══════════════ -->
+    <section id="timeline">
+      <div class="section-header reveal">
+        <span class="section-label">2023 → 2026</span>
+        <h2 class="h2">Three years, <em>one thread.</em></h2>
+        <ul class="legend">
+          <li><i style="background:var(--dot-build)"></i>Research &amp; building</li>
+          <li><i style="background:var(--dot-role)"></i>Jobs &amp; roles</li>
+          <li><i style="background:var(--dot-award)"></i>Awards</li>
         </ul>
       </div>
-      <div class="tl-wall">
-        <div class="tl-year reveal">
-          <p class="tl-year-label">2023<small>Freshman</small></p>
-          <ul class="tl-chips">
-            <li class="chip chip--role">Started at the U</li>
-            <li class="chip chip--role">Joined GCSP</li>
-            <li class="chip chip--role">Society of Women Engineers</li>
-            <li class="chip chip--role">Hinckley Journal Editor</li>
-            <li class="chip chip--build">UCLA Culture Wars exhibition</li>
-            <li class="chip chip--build">Solace Sanctuary</li>
-            <li class="chip chip--award">$20k Utah Academic Merit Scholarship</li>
+      <div class="timeline-grid">
+        <div class="award-group year-card reveal">
+          <h3>2023</h3><p class="section-label">Freshman</p>
+          <ul class="year-list">
+            <li>Started at the U</li><li>Joined GCSP</li><li>Society of Women Engineers</li><li>Hinckley Journal Editor</li>
+            <li class="b">UCLA Culture Wars exhibition</li><li class="b">Solace Sanctuary</li>
+            <li class="a">$20k Merit Scholarship</li>
           </ul>
         </div>
-        <div class="tl-year reveal">
-          <p class="tl-year-label">2024<small>Sophomore</small></p>
-          <ul class="tl-chips">
-            <li class="chip chip--role">Adobe Creative Cloud Consultant</li>
-            <li class="chip chip--role">VP, Kahlert Technology Initiative</li>
-            <li class="chip chip--role">CourtEasy.ai</li>
-            <li class="chip chip--role">Garje Marathi Global</li>
-            <li class="chip chip--role">Resident Advisor</li>
-            <li class="chip chip--build">BioGraphRAG</li>
-            <li class="chip chip--build">Summer of Code</li>
-            <li class="chip chip--build">TECHNOVATION Girls</li>
-            <li class="chip chip--award">8 Adobe certifications</li>
+        <div class="award-group year-card reveal">
+          <h3>2024</h3><p class="section-label">Sophomore</p>
+          <ul class="year-list">
+            <li>Adobe CC Consultant</li><li>VP, Kahlert Tech Initiative</li><li>CourtEasy.ai</li><li>Garje Marathi Global</li><li>Resident Advisor</li>
+            <li class="b">BioGraphRAG</li><li class="b">Summer of Code</li><li class="b">TECHNOVATION Girls</li>
+            <li class="a">8 Adobe certifications</li>
           </ul>
         </div>
-        <div class="tl-year reveal">
-          <p class="tl-year-label">2025<small>Junior</small></p>
-          <ul class="tl-chips">
-            <li class="chip chip--role">WGU ML/AI Intern</li>
-            <li class="chip chip--role">WGU Software Engineering Intern</li>
-            <li class="chip chip--role">Zions Bank IT Intern</li>
-            <li class="chip chip--role">Goff Scholar</li>
-            <li class="chip chip--role">CacheAI</li>
-            <li class="chip chip--role">Outlier</li>
-            <li class="chip chip--role">Student AI Symposium Co-Chair</li>
-            <li class="chip chip--build">U of U ML research</li>
-            <li class="chip chip--build">BioGraphRAG published</li>
-            <li class="chip chip--build">Cache simulator</li>
-            <li class="chip chip--award">Columbia+ OpenAI certification</li>
+        <div class="award-group year-card reveal">
+          <h3>2025</h3><p class="section-label">Junior</p>
+          <ul class="year-list">
+            <li>WGU ML/AI + SWE</li><li>Zions Bank IT</li><li>Goff Scholar</li><li>CacheAI</li><li>Outlier</li><li>AI Symposium Co-Chair</li>
+            <li class="b">U of U ML research</li><li class="b">BioGraphRAG published</li><li class="b">Cache simulator</li>
           </ul>
         </div>
-        <div class="tl-year reveal">
-          <p class="tl-year-label">2026<small>Senior</small></p>
-          <ul class="tl-chips">
-            <li class="chip chip--build">Eco Stylist capstone + thesis</li>
-            <li class="chip chip--build">Utah AI Convergence talk</li>
-            <li class="chip chip--build">SPUR research</li>
-            <li class="chip chip--role">Goldman Sachs</li>
-            <li class="chip chip--role">Redo</li>
-            <li class="chip chip--award">Red Rocks · 1st</li>
-            <li class="chip chip--award">OpenAI × U of U · 1st</li>
-            <li class="chip chip--award">Codex DevDay · 2nd</li>
-            <li class="chip chip--award">Minds &amp; Machines · Top 4</li>
-            <li class="chip chip--award">Intermountain · Top 5</li>
-            <li class="chip chip--award">Hansen &amp; Case Scholarship</li>
-            <li class="chip chip--award">Kahlert Impact Prize</li>
-            <li class="chip chip--award">Verified Influential Woman</li>
+        <div class="award-group year-card reveal">
+          <h3>2026</h3><p class="section-label">Senior</p>
+          <ul class="year-list">
+            <li class="b">Eco Stylist capstone</li><li class="b">AI Convergence talk</li><li>Goldman Sachs</li><li>Redo</li>
+            <li class="a">Red Rocks · 1st</li><li class="a">OpenAI × U of U · 1st</li><li class="a">Codex DevDay · 2nd</li><li class="a">Minds &amp; Machines · Top 4</li><li class="a">Intermountain · Top 5</li><li class="a">Hansen &amp; Case Scholarship</li>
           </ul>
         </div>
       </div>
     </section>
 
-    <!-- ══════════════════════════════════════
-         INTRODUCTION
-    ══════════════════════════════════════ -->
-    <section id="intro" aria-labelledby="intro-title">
-      <div class="intro-layout">
-        <div class="intro-text">
-          <span class="mtag reveal"><b>Introduction</b><span class="mtag-sep"></span>Who I am</span>
-          <h2 class="h2 reveal" id="intro-title">A closet full of clothes <em>and nothing to wear.</em></h2>
-          <p class="body reveal">I'm Diya Mandot, a <strong>Computer Science</strong> student in the John and Marcia Price College of Engineering with a second focus in <strong>Financial Technology</strong> at the Eccles School of Business, in the <strong>Honors College</strong>, graduating this fall. I grew up in Bangalore and finished high school at Hillcrest in Utah with the IB diploma.</p>
-          <p class="body reveal">Almost everyone has said it: <em>I have a closet full of clothes and nothing to wear.</em> The usual answer is to buy more, and fashion is a big source of textile waste. To me, <strong>Sustainability</strong> means helping people use what they own and buy less. <strong>Joy of Living</strong> means making getting dressed easier, more personal and more fun. My challenge sits where the two meet.</p>
-          <p class="body reveal">My mom was a textile designer and my dad works in tech. I ended up somewhere in between: someone who builds things and can't stop thinking about how they look and feel.</p>
-          <p class="body reveal">I joined GCSP in October 2023 under Cybersecurity and later moved to Sustainability + Joy of Living, with a challenge I defined myself, which the program allows.</p>
+    <!-- ══════════════ 01 · RESEARCH ══════════════ -->
+    <section id="research">
+      <div class="section-header reveal">
+        <span class="section-label"><span class="num">01</span> · Talent / Research</span>
+        <h2 class="h2">Retrieval first, <em>recommendation second.</em></h2>
+        <p class="body">My research is AI that answers from real data instead of guessing. Eco Stylist points that idea at a closet: it retrieves what you already own before it suggests anything new.</p>
+      </div>
 
-          <details class="reflect bio-toggle reveal">
-            <summary>Full bio<span class="reflect-hint">for programs and employers</span></summary>
-            <div class="reflect-body">
-              <p>I am a Computer Science student in the John and Marcia Price College of Engineering at the University of Utah, graduating in Fall 2026, with a second focus in Financial Technology through the David Eccles School of Business and the Honors College. As a Grand Challenges Scholar, I work within the Sustainability and Joy of Living themes through my own challenge: using AI to make sustainable fashion personal.</p>
-              <p>My capstone and honors thesis, Eco Stylist, is an AI wardrobe app that builds outfits from clothes people already own. It uses vector search to find similar pieces in a user's closet before they shop, and it lets people borrow clothes instead of buying them. My research background is in retrieval-augmented generation (RAG). I worked as an ML &amp; AI Research Assistant at the U, helped build BioGraphRAG (published on Nebula Graph), and presented rare-disease RAG research at the Utah AI Convergence conference.</p>
-              <p>I have interned as a Summer Analyst at Goldman Sachs, as an ML/AI intern at Western Governors University, and as an IT intern at Zions Bank, and I consulted for local organizations as a Goff Scholar. I have won first place at the Red Rocks AI Innovation Challenge and at an OpenAI x University of Utah hackathon. Outside of tech, I am a Resident Advisor, a member of the Society of Women Engineers, and a painter whose work was exhibited at UCLA. I grew up in Bangalore and speak several languages.</p>
+      <div class="projects-grid mindset-lists">
+        <div class="project-card project-featured reveal">
+          <div class="project-featured-text">
+            <div class="project-header">
+              <div class="project-tags-row"><span class="ptag">Capstone · CS 4500</span><span class="ptag ptag--award">Honors Thesis</span></div>
+              <span class="project-year">Spring–Fall 2026</span>
             </div>
-          </details>
+            <h3>Eco <em>Stylist</em></h3>
+            <p>An AI wardrobe app that styles you from clothes you already own. Scan your closet, get daily outfits, check Anti-Shop before buying, and borrow from friends. I was the team's AI Engineer; my thesis asks whether a polished interface makes people miss the AI's mistakes.</p>
+            <div class="project-stats">
+              <div class="pstat"><strong>25</strong><span>users tested</span></div>
+              <div class="pstat"><strong>9/10</strong><span>usability</span></div>
+              <div class="pstat"><strong>21/25</strong><span>would use again</span></div>
+            </div>
+            <div class="project-tech-row"><span>Expo + TypeScript</span><span>FastAPI</span><span>PostgreSQL</span><span>Pinecone</span><span>Supabase</span><span>Cloudinary</span></div>
+            <div class="project-links">
+              <a href="images/eco-poster.jpg" target="_blank" rel="noopener" class="hack-link">Poster →</a>
+              <a href="images/eco-architecture.png" target="_blank" rel="noopener" class="hack-link">Architecture →</a>
+            </div>
+          </div>
+          <div class="project-featured-art ph-wrap">
+            <div class="ph"><b>Eco Stylist poster</b><code>eco-poster.jpg</code></div>
+            <img src="images/eco-poster.jpg" alt="Eco Stylist capstone poster: Shop your own closet" loading="lazy" onerror="this.hidden=true" />
+          </div>
         </div>
+      </div>
 
-        <aside class="care-label reveal" aria-label="About me, as a clothing care label">
-          <p class="care-title">Diya Mandot</p>
-          <p class="eyebrow">Contents &amp; care</p>
-          <ul class="care-list">
-            <li><span>Major</span><span>Computer Science · Price College of Engineering</span></li>
-            <li><span>Focus</span><span>Financial Technology · Eccles School of Business</span></li>
-            <li><span>Honors</span><span>Honors College</span></li>
-            <li><span>Made in</span><span>Bangalore · DPS Bangalore South → Hillcrest High School, Utah (IB)</span></li>
-            <li><span>Speaks</span><span>English, Urdu, Hindi, Kannada, German</span></li>
-            <li><span>Scholarships</span><span>Utah Academic Merit ($20,000) · Charles Hansen &amp; Terri Case Endowed ($2,000)</span></li>
-            <li><span>Recognized</span><span>Verified Influential Woman · Jan 2026</span></li>
-            <li><span>Graduates</span><span>Fall 2026</span></li>
+      <div class="awards-grid mindset-lists">
+        <div class="award-group reveal">
+          <h3 class="award-group-title">Research &amp; builds</h3>
+          <ul class="award-list">
+            <li class="award"><span class="award-badge">2nd</span><div class="award-body"><div class="award-head"><span class="award-name">Fashionistas · AI stylist agent</span><span class="award-meta">Codex DevDay Utah</span></div><p class="award-desc">Plans an outfit from your closet, the weather and the occasion. Built in under 24 hours.</p></div></li>
+            <li class="award"><span class="award-badge award-badge--year">'24</span><div class="award-body"><div class="award-head"><span class="award-name">BioGraphRAG</span><span class="award-meta">Published Jul 2025</span></div><p class="award-desc">Biomedical knowledge graphs + LLMs via GraphRAG, on Nebula Graph.</p></div></li>
+            <li class="award"><span class="award-badge award-badge--year">'26</span><div class="award-body"><div class="award-head"><span class="award-name">Rare-disease RAG</span><span class="award-meta">Utah AI Convergence</span></div><p class="award-desc">Conference talk on Sanfilippo syndrome research.</p></div></li>
+            <li class="award"><span class="award-badge award-badge--year">'24</span><div class="award-body"><div class="award-head"><span class="award-name">Summer of Code</span></div><p class="award-desc">Knowledge graphs + RAG for medical question answering.</p></div></li>
+            <li class="award"><span class="award-badge award-badge--year">'25</span><div class="award-body"><div class="award-head"><span class="award-name">Cache Cost Calculator</span></div><p class="award-desc">A cache simulator in Java.</p></div></li>
           </ul>
-          <div class="care-symbols" aria-hidden="true">
-            <!-- wash 30, do not bleach, tumble dry low, iron low: the usual tag row -->
-            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M3 9h26l-3 17H6z"/><path d="M3 9c3 3 5 3 6.5 0 1.5 3 3.5 3 6.5 0 1.5 3 3.5 3 6.5 0 1.5 3 3.5 3 6.5 0" opacity=".5"/><text x="16" y="22" font-size="8" text-anchor="middle" fill="currentColor" stroke="none" font-family="Inter, sans-serif" font-weight="600">30</text></svg>
-            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M16 5 29 27H3z"/><path d="M8 10l16 16M24 10 8 26" opacity=".7"/></svg>
-            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="4" width="24" height="24" rx="2"/><circle cx="16" cy="16" r="8"/><circle cx="16" cy="16" r="1.2" fill="currentColor"/></svg>
-            <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M4 24h24v-3c0-6-4-10-10-10H10l-2 4v9"/><circle cx="16" cy="19" r="1.2" fill="currentColor"/></svg>
-          </div>
-          <p class="care-note">Re-wear often. Borrow before you buy.</p>
-        </aside>
-      </div>
-    </section>
-
-    <!-- ══════════════════════════════════════
-         ABOUT GCSP (for readers outside the program)
-    ══════════════════════════════════════ -->
-    <section id="gcsp" aria-labelledby="gcsp-title" style="padding-top:48px">
-      <div class="card gcsp-card reveal">
-        <div>
-          <p class="eyebrow">About the program</p>
-          <h3 id="gcsp-title">The Grand Challenges Scholars Program</h3>
-          <p class="body">In 2008 the National Academy of Engineering named 14 Grand Challenges for Engineering, grouped into four themes. GCSP is endorsed by the NAE and runs at more than 100 universities; at the U it runs through the Price College of Engineering. Scholars build their degree around one challenge across five mindsets, and can define their own challenge. I did.</p>
-          <div class="gcsp-facts tag-row">
-            <span>5 mindsets</span><span>60 service hours</span><span>Check-in every semester</span><span>Portfolio graded /25</span>
-          </div>
         </div>
-        <div class="themes" role="list">
-          <div class="theme theme--mine" role="listitem"><h4>Sustainability</h4><p>Solar energy · fusion · carbon capture · nitrogen cycle · clean water</p></div>
-          <div class="theme theme--mine" role="listitem"><h4>Joy of Living</h4><p>Virtual reality · personalized learning · tools for scientific discovery</p></div>
-          <div class="theme" role="listitem"><h4>Health</h4><p>Health informatics · better medicines · reverse-engineering the brain</p></div>
-          <div class="theme" role="listitem"><h4>Security</h4><p>Nuclear terror · cybersecurity · urban infrastructure</p></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ══════════════════════════════════════
-         MINDSET 01 · TALENT / RESEARCH
-    ══════════════════════════════════════ -->
-    <section id="research" aria-labelledby="research-title">
-      <div class="mindset-head">
-        <span class="mtag reveal"><b>Mindset 01</b><span class="mtag-sep"></span>Talent / Research</span>
-        <h2 class="h2 reveal" id="research-title">Retrieval first, <em>recommendation second.</em></h2>
-        <p class="connect reveal">My research is AI that answers from real data instead of guessing. Eco Stylist points that idea at a closet: it retrieves what you own before it suggests anything new.</p>
-      </div>
-
-      <!-- the centerpiece: the one dark card on the page -->
-      <article class="featured reveal" id="eco" aria-labelledby="eco-title">
-        <div class="featured-text">
-          <div class="featured-top">
-            <div class="tag-row"><span>Capstone · CS 4500</span><span class="tag--award">Honors thesis</span></div>
-            <span class="featured-year">Spring–Fall 2026</span>
-          </div>
-          <h3 id="eco-title">Eco <em>Stylist</em></h3>
-          <p>An AI wardrobe app that works from the clothes you <strong>already own</strong> instead of recommending new purchases. Built by a four-person team; my thesis asks whether a polished interface makes people miss the AI's mistakes.</p>
-          <ul class="feature-list">
-            <li><b>Digital closet</b>Add clothes by camera scan or by hand</li>
-            <li><b>Daily outfits</b>Built only from items you own, with saves and feedback</li>
-            <li><b>Anti-Shop</b>Upload what you're about to buy; vector search finds what you already have</li>
-            <li><b>Borrow, don't buy</b>Listings and borrow requests between users</li>
-            <li><b>Impact &amp; insights</b>What you wear, and what you avoided buying</li>
-            <li><b>Community</b>Posts, leaderboard and streaks</li>
+        <div class="award-group reveal">
+          <h3 class="award-group-title">Research &amp; engineering roles</h3>
+          <ul class="award-list">
+            <li class="award"><span class="award-badge award-badge--year">'26</span><div class="award-body"><div class="award-head"><span class="award-name">Summer Analyst · Goldman Sachs</span><span class="award-meta">Jun–Aug 2026</span></div><p class="award-desc">Tax Engineering: RFC Automation, full-stack React/Java with Spring Boot Batch.</p></div></li>
+            <li class="award"><span class="award-badge award-badge--year">'25</span><div class="award-body"><div class="award-head"><span class="award-name">ML/AI Intern · WGU</span><span class="award-meta">Aug 2025–Mar 2026</span></div><p class="award-desc">Databricks RAG evaluation framework, 40+ trace evaluations. Earlier: Associate SWE Intern.</p></div></li>
+            <li class="award"><span class="award-badge award-badge--year">'25</span><div class="award-body"><div class="award-head"><span class="award-name">ML &amp; AI Research Assistant</span><span class="award-meta">University of Utah</span></div><p class="award-desc">RAG chatbot over structured data, May–Aug 2025.</p></div></li>
+            <li class="award"><span class="award-badge award-badge--year">'24</span><div class="award-body"><div class="award-head"><span class="award-name">ML/AI Intern · CourtEasy.ai</span><span class="award-meta">Nov 2024–Jul 2025</span></div><p class="award-desc">Plus Garje Marathi Global (project intern) and Outlier (LLM trainer).</p></div></li>
           </ul>
-          <div class="ladder" aria-label="When an outfit is missing a piece, the app looks in this order">
-            <span class="ladder-label">Missing a piece? It looks in this order</span>
-            <span>Your closet</span><span class="arrow">→</span><span>Borrow</span><span class="arrow">→</span><span>Pre-loved</span><span class="arrow">→</span><s>Buy new</s>
-          </div>
-          <div class="pstats">
-            <div class="pstat"><strong>25</strong><span>users tested</span></div>
-            <div class="pstat"><strong>9/10</strong><span>avg usability</span></div>
-            <div class="pstat"><strong>21/25</strong><span>would use it again</span></div>
-            <div class="pstat"><strong>20+ hrs</strong><span>of testing</span></div>
-          </div>
-          <p class="featured-source">User study results from the team's CS 4500 poster, Fall 2026.</p>
         </div>
-        <figure class="featured-art ph-wrap">
-          <div class="ph"><b>Eco Stylist poster</b><code>eco-poster.jpg</code></div>
-          <img src="images/eco-poster.jpg" alt="Eco Stylist capstone poster: Shop your own closet, an AI stylist for the clothes you already own" loading="lazy" onerror="this.hidden=true" />
-        </figure>
-      </article>
-
-      <div class="card role-card reveal">
-        <p><strong>My role · AI Engineer.</strong> I built both AI digitization pipelines (closet scanner and AI field suggestions), the outfit generator, stylist chat, taste learning and the Impact tab, plus the typography system. Stack: Expo + TypeScript, FastAPI, PostgreSQL, Pinecone, FashionCLIP, Supabase Auth, Cloudinary. About 400 client and 200 server commits, Mar–Nov 2026. Team: Diya Mandot, Rishabh Saini, Lexia Ramirez, Joel Rodriguez. Thesis mentor: John De St Germain.</p>
-        <div class="tag-row"><span class="tag--award">13 of 16 testers: "AI felt forced"</span><span>→ closet-first redesign</span></div>
       </div>
 
-      <div class="gallery reveal">
-        <figure class="shot">
-          <div class="shot-img tile ph-wrap">
-            <div class="ph"><b>Eco Stylist closet screen</b><code>eco-closet.jpg</code></div>
-            <img src="images/eco-closet.jpg" alt="Eco Stylist My Closet screen: a grid of the user's own garments" loading="lazy" style="object-position:left top" onerror="this.hidden=true" />
-          </div>
-          <figcaption>Digital closet</figcaption>
-        </figure>
-        <figure class="shot">
-          <div class="shot-img tile ph-wrap">
-            <div class="ph"><b>Wardrobe insights screen</b><code>eco-insights.jpg</code></div>
-            <img src="images/eco-insights.jpg" alt="Closet Explorer insights screen" loading="lazy" onerror="this.hidden=true" />
-          </div>
-          <figcaption>Wardrobe insights</figcaption>
-        </figure>
-        <figure class="shot">
-          <div class="shot-img tile ph-wrap">
-            <div class="ph"><b>Fashionistas at Codex DevDay</b><code>devday-team.jpg</code></div>
-            <img src="images/devday-team.jpg" alt="Participants at Codex DevDay Utah" loading="lazy" onerror="this.hidden=true" />
-          </div>
-          <figcaption>Codex DevDay Utah · 2nd place</figcaption>
-        </figure>
+      <div class="photo-pair">
+        <figure class="reveal"><div class="ph-wrap"><div class="ph"><b>Eco Stylist closet screen</b><code>eco-closet.jpg</code></div><img src="images/eco-closet.jpg" alt="Eco Stylist My Closet screen" loading="lazy" onerror="this.hidden=true" /></div><figcaption>Eco Stylist · the digital closet</figcaption></figure>
+        <figure class="reveal"><div class="ph-wrap"><div class="ph"><b>Codex DevDay team</b><code>devday-team.jpg</code></div><img src="images/devday-team.jpg" alt="Participants at Codex DevDay Utah" loading="lazy" onerror="this.hidden=true" /></div><figcaption>Codex DevDay Utah · Fashionistas, 2nd place</figcaption></figure>
       </div>
-
-      <h3 class="subhead eyebrow">Receipts</h3>
-      <ul class="receipts">
-        <li class="receipt receipt--wide receipt--award reveal">
-          <span class="receipt-name">Fashionistas · AI stylist agent</span>
-          <span class="receipt-result">2nd place, Agents in Action · Codex DevDay Utah</span>
-          <span class="receipt-meta">OpenAI-sponsored · built in under 24 hours with Rishabh Saini, Benjamin Belnap and Karthik Koralla</span>
-          <span class="receipt-quote">“Dinner Friday, might rain, I don't want to buy anything new.” → an outfit from what you own.</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">Rare-disease RAG (Sanfilippo)</span>
-          <span class="receipt-result">Talk · Utah AI Convergence</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">BioGraphRAG</span>
-          <span class="receipt-result">Published on Nebula Graph · Jul 2025</span>
-          <span class="receipt-meta">GraphRAG over biomedical knowledge graphs · Mar–Dec 2024</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">SPUR · Responsible AI &amp; HCI</span>
-          <span class="receipt-result">National fellowship · 2026</span>
-          <span class="receipt-meta">LLM pipelines on 600+ FDA comments · mentored by Dr. Pandey &amp; Dr. Yeo</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">Summer of Code</span>
-          <span class="receipt-result">Knowledge graphs + RAG for medical QA · 2024</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">ML &amp; AI Research Assistant</span>
-          <span class="receipt-result">University of Utah · May–Aug 2025</span>
-          <span class="receipt-meta">RAG chatbot over structured data</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">Summer Analyst · Goldman Sachs</span>
-          <span class="receipt-result">Tax Engineering · Jun–Aug 2026</span>
-          <span class="receipt-meta">RFC Automation · React / Java, Spring Boot Batch</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">ML/AI Intern · WGU</span>
-          <span class="receipt-result">Aug 2025–Mar 2026</span>
-          <span class="receipt-meta">Databricks RAG evaluation · MLflow · 40+ trace evaluations</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">ML/AI Intern · CourtEasy.ai</span>
-          <span class="receipt-result">Nov 2024–Jul 2025</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">Associate SWE Intern · WGU</span>
-          <span class="receipt-result">Feb–Aug 2025</span>
-          <span class="receipt-meta">Angular, SQL, Salesforce</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">Project Intern · Garje Marathi Global</span>
-          <span class="receipt-result">Jun 2024–Feb 2025</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">LLM AI Trainer · Outlier</span>
-          <span class="receipt-result">Jan–May 2025</span>
-        </li>
-        <li class="receipt receipt--wide reveal">
-          <span class="receipt-name">Cache Cost Calculator</span>
-          <span class="receipt-result">Java cache simulator · Jan 2025</span>
-        </li>
-      </ul>
 
       <details class="reflect reveal">
-        <summary>Reflection<span class="reflect-hint">What I learned · how it connects</span></summary>
+        <summary>Reflection<span>What I learned, and how it connects</span></summary>
         <div class="reflect-body">
-          <p>My research is retrieval-augmented generation: AI that answers from real data instead of guessing. From BioGraphRAG and rare-disease work to RAG evaluation at WGU, the same lesson repeated: a model is only as good as what it retrieves. Eco Stylist uses that idea on a closet. Each item becomes a vector, so the app retrieves what you own before it suggests anything new. <strong>Retrieval first, recommendation second. That is how clothes stay in use.</strong></p>
-          <p>Building it taught me where AI belongs. In our formative study, 13 of 16 users said AI felt forced into places that didn't need it, so we moved from AI-first to closet-first. The best protection against trusting AI too much turned out to be structural, not visual: the AI fills only fields you haven't touched, leaves a field blank rather than guess, and always lets you fall back to your own photo. My honors thesis turns that into a research question: does a polished interface make people miss the AI's mistakes?</p>
+          <p>My research is retrieval-augmented generation: AI that answers from real data instead of guessing. From BioGraphRAG and rare-disease work to RAG evaluation at WGU, the lesson kept repeating: a model is only as good as what it retrieves. Eco Stylist uses that idea on a closet. Each item becomes a vector, so the app retrieves what you own before it suggests anything new. <strong>Retrieval first, recommendation second. That is how clothes stay in use.</strong></p>
+          <p>Building it taught me where AI belongs. In our formative study, 13 of 16 users said AI felt forced into places that didn't need it, so we moved from AI-first to closet-first. The best protection against over-trusting AI turned out to be structural: the AI fills only fields you haven't touched, leaves a field blank rather than guess, and always lets you fall back to your own photo. My honors thesis, mentored by John De St Germain, turns that into a research question.</p>
         </div>
       </details>
     </section>
 
-    <!-- ══════════════════════════════════════
-         MINDSET 02 · MULTIDISCIPLINARY
-    ══════════════════════════════════════ -->
-    <section id="multidisciplinary" aria-labelledby="multi-title">
-      <div class="mindset-head">
-        <span class="mtag reveal"><b>Mindset 02</b><span class="mtag-sep"></span>Multidisciplinary</span>
-        <h2 class="h2 reveal" id="multi-title">If it doesn't feel good, <em>nobody opens it twice.</em></h2>
-        <p class="connect reveal">Sustainable fashion is a behavior problem. Consulting, design and accessibility work taught me to build for how people actually behave.</p>
+    <!-- ══════════════ 02 · MULTIDISCIPLINARY ══════════════ -->
+    <section id="multidisciplinary">
+      <div class="section-header reveal">
+        <span class="section-label"><span class="num">02</span> · Multidisciplinary</span>
+        <h2 class="h2">If it doesn't feel good, <em>nobody opens it twice.</em></h2>
+        <p class="body">Sustainable fashion is a behavior problem. Consulting, design and accessibility work taught me to build for how people actually behave.</p>
       </div>
 
-      <div class="gallery reveal">
-        <figure class="shot">
-          <div class="shot-img tile ph-wrap">
-            <div class="ph"><b>Pebble team</b><code>pebble.jpg</code></div>
-            <img src="images/pebble.jpg" alt="Diya with teammates holding Minds and Machines hackathon certificates" loading="lazy" onerror="this.hidden=true" />
-          </div>
-          <figcaption>Pebble · Top 4 of ~40 teams</figcaption>
-        </figure>
-        <figure class="shot">
-          <div class="shot-img tile ph-wrap">
-            <div class="ph"><b>Adobe Creative Campus</b><code>adobe.jpg</code></div>
-            <img src="images/adobe.jpg" alt="Diya at the Adobe Creative Commons" loading="lazy" style="object-position:center 30%" onerror="this.hidden=true" />
-          </div>
-          <figcaption>Adobe Creative Cloud Consultant</figcaption>
-        </figure>
-        <figure class="shot">
-          <div class="shot-img tile ph-wrap">
-            <div class="ph"><b>My paintings</b><code>paintings.jpg</code></div>
-            <img src="images/paintings.jpg" alt="Two of Diya's acrylic portraits on a wall" loading="lazy" onerror="this.hidden=true" />
-          </div>
-          <figcaption>Painting</figcaption>
-        </figure>
+      <div class="symposium-card reveal">
+        <div class="symposium-img ph-wrap"><div class="ph"><b>Pebble team</b><code>pebble.jpg</code></div><img src="images/pebble.jpg" alt="Diya with teammates holding Minds and Machines hackathon certificates" loading="lazy" onerror="this.hidden=true" /></div>
+        <div class="symposium-text">
+          <span class="card-label">Minds &amp; Machines AI in Education Hackathon · <span class="lead-badge">Top 4 of ~40</span></span>
+          <h3>Pebble: a voice for nonverbal students</h3>
+          <p>An AAC tool built with Rishabh Saini and Benjamin Belnap for the U's One-U Responsible AI Initiative. One rule shaped every screen: <span class="feature-quote">the AI suggests, the student chooses.</span></p>
+          <div class="lead-links"><a href="images/pebble-certificate.jpg" target="_blank" rel="noopener" class="lead-link">Certificate →</a></div>
+        </div>
       </div>
 
-      <h3 class="subhead eyebrow">Receipts</h3>
-      <ul class="receipts">
-        <li class="receipt receipt--wide receipt--award reveal">
-          <span class="receipt-name">Pebble · AAC tool for nonverbal students</span>
-          <span class="receipt-result">Top 4 of ~40 teams, Honorable Mention · Minds &amp; Machines AI in Education Hackathon</span>
-          <span class="receipt-meta">U of U One-U Responsible AI Initiative · with Rishabh Saini and Benjamin Belnap</span>
-          <span class="receipt-quote">“The AI suggests, the student chooses.”</span>
-          <a class="doc-link" href="images/pebble-certificate.jpg" target="_blank" rel="noopener">Certificate ↗</a>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">Goff Scholar</span>
-          <span class="receipt-result">Aug 2025–Feb 2026</span>
-          <span class="receipt-meta">Consulting for Korn Ferry, Pantry Products, Make Salt Lake and the West High School Clinic</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">Honors IT courses</span>
-          <span class="receipt-result">Honors Core Thematic: Evil · Humans &amp; Animals</span>
-          <span class="receipt-meta">Plus Ethics and Human Nature · Ethics, Science &amp; Wisdom · Aging and the Arts · Writing in Honors · Research University</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">IT Intern · Zions Bancorporation</span>
-          <span class="receipt-result">May 2025–Mar 2026</span>
-          <span class="receipt-meta">Audit, access management, cybersecurity, risk compliance</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">Adobe Creative Cloud Consultant</span>
-          <span class="receipt-result">Jun 2024–Feb 2026</span>
-          <span class="receipt-meta">Workshops and campus adoption</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">Culture Wars exhibition</span>
-          <span class="receipt-result">5 paintings on social issues · UCLA, Nov 2023</span>
-        </li>
-        <li class="receipt receipt--wide reveal">
-          <span class="receipt-name">Design &amp; ethics coursework</span>
-          <span class="receipt-result">Outside the CS core</span>
-          <span class="receipt-meta">Ethics in Computing · Intro to Design Thinking (community-engaged learning) · Design Ecologies · AI for Human-Centered Computing · Interpretability of LLMs</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">Journal Editor</span>
-          <span class="receipt-result">Hinckley Editorial Journal Board · Oct 2023–Jun 2024</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">Prompt Engineering &amp; Programming with OpenAI</span>
-          <span class="receipt-result">Columbia+ · 2025</span>
-          <a class="doc-link" href="images/columbia-certificate.jpg" target="_blank" rel="noopener">Certificate ↗</a>
-        </li>
-        <li class="receipt receipt--wide reveal">
-          <span class="receipt-name">Adobe certifications ×7</span>
-          <span class="receipt-result">Aug 2024</span>
-          <span class="receipt-meta">Health &amp; Science Communication · Data Storytelling · Presentation Design · Social Media Content Creation · Podcast Fundamentals · Sports Marketing &amp; Sports Media · Job Application Essentials</span>
-        </li>
-      </ul>
+      <div class="awards-grid mindset-lists">
+        <div class="award-group reveal">
+          <h3 class="award-group-title">Business, art &amp; design</h3>
+          <ul class="award-list">
+            <li class="award"><span class="award-badge award-badge--year">'25</span><div class="award-body"><div class="award-head"><span class="award-name">Goff Scholar</span><span class="award-meta">Aug 2025–Feb 2026</span></div><p class="award-desc">Consulting for Korn Ferry, Pantry Products, Make Salt Lake and the West High School Clinic.</p></div></li>
+            <li class="award"><span class="award-badge award-badge--year">'24</span><div class="award-body"><div class="award-head"><span class="award-name">Adobe Creative Cloud Consultant</span><span class="award-meta">Jun 2024–Feb 2026</span></div><p class="award-desc">Workshops and campus adoption.</p></div></li>
+            <li class="award"><span class="award-badge award-badge--year">'23</span><div class="award-body"><div class="award-head"><span class="award-name">Culture Wars · UCLA</span><span class="award-meta">Nov 2023</span></div><p class="award-desc">Five paintings on social issues, exhibited.</p></div></li>
+            <li class="award"><span class="award-badge award-badge--year">'23</span><div class="award-body"><div class="award-head"><span class="award-name">Journal Editor</span><span class="award-meta">Oct 2023–Jun 2024</span></div><p class="award-desc">Hinckley Editorial Journal Board.</p></div></li>
+            <li class="award"><span class="award-badge award-badge--year">'25</span><div class="award-body"><div class="award-head"><span class="award-name">IT Intern · Zions Bancorporation</span><span class="award-meta">May 2025–Mar 2026</span></div><p class="award-desc">Audit, access management, cybersecurity and risk compliance.</p></div></li>
+          </ul>
+        </div>
+        <div class="award-group reveal">
+          <h3 class="award-group-title">Courses &amp; certifications</h3>
+          <ul class="award-list">
+            <li class="award"><span class="award-badge award-badge--wide">HON</span><div class="award-body"><div class="award-head"><span class="award-name">Honors IT courses</span></div><p class="award-desc">Honors Core Thematic: Evil · Humans &amp; Animals. Plus Ethics and Human Nature, Aging and the Arts.</p></div></li>
+            <li class="award"><span class="award-badge award-badge--wide">CS</span><div class="award-body"><div class="award-head"><span class="award-name">Design &amp; ethics</span></div><p class="award-desc">Ethics in Computing · Intro to Design Thinking · Design Ecologies · AI for Human-Centered Computing.</p></div></li>
+            <li class="award"><span class="award-badge award-badge--year">'25</span><div class="award-body"><div class="award-head"><span class="award-name">Prompt Engineering &amp; Programming with OpenAI</span><span class="award-meta">Columbia+</span></div><p class="award-desc"><a href="images/columbia-certificate.jpg" target="_blank" rel="noopener" class="award-project">Certificate</a></p></div></li>
+            <li class="award"><span class="award-badge">×7</span><div class="award-body"><div class="award-head"><span class="award-name">Adobe certifications</span><span class="award-meta">Aug 2024</span></div><p class="award-desc">Data Storytelling, Presentation Design, Health &amp; Science Communication and four more.</p></div></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="photo-pair">
+        <figure class="reveal"><div class="ph-wrap"><div class="ph"><b>Adobe Creative Campus</b><code>adobe.jpg</code></div><img src="images/adobe.jpg" alt="Diya at the Adobe Creative Commons" loading="lazy" style="object-position:center 30%" onerror="this.hidden=true" /></div><figcaption>Adobe Creative Commons, University of Utah</figcaption></figure>
+        <figure class="reveal"><div class="ph-wrap"><div class="ph"><b>Culture Wars paintings at UCLA</b><code>ucla-paintings.jpg</code></div><img src="images/ucla-paintings.jpg" alt="Paintings at the Culture Wars exhibition, UCLA" loading="lazy" onerror="this.hidden=true" /></div><figcaption>Culture Wars exhibition, UCLA</figcaption></figure>
+      </div>
 
       <details class="reflect reveal">
-        <summary>Reflection<span class="reflect-hint">What I learned · how it connects</span></summary>
+        <summary>Reflection<span>What I learned, and how it connects</span></summary>
         <div class="reflect-body">
           <p>As a Goff Scholar I consulted for Korn Ferry, Pantry Products, Make Salt Lake and the West High School Clinic on revenue growth and operations. At Zions I worked on audit and access management, and as an Adobe consultant I ran workshops to get people on campus using the tools. Across all three, the question was rarely "does it work?" It was "will people use it, and does it fit how they already work?"</p>
           <p>Pebble made that concrete. For a nonverbal student, an AI that speaks for them takes their voice away, so our rule was simple: <strong>the AI suggests, the student chooses.</strong> Eco Stylist follows the same rule: it suggests an outfit, and you decide. Sustainable fashion is a behavior problem. If the app doesn't feel good to use, nobody opens it twice.</p>
@@ -571,177 +334,102 @@
       </details>
     </section>
 
-    <!-- ══════════════════════════════════════
-         MINDSET 03 · VIABLE BUSINESS / ENTREPRENEURSHIP
-    ══════════════════════════════════════ -->
-    <section id="business" aria-labelledby="business-title">
-      <div class="mindset-head">
-        <span class="mtag reveal"><b>Mindset 03</b><span class="mtag-sep"></span>Viable Business / Entrepreneurship</span>
-        <h2 class="h2 reveal" id="business-title">A business that works <em>without selling more.</em></h2>
-        <p class="connect reveal">Eco Stylist has to work as a business without selling more clothes. Every competition taught me to check the idea with real people before building it.</p>
+    <!-- ══════════════ 03 · BUSINESS ══════════════ -->
+    <section id="business">
+      <div class="section-header reveal">
+        <span class="section-label"><span class="num">03</span> · Viable Business / Entrepreneurship</span>
+        <h2 class="h2">A business that works <em>without selling more.</em></h2>
+        <p class="body">Eco Stylist has to work as a business without selling more clothes. Every competition taught me to check the idea with real people before building it.</p>
       </div>
 
-      <div class="gallery reveal">
-        <figure class="shot">
-          <div class="shot-img tile ph-wrap">
-            <div class="ph"><b>Red Rocks · 1st place</b><code>red-rocks.jpg</code></div>
-            <img src="images/red-rocks.jpg" alt="Diya and teammates holding a First Place Winners sign at the Eccles School of Business" loading="lazy" onerror="this.hidden=true" />
-          </div>
-          <figcaption>Red Rocks AI Innovation Challenge · 1st</figcaption>
-        </figure>
-        <figure class="shot">
-          <div class="shot-img tile ph-wrap">
-            <div class="ph"><b>CommunityFlow AI team</b><code>communityflow.jpg</code></div>
-            <img src="images/communityflow.jpg" alt="Team photo at the Intermountain Health hackathon" loading="lazy" onerror="this.hidden=true" />
-          </div>
-          <figcaption>Intermountain Health · Top 5</figcaption>
-        </figure>
-        <figure class="shot">
-          <div class="shot-img tile ph-wrap">
-            <div class="ph"><b>Kahlert speaker series</b><code>kahlert-karl-sun.jpg</code></div>
-            <img src="images/kahlert-karl-sun.jpg" alt="Diya with Karl Sun, co-founder of Lucid Software" loading="lazy" style="object-position:center 30%" onerror="this.hidden=true" />
-          </div>
-          <figcaption>With Karl Sun, Lucid · Kahlert series</figcaption>
-        </figure>
+      <div class="symposium-card reveal">
+        <div class="symposium-img ph-wrap"><div class="ph"><b>Red Rocks · 1st place</b><code>red-rocks.jpg</code></div><img src="images/red-rocks.jpg" alt="Diya and teammates holding a First Place Winners sign at the Eccles School of Business" loading="lazy" onerror="this.hidden=true" /></div>
+        <div class="symposium-text">
+          <span class="card-label">2026 Red Rocks AI Innovation Challenge · <span class="lead-badge">1st place</span></span>
+          <h3>Rock the Routine</h3>
+          <p>Our brief: grow NIL funding for Utah's Red Rocks Gymnastics. Our first idea was all AI and dashboards. One call with the program's director turned it into a platform matching local businesses with athletes, with trading cards, fan play-along, sponsorships and a 3-year financial model. Red Rocks leadership wants to explore making it real.</p>
+          <div class="lead-links"><a href="images/rock-the-routine-guide.jpg" target="_blank" rel="noopener" class="lead-link">Feature guide →</a></div>
+        </div>
       </div>
 
-      <h3 class="subhead eyebrow">Receipts</h3>
-      <ul class="receipts">
-        <li class="receipt receipt--full receipt--award reveal">
-          <span class="receipt-name">Rock the Routine</span>
-          <span class="receipt-result">1st place · 2026 Red Rocks AI Innovation Challenge</span>
-          <span class="receipt-meta">Grow NIL funding for Utah's Red Rocks Gymnastics. Red Rocks leadership wants to explore making it real.</span>
-          <span class="pivot"><s>All AI and dashboards</s><span class="arrow">→</span>one call with the program's director<span class="arrow">→</span>AI matching local businesses with athletes · collectible trading cards · fan play-along at meets · sponsorships · 3-year financial model · student ambassadors</span>
-          <span class="receipt-quote">“The hardest bug to fix is building the wrong thing.”</span>
-          <a class="doc-link" href="images/rock-the-routine-guide.jpg" target="_blank" rel="noopener">Feature guide ↗</a>
-        </li>
-        <li class="receipt receipt--wide reveal">
-          <span class="receipt-name">PiecesOfThem</span>
-          <span class="receipt-result">1st place · OpenAI × University of Utah hackathon</span>
-          <span class="receipt-meta">Agentic RAG engine that turns parents' voice memos, journals and videos into structured clinical evidence for Sanfilippo syndrome</span>
-          <a class="doc-link" href="images/piecesofthem.jpg" target="_blank" rel="noopener">Certificate ↗</a>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">CommunityFlow AI</span>
-          <span class="receipt-result">Top 5 of 40+, Honorable Mention · Intermountain Health</span>
-          <span class="receipt-meta">Forms → email → Excel replaced with AI routing + chatbot, in 6 hours</span>
-        </li>
-        <li class="receipt receipt--wide reveal">
-          <span class="receipt-name">Wearth · pitch + thrift partner model</span>
-          <span class="receipt-result">Outfits from what you own · stores pay only when a match becomes a sale or donation</span>
-          <span class="receipt-meta">Base case: $15 in store sales for every $1 paid · free 5-store pilot first. <mark class="todo">event name</mark></span>
-          <a class="doc-link" href="images/wearth-model.jpg" target="_blank" rel="noopener">Partner model ↗</a>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">FinTech minor</span>
-          <span class="receipt-result">Eccles School of Business</span>
-          <span class="receipt-meta">Intro to Global Fintech · Financial Management · Goff Scholars practicum (Honors)</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">Product Specialist · Redo</span>
-          <span class="receipt-result">Sep 2026–present</span>
-          <span class="receipt-meta">Product analytics and strategy</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">VP · Kahlert Technology Initiative</span>
-          <span class="receipt-result">Jun 2024–May 2025</span>
-          <span class="receipt-meta">Brought Lucid, Adobe, Zions, DeepSee.ai and NVIDIA to campus</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">Project Intern · CacheAI</span>
-          <span class="receipt-result">Startup · May–Jul 2025</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">Product Pitches Using Generative AI</span>
-          <span class="receipt-result">Adobe certification</span>
-        </li>
-      </ul>
+      <div class="awards-grid mindset-lists">
+        <div class="award-group reveal">
+          <h3 class="award-group-title">Competitions &amp; pitches</h3>
+          <ul class="award-list">
+            <li class="award"><span class="award-badge">1st</span><div class="award-body"><div class="award-head"><span class="award-name">PiecesOfThem</span><span class="award-meta">OpenAI × U of U</span></div><p class="award-desc">Agentic RAG that turns parents' voice memos and journals into clinical evidence for Sanfilippo syndrome. <a href="images/piecesofthem.jpg" target="_blank" rel="noopener" class="award-project">Certificate</a></p></div></li>
+            <li class="award"><span class="award-badge">Top 5</span><div class="award-body"><div class="award-head"><span class="award-name">CommunityFlow AI</span><span class="award-meta">Intermountain Health</span></div><p class="award-desc">Honorable Mention of 40+. Replaced a Forms → email → Excel workflow with AI routing, in 6 hours.</p></div></li>
+            <li class="award"><span class="award-badge award-badge--wide">$15:1</span><div class="award-body"><div class="award-head"><span class="award-name">Wearth thrift partner model</span></div><p class="award-desc">Stores pay only when a closet gap becomes a secondhand sale. <a href="images/wearth-model.jpg" target="_blank" rel="noopener" class="award-project">One-pager</a> <mark class="todo">event</mark></p></div></li>
+          </ul>
+        </div>
+        <div class="award-group reveal">
+          <h3 class="award-group-title">FinTech &amp; ventures</h3>
+          <ul class="award-list">
+            <li class="award"><span class="award-badge award-badge--wide">FIN</span><div class="award-body"><div class="award-head"><span class="award-name">FinTech minor</span><span class="award-meta">Eccles</span></div><p class="award-desc">Intro to Global Fintech · Financial Management · Goff Scholars practicum.</p></div></li>
+            <li class="award"><span class="award-badge award-badge--year">'26</span><div class="award-body"><div class="award-head"><span class="award-name">Product Specialist · Redo</span><span class="award-meta">Sep 2026–now</span></div><p class="award-desc">Product analytics and strategy.</p></div></li>
+            <li class="award"><span class="award-badge award-badge--year">'24</span><div class="award-body"><div class="award-head"><span class="award-name">VP · Kahlert Technology Initiative</span><span class="award-meta">2024–25</span></div><p class="award-desc">Brought Lucid, Adobe, Zions, DeepSee.ai and NVIDIA to campus.</p></div></li>
+            <li class="award"><span class="award-badge award-badge--year">'25</span><div class="award-body"><div class="award-head"><span class="award-name">Project Intern · CacheAI</span><span class="award-meta">May–Jul 2025</span></div><p class="award-desc">Startup. Plus Adobe's Product Pitches Using Generative AI certification.</p></div></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="photo-pair">
+        <figure class="reveal"><div class="ph-wrap"><div class="ph"><b>CommunityFlow AI team</b><code>communityflow.jpg</code></div><img src="images/communityflow.jpg" alt="Team photo at the Intermountain Health hackathon" loading="lazy" onerror="this.hidden=true" /></div><figcaption>CommunityFlow AI · Intermountain Health</figcaption></figure>
+        <figure class="reveal"><div class="ph-wrap"><div class="ph"><b>Kahlert speaker series</b><code>kahlert-karl-sun.jpg</code></div><img src="images/kahlert-karl-sun.jpg" alt="Diya with Karl Sun, co-founder of Lucid Software" loading="lazy" style="object-position:center 25%" onerror="this.hidden=true" /></div><figcaption>With Karl Sun, Lucid co-founder · Kahlert speaker series</figcaption></figure>
+      </div>
 
       <details class="reflect reveal">
-        <summary>Reflection<span class="reflect-hint">What I learned · how it connects</span></summary>
+        <summary>Reflection<span>What I learned, and how it connects</span></summary>
         <div class="reflect-body">
-          <p>Our first Red Rocks idea was all AI and dashboards. One call with the program's director rewrote it into an AI platform that matches local businesses with athletes, plus collectible trading cards, fan play-along at meets, sponsorships, a 3-year financial model and student ambassadors. It won first place, and Red Rocks leadership wants to explore making it real. The lesson I keep: <strong>the hardest bug to fix is building the wrong thing.</strong></p>
-          <p>Eco Stylist taught me the same lesson. Our testers cared more about understanding their own closet than about AI, so closet insights moved to the front and AI became optional. It also has a harder business problem than most apps: it has to work without selling more clothes. So the model follows the same order the app does. Your closet first, then borrowing, then pre-loved, and buying new last. The thrift partner model earns when a shopper's closet gap becomes a secondhand sale, not a new one.</p>
+          <p>Our first Red Rocks idea was all AI and dashboards. One call with the program's director rewrote it, it won first place, and Red Rocks leadership wants to explore making it real. The lesson I keep: <strong>the hardest bug to fix is building the wrong thing.</strong></p>
+          <p>Eco Stylist taught me the same lesson. Our testers cared more about understanding their own closet than about AI, so closet insights moved to the front and AI became optional. It also has a harder business problem than most apps: it has to work without selling more clothes. So the model follows the same order the app does: your closet first, then borrowing, then pre-loved, and buying new last. The thrift partner model earns when a shopper's closet gap becomes a secondhand sale, not a new one.</p>
         </div>
       </details>
     </section>
 
-    <!-- ══════════════════════════════════════
-         MINDSET 04 · MULTICULTURALISM
-    ══════════════════════════════════════ -->
-    <section id="multicultural" aria-labelledby="culture-title">
-      <div class="mindset-head">
-        <span class="mtag reveal"><b>Mindset 04</b><span class="mtag-sep"></span>Multiculturalism</span>
-        <h2 class="h2 reveal" id="culture-title">Many cultures <em>already re-wear.</em></h2>
-        <p class="connect reveal">Many cultures already re-wear, alter, hand down and share clothes. A styling app should learn from that.</p>
+    <!-- ══════════════ 04 · MULTICULTURALISM ══════════════ -->
+    <section id="multicultural">
+      <div class="section-header reveal">
+        <span class="section-label"><span class="num">04</span> · Multiculturalism</span>
+        <h2 class="h2">Many cultures <em>already re-wear.</em></h2>
+        <p class="body">Many cultures already re-wear, alter, hand down and share clothes. A styling app should learn from that.</p>
       </div>
 
-      <div class="gallery reveal">
-        <figure class="shot">
-          <div class="shot-img tile ph-wrap">
-            <div class="ph"><b>Bollywood club event or competition</b><code>bollywood-club.jpg</code></div>
-            <img src="images/bollywood-club.jpg" alt="Bollywood club performance" loading="lazy" onerror="this.hidden=true" />
-          </div>
-          <figcaption>Bollywood club</figcaption>
-        </figure>
-        <figure class="shot">
-          <div class="shot-img tile ph-wrap">
-            <div class="ph"><b>Resident Advisor floor event</b><code>ra-event.jpg</code></div>
-            <img src="images/ra-event.jpg" alt="Resident Advisor floor event" loading="lazy" onerror="this.hidden=true" />
-          </div>
-          <figcaption>Resident Advisor</figcaption>
-        </figure>
-        <figure class="shot">
-          <div class="shot-img tile ph-wrap">
-            <div class="ph"><b>TECHNOVATION Girls app</b><code>technovation.jpg</code></div>
-            <img src="images/technovation.jpg" alt="SaveSaltLake app built for TECHNOVATION Girls" loading="lazy" style="object-position:center top" onerror="this.hidden=true" />
-          </div>
-          <figcaption>TECHNOVATION Girls · SaveSaltLake</figcaption>
-        </figure>
+      <div class="symposium-card reveal">
+        <div class="symposium-img ph-wrap"><div class="ph"><b>Bollywood club event or competition</b><code>bollywood-club.jpg</code></div><img src="images/bollywood-club.jpg" alt="Bollywood club performance" loading="lazy" onerror="this.hidden=true" /></div>
+        <div class="symposium-text">
+          <span class="card-label">Club involvement · ongoing</span>
+          <h3>Bollywood club</h3>
+          <p><mark class="todo">role, events and competitions</mark></p>
+        </div>
       </div>
 
-      <h3 class="subhead eyebrow">Receipts</h3>
-      <ul class="receipts">
-        <li class="receipt receipt--wide reveal">
-          <span class="receipt-name">Bollywood club</span>
-          <mark class="todo">role, events, competitions</mark>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">Resident Advisor</span>
-          <span class="receipt-result">Aug 2024–present</span>
-          <span class="receipt-meta">A full floor of residents from different backgrounds</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">TECHNOVATION Girls</span>
-          <span class="receipt-result">Jan–Apr 2024</span>
-          <span class="receipt-meta">App built with teammates in Texas and California, mentored by an Amazon technical manager</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">Solace Sanctuary</span>
-          <span class="receipt-result">Jul 2023</span>
-          <span class="receipt-meta">2-day website build on mental health in tech</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">Notes of Encouragement</span>
-          <span class="receipt-result">XMission · 2022–23</span>
-          <span class="receipt-meta">Wrote to students learning English in Mali</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">Bangalore → Utah</span>
-          <span class="receipt-result">Delhi Public School, Bangalore South → Hillcrest High School (IB)</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">International Children's Literature</span>
-          <span class="receipt-result">Honors · international requirement</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">Languages</span>
-          <span class="receipt-result">English · Urdu · Hindi · Kannada · German</span>
-        </li>
-      </ul>
+      <div class="awards-grid mindset-lists">
+        <div class="award-group reveal">
+          <h3 class="award-group-title">Community</h3>
+          <ul class="award-list">
+            <li class="award"><span class="award-badge award-badge--year">'24</span><div class="award-body"><div class="award-head"><span class="award-name">Resident Advisor</span><span class="award-meta">Aug 2024–now</span></div><p class="award-desc">A full floor of residents from different backgrounds.</p></div></li>
+            <li class="award"><span class="award-badge award-badge--year">'24</span><div class="award-body"><div class="award-head"><span class="award-name">TECHNOVATION Girls</span><span class="award-meta">Jan–Apr 2024</span></div><p class="award-desc">Built an app with teammates in Texas and California, mentored by an Amazon technical manager.</p></div></li>
+            <li class="award"><span class="award-badge award-badge--year">'23</span><div class="award-body"><div class="award-head"><span class="award-name">Solace Sanctuary</span><span class="award-meta">Jul 2023</span></div><p class="award-desc">2-day website build on mental health in tech.</p></div></li>
+            <li class="award"><span class="award-badge award-badge--year">'22</span><div class="award-body"><div class="award-head"><span class="award-name">Notes of Encouragement</span><span class="award-meta">XMission</span></div><p class="award-desc">Wrote to students learning English in Mali.</p></div></li>
+          </ul>
+        </div>
+        <div class="award-group reveal">
+          <h3 class="award-group-title">Background</h3>
+          <ul class="award-list">
+            <li class="award"><span class="award-badge award-badge--wide">BLR</span><div class="award-body"><div class="award-head"><span class="award-name">Bangalore → Utah</span></div><p class="award-desc">Delhi Public School, Bangalore South, then Hillcrest High School (IB diploma).</p></div></li>
+            <li class="award"><span class="award-badge">5</span><div class="award-body"><div class="award-head"><span class="award-name">Languages</span></div><p class="award-desc">English · Urdu · Hindi · Kannada · German</p></div></li>
+            <li class="award"><span class="award-badge award-badge--wide">HON</span><div class="award-body"><div class="award-head"><span class="award-name">International Children's Literature</span></div><p class="award-desc">Honors course, international requirement.</p></div></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="photo-pair">
+        <figure class="reveal"><div class="ph-wrap"><div class="ph"><b>Resident Advisor floor event</b><code>ra-event.jpg</code></div><img src="images/ra-event.jpg" alt="Resident Advisor floor event" loading="lazy" onerror="this.hidden=true" /></div><figcaption>Resident Advisor</figcaption></figure>
+        <figure class="reveal"><div class="ph-wrap"><div class="ph"><b>TECHNOVATION Girls app</b><code>technovation.jpg</code></div><img src="images/technovation.jpg" alt="SaveSaltLake app built for TECHNOVATION Girls" loading="lazy" style="object-fit:contain;padding:1rem" onerror="this.hidden=true" /></div><figcaption>TECHNOVATION Girls · SaveSaltLake app</figcaption></figure>
+      </div>
 
       <details class="reflect reveal">
-        <summary>Reflection<span class="reflect-hint">What I learned · how it connects</span></summary>
+        <summary>Reflection<span>What I learned, and how it connects</span></summary>
         <div class="reflect-body">
           <p>I grew up in Bangalore, finished high school in Utah and speak five languages. At the U I built an app through TECHNOVATION Girls with teammates in Texas and California and a mentor from Amazon, and as a Resident Advisor I look after a full floor of residents from different backgrounds. Many cultures already re-wear, alter, hand down and share clothes, and a styling app should learn from that rather than treat every outfit as a new purchase.</p>
           <p>That is why "Borrow, don't buy" is a core feature of Eco Stylist and not an add-on. Sharing clothes between friends is an old habit in many cultures; the app just makes it easy to see what a friend has and ask for it. Our testers also pushed hard for control over who sees their closet, so privacy settings became a flagship part of the social side. Designing for people whose habits differ from mine meant asking them first, not assuming.</p>
@@ -749,188 +437,147 @@
       </details>
     </section>
 
-    <!-- ══════════════════════════════════════
-         MINDSET 05 · SOCIAL CONSCIOUSNESS
-    ══════════════════════════════════════ -->
-    <section id="service" aria-labelledby="service-title">
-      <div class="mindset-head">
-        <span class="mtag reveal"><b>Mindset 05</b><span class="mtag-sep"></span>Social Consciousness</span>
-        <h2 class="h2 reveal" id="service-title">Looking put-together <em>shouldn't cost money.</em></h2>
-        <p class="connect reveal">Borrowing and re-styling what you own makes looking put-together possible without spending money.</p>
+    <!-- ══════════════ 05 · SERVICE ══════════════ -->
+    <section id="service">
+      <div class="section-header reveal">
+        <span class="section-label"><span class="num">05</span> · Social Consciousness</span>
+        <h2 class="h2">Looking put-together <em>shouldn't cost money.</em></h2>
+        <p class="body">Borrowing and re-styling what you own makes looking put-together possible without spending money.</p>
       </div>
 
-      <!-- set data-hours to the final number, e.g. data-hours="64" -->
-      <div class="card meter-card reveal" id="hoursMeter" data-hours="" data-goal="60">
-        <p class="meter-num"><span class="meter-value"><mark class="todo">__</mark></span> <small>/ 60 hours</small></p>
-        <div>
-          <p class="eyebrow" style="margin-bottom:.5rem">Service hours · GCSP requires 60</p>
-          <div class="meter-track" role="progressbar" aria-label="Service hours toward 60" aria-valuemin="0" aria-valuemax="60"><span class="meter-fill"></span></div>
-          <div class="meter-ticks" aria-hidden="true"><span>0</span><span>15</span><span>30</span><span>45</span><span>60</span></div>
+      <div class="symposium-card reveal">
+        <div class="symposium-img ph-wrap"><div class="ph"><b>Student AI Symposium</b><code>ai-symposium.jpg</code></div><img src="images/ai-symposium.jpg" alt="Speakers and organizers at the Student AI Symposium" loading="lazy" onerror="this.hidden=true" /></div>
+        <div class="symposium-text">
+          <span class="card-label">Nov 2025 · <span class="lead-badge">150+ attendees</span></span>
+          <h3>Student AI Symposium · Co-Chair &amp; Host</h3>
+          <p>Helped run an AI symposium for 150+ people, then wrote a playbook, funded by OpenAI, so students at other universities can launch their own.</p>
+          <!-- set data-hours="NN" once the number is final -->
+          <div class="meter" id="hoursMeter" data-hours="" data-goal="60">
+            <div class="meter-top"><span class="section-label">Service hours</span><span class="meter-num"><span class="meter-value"><mark class="todo">__</mark></span> <small>/ 60</small></span></div>
+            <div class="meter-track" role="progressbar" aria-label="Service hours toward 60" aria-valuemin="0" aria-valuemax="60"><span class="meter-fill"></span></div>
+          </div>
+          <div class="lead-links"><a href="images/symposium-playbook.jpg" target="_blank" rel="noopener" class="lead-link">Playbook →</a></div>
         </div>
       </div>
 
-      <div class="gallery reveal">
-        <figure class="shot">
-          <div class="shot-img tile ph-wrap">
-            <div class="ph"><b>Volunteering at the retirement home</b><code>retirement-home.jpg</code></div>
-            <img src="images/retirement-home.jpg" alt="Volunteering at a retirement home" loading="lazy" onerror="this.hidden=true" />
-          </div>
-          <figcaption>Retirement home volunteer</figcaption>
-        </figure>
-        <figure class="shot">
-          <div class="shot-img tile ph-wrap">
-            <div class="ph"><b>Student AI Symposium</b><code>ai-symposium.jpg</code></div>
-            <img src="images/ai-symposium.jpg" alt="Speakers and organizers at the Student AI Symposium" loading="lazy" onerror="this.hidden=true" />
-          </div>
-          <figcaption>Student AI Symposium · Co-Chair</figcaption>
-        </figure>
-        <figure class="shot">
-          <div class="shot-img tile ph-wrap">
-            <div class="ph"><b>Kahlert Impact Prize</b><code>kahlert-impact.jpg</code></div>
-            <img src="images/kahlert-impact.jpg" alt="Kahlert Impact Prize recipients with faculty" loading="lazy" onerror="this.hidden=true" />
-          </div>
-          <figcaption>Kahlert Impact Prize</figcaption>
-        </figure>
+      <div class="awards-grid mindset-lists">
+        <div class="award-group reveal">
+          <h3 class="award-group-title">Service</h3>
+          <ul class="award-list">
+            <li class="award"><span class="award-badge award-badge--year">'26</span><div class="award-body"><div class="award-head"><span class="award-name">Retirement home volunteer</span></div><p class="award-desc"><mark class="todo">name of the home, hours, what I did</mark></p></div></li>
+            <li class="award"><span class="award-badge award-badge--year">'24</span><div class="award-body"><div class="award-head"><span class="award-name">Resident Advisor</span><span class="award-meta">Aug 2024–now</span></div><p class="award-desc">Community building for a full residence floor.</p></div></li>
+            <li class="award"><span class="award-badge award-badge--year">'23</span><div class="award-body"><div class="award-head"><span class="award-name">Society of Women Engineers</span><span class="award-meta">2023–now</span></div><p class="award-desc">Attendee and organizer.</p></div></li>
+            <li class="award"><span class="award-badge award-badge--wide">$500</span><div class="award-body"><div class="award-head"><span class="award-name">Kahlert Impact Prize</span><span class="award-meta">2026</span></div><p class="award-desc">Kahlert School of Computing, for leadership and tech-community impact.</p></div></li>
+          </ul>
+        </div>
+        <div class="award-group reveal">
+          <h3 class="award-group-title">Tools for people tech skips</h3>
+          <ul class="award-list">
+            <li class="award"><span class="award-badge">Top 4</span><div class="award-body"><div class="award-head"><span class="award-name">Pebble</span></div><p class="award-desc">For nonverbal students.</p></div></li>
+            <li class="award"><span class="award-badge">1st</span><div class="award-body"><div class="award-head"><span class="award-name">PiecesOfThem</span></div><p class="award-desc">For families of children with a rare disease.</p></div></li>
+            <li class="award"><span class="award-badge">Top 5</span><div class="award-body"><div class="award-head"><span class="award-name">CommunityFlow AI</span></div><p class="award-desc">For hospital staff stuck in spreadsheets.</p></div></li>
+          </ul>
+        </div>
       </div>
 
-      <h3 class="subhead eyebrow">Receipts</h3>
-      <ul class="receipts">
-        <li class="receipt receipt--wide reveal">
-          <span class="receipt-name">Retirement home volunteer</span>
-          <mark class="todo">name of the home, hours, what I did</mark>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">Student AI Symposium</span>
-          <span class="receipt-result">Co-Chair &amp; Host · Nov 2025</span>
-          <span class="receipt-meta">150+ attendees · <mark class="todo">service hours</mark></span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">Symposium playbook</span>
-          <span class="receipt-result">Funded by OpenAI ($1,500)</span>
-          <span class="receipt-meta">So students at other universities can launch their own AI symposiums</span>
-          <a class="doc-link" href="images/symposium-playbook.jpg" target="_blank" rel="noopener">Playbook ↗</a>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">Resident Advisor</span>
-          <span class="receipt-result">Aug 2024–present</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">Society of Women Engineers</span>
-          <span class="receipt-result">Attendee and organizer · 2023–present</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">Pebble</span>
-          <span class="receipt-result">For nonverbal students</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">PiecesOfThem</span>
-          <span class="receipt-result">For rare-disease families</span>
-        </li>
-        <li class="receipt reveal">
-          <span class="receipt-name">CommunityFlow AI</span>
-          <span class="receipt-result">For hospital staff</span>
-        </li>
-        <li class="receipt receipt--award reveal">
-          <span class="receipt-name">Kahlert Impact Prize</span>
-          <span class="receipt-result">$500 · Kahlert School of Computing, 2026</span>
-        </li>
-      </ul>
+      <div class="photo-pair">
+        <figure class="reveal"><div class="ph-wrap"><div class="ph"><b>Volunteering at the retirement home</b><code>retirement-home.jpg</code></div><img src="images/retirement-home.jpg" alt="Volunteering at a retirement home" loading="lazy" onerror="this.hidden=true" /></div><figcaption>Retirement home volunteering</figcaption></figure>
+        <figure class="reveal"><div class="ph-wrap"><div class="ph"><b>Kahlert Impact Prize</b><code>kahlert-impact.jpg</code></div><img src="images/kahlert-impact.jpg" alt="Kahlert Impact Prize recipients with faculty" loading="lazy" onerror="this.hidden=true" /></div><figcaption>Kahlert Impact Prize recipients</figcaption></figure>
+      </div>
 
       <details class="reflect reveal">
-        <summary>Reflection<span class="reflect-hint">What I learned · how it connects</span></summary>
+        <summary>Reflection<span>What I learned, and how it connects</span></summary>
         <div class="reflect-body">
-          <p>Most of what I've built has been for people tech usually skips: Pebble for nonverbal students, PiecesOfThem for families of children with a rare disease, CommunityFlow AI for hospital staff stuck in spreadsheets. As co-chair of the Student AI Symposium I helped put on an event for 150+ people, then wrote a playbook, funded by OpenAI, so students at other universities could run their own. Eco Stylist carries the same idea into fashion: borrowing and re-styling what you own makes looking put-together possible without spending money.</p>
-          <p><mark class="todo">reflection paragraph on the retirement home: what I did there, who I met, and how it shaped my sense of responsibility as an engineer</mark></p>
+          <p>Most of what I've built has been for people tech usually skips: Pebble for nonverbal students, PiecesOfThem for families of children with a rare disease, CommunityFlow AI for hospital staff. As co-chair of the Student AI Symposium I helped put on an event for 150+ people, then wrote a playbook, funded by OpenAI, so students at other universities could run their own. Eco Stylist carries the same idea into fashion: borrowing and re-styling what you own makes looking put-together possible without spending money.</p>
+          <p><mark class="todo">reflection on the retirement home: what I did there, who I met, and how it shaped my sense of responsibility as an engineer</mark></p>
         </div>
       </details>
     </section>
 
-    <!-- ══════════════════════════════════════
-         CLOSING
-    ══════════════════════════════════════ -->
-    <section id="closing" aria-labelledby="closing-title">
-      <div class="mindset-head">
-        <span class="mtag reveal"><b>Closing</b><span class="mtag-sep"></span>Reflection</span>
-        <h2 class="h2 reveal" id="closing-title">The hardest bug is building <em>the wrong thing.</em></h2>
-        <p class="connect reveal">Each mindset gave me one piece of how to build the right thing. Eco Stylist is where they meet.</p>
+    <!-- ══════════════ CLOSING ══════════════ -->
+    <section id="closing">
+      <div class="section-header reveal">
+        <span class="section-label">Closing reflection</span>
+        <h2 class="h2">The hardest bug is building <em>the wrong thing.</em></h2>
+        <p class="body">Each mindset gave me one piece of how to build the right thing.</p>
       </div>
-
       <div class="threads">
-        <div class="thread reveal" style="--thread: var(--t-build)"><p class="eyebrow">01 · Research</p><p>Taught me <em>retrieval.</em></p></div>
-        <div class="thread reveal" style="--thread: var(--t-role)"><p class="eyebrow">02 + 03 · Consulting &amp; FinTech</p><p>Taught me <em>viability.</em></p></div>
-        <div class="thread reveal" style="--thread: var(--t-award)"><p class="eyebrow">Art &amp; accessibility</p><p>Taught me <em>care.</em></p></div>
-        <div class="thread reveal" style="--thread: #7C9473"><p class="eyebrow">05 · Service</p><p>Taught me <em>who gets left out.</em></p></div>
+        <div class="glance-stat thread reveal"><span class="glance-cat">Research</span><strong>retrieval</strong><span>answer from what's real first</span></div>
+        <div class="glance-stat thread reveal"><span class="glance-cat">Consulting &amp; FinTech</span><strong>viability</strong><span>it has to work for who pays</span></div>
+        <div class="glance-stat glance-stat--creative thread reveal"><span class="glance-cat">Art &amp; accessibility</span><strong>care</strong><span>the person stays in charge</span></div>
+        <div class="glance-stat thread reveal"><span class="glance-cat">Service</span><strong>who gets left out</strong><span>build for them too</span></div>
       </div>
-      <p class="knot reveal">All four meet in <em>Eco Stylist.</em></p>
+      <p class="closing-meet reveal">All four meet in <em>Eco Stylist.</em></p>
 
-      <h3 class="subhead eyebrow">What's next</h3>
-      <div class="next-list">
-        <div class="card next-item reveal"><span class="next-num">1</span><p><strong>Run the trust study.</strong> My thesis designs a 2×2 experiment, interface polish × AI accuracy, to test whether polished apps make people miss AI errors. I want to run it as follow-on research once it clears IRB review.</p></div>
-        <div class="card next-item reveal"><span class="next-num">2</span><p><strong>Build AI products closet-first.</strong> In product work, I'll keep AI optional where users don't need it, keep people able to correct it, and measure accept / edit / reject from day one, the step we learned too late on Eco Stylist.</p></div>
+      <div class="lead-grid">
+        <div class="lead-card reveal">
+          <div class="lead-card-top"><span class="lead-date">Next · research</span><span class="lead-badge">Plan 1</span></div>
+          <h3>Run the trust study</h3>
+          <p>My thesis designs a 2×2 experiment, interface polish × AI accuracy, to test whether polished apps make people miss AI errors. I want to run it as follow-on research once it clears IRB review.</p>
+        </div>
+        <div class="lead-card reveal">
+          <div class="lead-card-top"><span class="lead-date">Next · career</span><span class="lead-badge">Plan 2</span></div>
+          <h3>Build AI products closet-first</h3>
+          <p>Keep AI optional where people don't need it, keep them able to correct it, and measure accept / edit / reject from day one, the step we learned too late on Eco Stylist.</p>
+        </div>
       </div>
 
       <details class="reflect reveal">
-        <summary>Closing reflection<span class="reflect-hint">The program as a whole</span></summary>
+        <summary>Closing reflection<span>The program as a whole</span></summary>
         <div class="reflect-body">
           <p>GCSP asked me to pick one problem and keep coming back to it, and that changed how I build. Research taught me retrieval: answer from what's real before you generate anything new. Consulting and FinTech taught me viability: an idea has to work for the people paying for it. Art and accessibility taught me care: the person using the tool stays in charge. Service taught me who gets left out. Eco Stylist is where they meet: an app that helps people wear what they already own, built closet-first because our users told us to.</p>
           <p>The program changed what I think engineering is. I used to measure a project by what it could do; now I measure it by whether people use it and whether it leaves them in charge. I learned to throw away a working design when users showed me a better one, as we did when we turned off web matching in Eco Stylist. Next, I want to test those ideas properly by running my thesis's trust study, and carry them into every product I work on.</p>
         </div>
       </details>
 
-      <!-- Contact, mirrors the original site -->
-      <div class="contact-wrap" style="margin-top:var(--section-y)">
+      <details class="reflect reveal">
+        <summary>Archive<span>Before the U</span></summary>
+        <div class="reflect-body archive-grid">
+          <div><h4>Hoga Kal Sunehra</h4><p>National TV singing honor, 2020</p></div>
+          <div><h4>Hillcrest High School</h4><p>Girls Who Code · National Honor Society · Psychology Club founder &amp; president · Career Club president · Art Club VP · Earth Club officer</p></div>
+          <div><h4>Delhi Public School</h4><p>House / Class Prefect · Music Team · Bulletin Board Design Lead · Art Coordinator · IT Support</p></div>
+          <div><h4>Pre-college volunteering</h4><p>National Service Scheme educator · Global Cancer Concern India · Samarthanam Trust for the Disabled · SOS Children's Villages · Kerala cyclone fundraiser · Help Ukraine donations</p></div>
+          <div><h4>Web Content Writer</h4><p>Bloody Donuts, 2022</p></div>
+        </div>
+      </details>
+    </section>
+
+    <!-- ══════════════ CONTACT ══════════════ -->
+    <section id="contact">
+      <div class="contact-wrap">
         <div class="contact-left reveal">
           <h2 class="h2">Let's <em>connect.</em></h2>
           <p class="body">Thank you for reading. If you're working on fashion, sustainability or AI that keeps people in charge, I'd love to hear from you.</p>
           <div class="contact-links">
-            <a href="https://www.linkedin.com/in/diya-mandot/" target="_blank" rel="noopener" class="btn btn-dark">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            <a href="https://www.linkedin.com/in/diya-mandot/" target="_blank" rel="noopener" class="contact-btn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
               linkedin.com/in/diya-mandot
             </a>
-            <a href="https://github.com/Diya-Mandot" target="_blank" rel="noopener" class="btn btn-outline">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+            <a href="https://github.com/Diya-Mandot" target="_blank" rel="noopener" class="contact-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
               GitHub
             </a>
           </div>
         </div>
         <div class="contact-right reveal">
-          <div class="contact-photo ph-wrap">
-            <div class="ph"><b>Speaking photo</b><code>speaking.jpg</code></div>
-            <img src="images/speaking.jpg" alt="Diya speaking into a microphone at a podium" loading="lazy" onerror="this.hidden=true" />
-          </div>
+          <div class="contact-photo-wrap"><img src="images/speaking.jpg" alt="Diya speaking into a microphone at a podium" width="520" height="650" loading="lazy" /></div>
         </div>
       </div>
-
-      <details class="reflect archive reveal">
-        <summary>Archive<span class="reflect-hint">Before the U</span></summary>
-        <div class="reflect-body archive-grid">
-          <div><h4>Hoga Kal Sunehra</h4><p>National TV singing honor · 2020</p></div>
-          <div><h4>Hillcrest High School</h4><p>Girls Who Code · National Honor Society · Psychology Club founder &amp; president · Career Club president · Art Club VP · Earth Club officer</p></div>
-          <div><h4>Delhi Public School</h4><p>House / Class Prefect · Music Team · Bulletin Board Design Lead · Art Coordinator · IT Support</p></div>
-          <div><h4>Pre-college volunteering</h4><p>National Service Scheme educator · Global Cancer Concern India · Samarthanam Trust for the Disabled · SOS Children's Villages · Kerala cyclone fundraiser · Help Ukraine donations</p></div>
-          <div><h4>Web Content Writer</h4><p>Bloody Donuts · 2022</p></div>
-        </div>
-      </details>
     </section>
 
     <footer>
       <span>© 2026 Diya Mandot</span>
       <span>Grand Challenges Scholars Program · Price College of Engineering, University of Utah</span>
-      <a href="https://www.linkedin.com/in/diya-mandot/" target="_blank" rel="noopener">LinkedIn</a>
     </footer>
-  </div><!-- /frame -->
-
-  <!-- lightbox -->
-  <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-label="Photo" aria-hidden="true">
-    <button class="overlay-close" id="overlayClose" type="button" aria-label="Close">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-    </button>
-    <figure>
-      <img id="overlayImg" src="data:," alt="" />
-      <figcaption id="overlayCap"></figcaption>
-    </figure>
   </div>
 
-  <script src="script.js?v=2"></script>
+  <div class="lightbox" id="overlay" role="dialog" aria-modal="true" aria-label="Photo" aria-hidden="true">
+    <button class="overlay-close" id="overlayClose" type="button" aria-label="Close">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <figure><img id="overlayImg" src="data:," alt="" /><figcaption id="overlayCap"></figcaption></figure>
+  </div>
+
+  <script src="script.js?v=5"></script>
 </body>
 </html>
