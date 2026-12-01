@@ -1667,3 +1667,4 @@ body { overflow-x: hidden; }
 .project-featured .pstat strong { color: #fff; }
 .project-featured .pstat span { color: rgba(255,255,255,.6); }
 .reflect summary span { margin-right: auto; }
+.hero-challenge em { font-family: var(--font-serif); font-style: italic; font-weight: 500; color: var(--accent); letter-spacing: -0.01em; }
