@@ -4,7 +4,8 @@ Drop a file in here with the exact name below and it replaces the placeholder on
 If a file is missing, the site shows a labelled placeholder instead (no broken images).
 After replacing a photo, bump `?v=` in index.html only if you also changed CSS/JS.
 
-Status: ✅ = file is here · ⬜ = still needed (placeholder showing)
+Status: ✅ = file is here · ⬜ = no photo yet, and the slot was removed from the page (Dec 2026) so nothing empty shows.
+To add one of these back, drop the file in here and add its `<figure>` back to index.html (see git history).
 
 ## Hero
 | File | Status | What goes here |

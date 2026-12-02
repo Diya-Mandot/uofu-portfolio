@@ -1759,3 +1759,14 @@ body { overflow-x: hidden; }
   .zoomable > img, .screen > .ph-wrap, .bento figcaption { transition: none; }
   .zoomable:hover > img, .screen:hover > .ph-wrap { transform: none; }
 }
+
+/* one wide photo instead of a pair */
+.photo-pair.photo-single { grid-template-columns: 1fr; }
+.photo-pair.photo-single .ph-wrap { aspect-ratio: 2.15 / 1; }
+/* an app screenshot as the feature image: show it whole on a soft panel */
+.symposium-img--screen { background: linear-gradient(160deg, var(--accent-soft), var(--surface)); }
+.symposium-img--screen > img { object-fit: contain; padding: 1.25rem; }
+.symposium-img--screen.zoomable:hover > img { transform: none; }
+
+/* once a photo loads, its placeholder never shows through */
+.ph-wrap.zoomable > .ph { display: none; }
