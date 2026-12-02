@@ -11,6 +11,9 @@ Status: ✅ = file is here · ⬜ = still needed (placeholder showing)
 |---|---|---|
 | `headshot.jpg` | ✅ | Headshot (required by GCSP). Currently the garden/bouquet photo from the old portfolio; swap for a professional headshot if GCSP wants one. Portrait, about 4:5. |
 
+## Gallery · "Along the way" (after the timeline)
+Uses `devday-team.jpg`, `kahlert-karl-sun.jpg`, `kahlert-william-barkley.jpg`, `pebble-group.jpg`, `communityflow.jpg`. Captions show on hover.
+
 ## Mindset 01 · Research
 | File | Status | What goes here |
 |---|---|---|
@@ -18,11 +21,11 @@ Status: ✅ = file is here · ⬜ = still needed (placeholder showing)
 | `eco-closet.jpg` | ✅ | Eco Stylist "My Closet" screen (from the Beta deck) |
 | `eco-outfit.jpg` | ✅ | Stylist / daily outfit screen (cropped from the poster). A real phone screenshot would be better. |
 | `eco-antishop.jpg` | ⬜ | Anti-Shop results screen: "similar pieces already in your closet" |
-| `eco-insights.jpg` | ✅ | Wardrobe insights / Closet Explorer screen (Beta deck) |
-| `eco-additem.jpg` | ✅ | Add-item form with AI-suggested fields (Beta deck) |
+| `eco-insights.jpg` | ✅ | Closet Explorer screen ("Inside Eco Stylist" screens row) |
+| `eco-additem.jpg` | ✅ | Add-item form ("Inside Eco Stylist" screens row) |
 | `eco-architecture.png` | ✅ | System architecture diagram (Beta deck) |
 | `eco-borrow.jpg` | ✅ | Borrow-from-friends screen (cropped from poster; not currently used on the page) |
-| `devday-team.jpg` | ✅ | Codex DevDay Utah group photo (Fashionistas, 2nd place). A photo of just the team would be better. |
+| `devday-team.jpg` | ✅ | Codex DevDay Utah group photo (big tile in the "Along the way" gallery). |
 | `ai-convergence.jpg` | ⬜ | Presenting rare-disease RAG research at Utah AI Convergence |
 | `biographrag.png` | ⬜ | BioGraphRAG screenshot, slide, or the Nebula Graph post |
 | `goldman.jpg` | ⬜ | Goldman Sachs internship photo (office, intern class, badge) |
@@ -33,9 +36,9 @@ Status: ✅ = file is here · ⬜ = still needed (placeholder showing)
 | `pebble.jpg` | ✅ | Pebble team with certificates, Minds & Machines hackathon |
 | `pebble-certificate.jpg` | ✅ | Pebble Honorable Mention certificate |
 | `goff.jpg` | ⬜ | Goff Scholars: consulting work, client presentation or cohort photo |
-| `ucla-paintings.jpg` | ⬜ | The five Culture Wars paintings at UCLA (Nov 2023) |
+| `ucla-paintings.jpg` | ⬜ | The five Culture Wars paintings at UCLA (Nov 2023). Not on the page right now: `paintings.jpg` fills that slot. |
 | `adobe.jpg` | ✅ | Diya at the Adobe Creative Commons |
-| `paintings.jpg` | ✅ | Two of Diya's acrylic portraits on a wall |
+| `paintings.jpg` | ✅ | Two of Diya's acrylic portraits on a wall (Multidisciplinary photo pair) |
 | `columbia-certificate.jpg` | ✅ | Columbia+ Prompt Engineering & Programming with OpenAI certificate |
 
 ## Mindset 03 · Viable Business / Entrepreneurship
