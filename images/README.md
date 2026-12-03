@@ -30,7 +30,7 @@ Uses `devday-team.jpg`, `kahlert-karl-sun.jpg`, `kahlert-william-barkley.jpg`, `
 | `poster-day-prachi.jpg` | ✅ | Diya with Prachi Aswani, fellow student presenter, same poster day (Research photo pair, right) |
 | `devday-team.jpg` | ✅ | Codex DevDay Utah group photo (big tile in the "Along the way" gallery). |
 | `ai-convergence.jpg` | ⬜ | Presenting rare-disease RAG research at Utah AI Convergence |
-| `biographrag.png` | ⬜ | BioGraphRAG screenshot, slide, or the Nebula Graph post |
+| `biographrag.jpg` | ✅ | BioGraphRAG chat answering about Kabuki syndrome, Oct 2024 (Research, above the Eco Stylist screens). Mac menu bar and URL cropped out. |
 | `goldman.jpg` | ⬜ | Goldman Sachs internship photo (office, intern class, badge) |
 
 ## Mindset 02 · Multidisciplinary
