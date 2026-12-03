@@ -1958,3 +1958,24 @@ body { overflow-x: hidden; }
 .photo-shot figcaption { margin-top: .75rem; font-family: var(--font-quote); font-style: italic; font-size: .95rem; color: var(--text-mid); }
 .yr-thumb { display: block; width: 160px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; border: 1px solid var(--divider); margin-bottom: .6rem; }
 .theme-tag--minor { border-style: dashed; color: var(--text-light); font-weight: 500; }
+
+/* ── Service: the Student AI Symposium, as a big dark feature ── */
+.sym-feature { background: #1A1714; color: rgba(255,255,255,.8); border-radius: var(--card-r); padding: clamp(1.75rem, 1rem + 3vw, 3rem); margin-bottom: var(--grid-gap); }
+.sym-top { display: grid; grid-template-columns: 1.35fr 1fr; gap: 2.5rem; align-items: start; }
+.sym-kicker { font-size: var(--fs-small); color: rgba(255,255,255,.6); }
+.sym-feature .lead-badge { background: rgba(217,184,181,.16); color: #E8C4C0; margin-left: .2rem; }
+.sym-head h3 { font-size: clamp(2.25rem, 1.5rem + 2.6vw, 3.4rem); font-weight: 800; letter-spacing: -0.035em; line-height: 1.02; color: #FFFFFF; margin: .9rem 0 1.1rem; }
+.sym-head h3 em { color: #D9B8B5; font-weight: 500; }
+.sym-head p { font-family: var(--font-quote); font-size: 1.12rem; line-height: 1.7; color: rgba(255,255,255,.82); margin-bottom: .9rem; max-width: 56ch; }
+.sym-feature .hack-link { color: #E8C4C0; }
+.sym-feature .hack-link:hover { color: #FFFFFF; }
+.sym-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid rgba(255,255,255,.16); }
+.sym-stats div { padding: 1.25rem 0 1.1rem; border-bottom: 1px solid rgba(255,255,255,.16); }
+.sym-stats div:nth-child(odd) { padding-right: 1rem; }
+.sym-stats strong { display: block; font: italic 500 clamp(2.4rem, 1.8rem + 2vw, 3.4rem)/1 var(--font-serif); color: #FFFFFF; }
+.sym-stats span { display: block; margin-top: .35rem; font-size: var(--fs-label); letter-spacing: .1em; text-transform: uppercase; color: rgba(255,255,255,.6); }
+.sym-photos { display: grid; grid-template-columns: 1.7fr 1fr; gap: var(--grid-gap); margin-top: 2.25rem; }
+.sym-photos .ph-wrap { height: clamp(240px, 28vw, 400px); border-radius: 14px; }
+.sym-photos figcaption { margin-top: .6rem; font-family: var(--font-quote); font-style: italic; font-size: .95rem; color: rgba(255,255,255,.6); }
+@media (max-width: 860px) { .sym-top, .sym-photos { grid-template-columns: 1fr; } }
+.yr-item:has(.yr-thumb)::before { top: calc(90px + .6rem + .5em); }
