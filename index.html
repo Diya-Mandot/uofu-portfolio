@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,700;1,400;1,500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
   <!-- bump ?v= on both files after editing them -->
-  <link rel="stylesheet" href="styles.css?v=20" />
+  <link rel="stylesheet" href="styles.css?v=21" />
 </head>
 <body>
   <a class="skip-link" href="#intro">Skip to content</a>
@@ -168,7 +168,7 @@
     <!-- ══════════════ TIMELINE ══════════════ -->
     <section id="timeline">
       <div class="section-header reveal">
-        <span class="section-label">2023 → 2026</span>
+        <span class="section-label">Before the U → 2026</span>
         <h2 class="h2">Three years, <em>one thread.</em></h2>
         <ul class="legend">
           <li><i style="background:var(--dot-build)"></i>Research &amp; building</li>
@@ -177,6 +177,16 @@
         </ul>
       </div>
       <div class="timeline-grid">
+        <div class="award-group year-card year-card--before reveal">
+          <h3>Before</h3><p class="section-label">Before the U</p>
+          <ul class="year-list">
+            <li>Born in Virginia</li><li>Grew up in Bangalore · Delhi Public School</li><li>Prefect, music team, art coordinator</li>
+            <li>Volunteered with Samarthanam Trust and SOS Children's Villages</li>
+            <li class="a">National TV singing honor, 2020</li>
+            <li>2021 · moved to Utah</li><li>Hillcrest High School (IB) · founded the Psychology Club</li><li>Girls Who Code</li>
+            <li>Web content writer, 2022</li>
+          </ul>
+        </div>
         <div class="award-group year-card reveal">
           <h3>2023</h3><p class="section-label">Freshman</p>
           <ul class="year-list">
@@ -203,7 +213,7 @@
         <div class="award-group year-card reveal">
           <h3>2026</h3><p class="section-label">Senior</p>
           <ul class="year-list">
-            <li class="b">Eco Stylist capstone</li><li class="b">AI Convergence talk</li><li>Goldman Sachs</li><li>Redo</li>
+            <li class="b">Eco Stylist capstone</li><li class="b">ALS policy research (HCI)</li><li class="b">AI Convergence talk</li><li>Goldman Sachs</li><li>Redo</li>
             <li class="a">Red Rocks · 1st</li><li class="a">OpenAI × U of U · 1st</li><li class="a">Codex DevDay · 2nd</li><li class="a">Minds &amp; Machines · Top 4</li><li class="a">Intermountain · Top 5</li><li class="a">Hansen &amp; Case Scholarship</li>
           </ul>
         </div>
@@ -274,6 +284,7 @@
           <li class="yr-item b"><div class="yr-item-head"><span class="yr-name">Cache Cost Calculator</span></div><p class="yr-desc">A cache simulator in Java.</p></li>
         </ul></div>
         <div class="yr-row"><div class="yr-when"><h3>2026</h3><p class="section-label">Senior</p></div><ul class="yr-items">
+          <li class="yr-item b"><div class="yr-item-head"><span class="yr-name">Responsible AI &amp; HCI for Public Policy Analysis</span><span class="yr-meta">Jan–Apr 2026</span></div><p class="yr-desc">Faculty-mentored by Dr. Pandey and Dr. Yeo. Built and evaluated LLM pipelines that pull themes from 600+ FDA public comments on ALS drug policy, then benchmarked them against human-coded ground truth to see where AI misses patients' positionality and rhetorical weight.</p></li>
           <li class="yr-item a"><div class="yr-item-head"><span class="yr-name">Fashionistas · AI stylist agent</span><span class="yr-meta">Codex DevDay Utah</span><span class="lead-badge">2nd</span></div><p class="yr-desc">Plans an outfit from your closet, the weather and the occasion. Built in under 24 hours.</p></li>
           <li class="yr-item b"><div class="yr-item-head"><span class="yr-name">Rare-disease RAG</span><span class="yr-meta">Utah AI Convergence</span></div><p class="yr-desc">Conference talk on Sanfilippo syndrome research.</p></li>
           <li class="yr-item r"><div class="yr-item-head"><span class="yr-name">Summer Analyst · Goldman Sachs</span><span class="yr-meta">Jun–Aug 2026</span></div><p class="yr-desc">Tax Engineering: RFC Automation, full-stack React/Java with Spring Boot Batch.</p></li>
@@ -289,13 +300,10 @@
         </div>
       </div>
 
-      <p class="cue reveal">If it can style you from your own clothes, those clothes keep getting worn.</p>
-
       <details class="reflect reveal" open>
         <summary>Reflection<span>What I learned, and how it connects</span></summary>
         <div class="reflect-body">
-          <p>Almost all of my research has been some version of the same problem. BioGraphRAG, the rare-disease work, the RAG evaluations I ran at WGU: every time, the model was only as good as what it could look up, and no amount of clever prompting fixed bad retrieval. So that's where Eco Stylist starts. Every item in your closet becomes a vector, and the app searches what you own before it suggests anything new. If it can style you from your own clothes, those clothes keep getting worn. That's what Sustainability looks like to me, day to day.</p>
-          <p>The harder lesson was about where AI shouldn't go. In our formative study, 13 of 16 people told us the AI felt forced into places that didn't need it. We listened. The app went from AI-first to closet-first, which meant rethinking most of the screens we already had. Now the AI only fills in fields you haven't touched. It leaves a field blank when it isn't sure, and you can always use your own photo instead. My honors thesis, mentored by John De St Germain, takes that worry and tests it: does a polished app make people miss the AI's mistakes?</p>
+          <p>Almost all of my research comes back to one problem: an AI is only as good as what it can look up. I saw it in BioGraphRAG, in the rare-disease work, in the RAG evaluations at WGU, and most recently with Dr. Pandey and Dr. Yeo, testing whether LLMs can really hear what ALS patients say in 600+ FDA public comments. So Eco Stylist looks through your own closet before it suggests anything new, which is the most sustainable thing a styling app can do. When 13 of 16 people in our study said the AI felt forced, we listened and went closet-first. My honors thesis picks up from there: does a polished app make people miss the AI's mistakes?</p>
         </div>
       </details>
       <p class="bridge reveal">Research taught me how to make the AI right. It didn't tell me whether anyone would want to use it.</p>
@@ -346,13 +354,10 @@
         <figure class="reveal"><div class="ph-wrap"><div class="ph"><b>Diya's paintings</b><code>paintings.jpg</code></div><img src="images/paintings.jpg" alt="Two of Diya's acrylic portraits hanging on a wall" loading="lazy" onerror="this.hidden=true" /></div><figcaption>Two of my acrylic portraits</figcaption></figure>
       </div>
 
-      <p class="cue reveal">The AI suggests. You decide.</p>
-
       <details class="reflect reveal" open>
         <summary>Reflection<span>What I learned, and how it connects</span></summary>
         <div class="reflect-body">
-          <p>I've worked in very different rooms. As a Goff Scholar I consulted for Korn Ferry, Pantry Products, Make Salt Lake and the West High School Clinic on revenue and operations. At Zions I worked on audit and access management, and as an Adobe consultant I ran workshops to get people on campus actually using the tools. In all three, people rarely asked if something worked. They asked if anyone would use it, and if it fit the way they already did things.</p>
-          <p>Pebble is where it clicked. If you're a nonverbal student and an AI speaks for you, it's taken your voice. So we had one rule. The AI suggests, the student chooses. Eco Stylist works the same way. It suggests an outfit, and you decide. Getting dressed is personal, and if the app doesn't feel good to open, nobody's going to open it twice. That's the Joy of Living half of my challenge: getting dressed should feel good, not like a chore.</p>
+          <p>Consulting as a Goff Scholar, audit work at Zions and running Adobe workshops all taught me the same thing. People rarely ask if something works. They ask if they'll actually use it. Pebble made that real for me. For a nonverbal student, an AI that speaks for them takes their voice, so our rule was that the AI suggests and the student chooses. Eco Stylist works the same way, because the joy in getting dressed comes from choosing it yourself.</p>
         </div>
       </details>
       <p class="bridge reveal">People using it is one thing. It also has to pay for itself, without selling more clothes.</p>
@@ -390,13 +395,10 @@
         </ul></div>
       </div>
 
-      <p class="cue reveal">The hardest bug to fix is building the wrong thing.</p>
-
       <details class="reflect reveal" open>
         <summary>Reflection<span>What I learned, and how it connects</span></summary>
         <div class="reflect-body">
-          <p>Our first idea for Red Rocks was all AI and dashboards. Then we got on one call with the program's director, and by the end of it most of that was gone, replaced by an idea about local businesses and athletes that we'd never have reached on our own. What we built instead won first place, and Red Rocks leadership wants to explore making it real. I keep coming back to that. The hardest bug to fix is building the wrong thing.</p>
-          <p>Same with Eco Stylist. Our testers cared more about understanding their own closet than about AI, so closet insights moved to the front and the AI became optional. The business side is harder than most apps, because it can't make money by getting people to shop more. So it follows the same order the app does. Your closet first, then borrowing from friends, then pre-loved, and buying new last. Our thrift partner model only earns when a gap in someone's closet gets filled secondhand. Sustainability only lasts if the business behind it does too.</p>
+          <p>Our first Red Rocks idea was all AI and dashboards. One call with the program's director threw most of it out, and what we built instead won first place. Eco Stylist's business follows the same order the app does: your closet first, then borrowing, then pre-loved, and buying new last. Our thrift partner model only earns when a gap in someone's closet gets filled secondhand, so the business does better when the planet does too.</p>
         </div>
       </details>
       <p class="bridge reveal">And the people it's for don't all dress, shop or share the way I do.</p>
@@ -439,13 +441,10 @@
         </ul></div>
       </div>
 
-      <p class="cue reveal">Not every outfit has to be a new purchase.</p>
-
       <details class="reflect reveal" open>
         <summary>Reflection<span>What I learned, and how it connects</span></summary>
         <div class="reflect-body">
-          <p>I was born in Virginia, but I grew up in Bangalore, India. In 2021 my life moved to Utah, and I finished high school at Hillcrest. I speak five languages, and I've spent most of my life somewhere between cultures. At the U I built an app through TECHNOVATION Girls with teammates in Texas and California and a mentor from Amazon. As a Resident Advisor, I look after a whole floor of people from different backgrounds. In a lot of cultures, including the one I grew up in, clothes get re-worn, altered, handed down and borrowed all the time. Not every outfit has to be a new purchase, and a styling app shouldn't act like it is. Borrowing is better for the planet and more fun with friends, so it's both halves of my challenge, Sustainability and Joy of Living, in one habit.</p>
-          <p>That's why "Borrow, don't buy" was part of Eco Stylist from the start. Sharing clothes with friends is an old habit, and the app just makes it easier to see what your friend has and ask for it. Our testers also pushed hard for control over who sees their closet, so privacy settings became a big part of the social side. Designing for people whose habits aren't mine meant asking first. Every time.</p>
+          <p>I was born in Virginia, grew up in Bangalore, India, and moved to Utah in 2021. I speak five languages, and I've spent most of my life somewhere between cultures. That's why "Borrow, don't buy" was part of Eco Stylist from the start, along with the privacy controls our testers asked for. Being a Resident Advisor for a floor of people from different backgrounds taught me to ask before assuming how anyone dresses, shops or shares.</p>
         </div>
       </details>
       <p class="bridge reveal">Asking people first kept leading me to the ones who usually don't get asked.</p>
@@ -496,16 +495,12 @@
         <figure class="reveal"><div class="ph-wrap"><div class="ph"><b>Kahlert Impact Prize</b><code>kahlert-impact.jpg</code></div><img src="images/kahlert-impact.jpg" alt="Kahlert Impact Prize recipients with faculty" loading="lazy" onerror="this.hidden=true" /></div><figcaption>Kahlert Impact Prize recipients</figcaption></figure>
       </div>
 
-      <p class="cue reveal">None of them started from a technology. They started from a person.</p>
-
       <details class="reflect reveal" open>
         <summary>Reflection<span>What I learned, and how it connects</span></summary>
         <div class="reflect-body">
-          <p>Giving back is the part of all this that means the most to me. Looking back, every hackathon I did was for someone going through something hard. Pebble gave nonverbal students a way to choose their own words. PiecesOfThem was for parents of kids with Sanfilippo syndrome, a rare disease. It turns their voice memos and journals into clinical evidence, so what they notice at home gets taken seriously. CommunityFlow AI was for hospital staff whose requests kept falling through the cracks between forms, email and Excel. None of them started from a technology. They started from a person.</p>
-          <p>I wanted to open doors on my own campus too. As VP of the Kahlert Technology Initiative, I brought leaders from Lucid, Adobe, Zions, DeepSee.ai and NVIDIA to the U so students could meet them in person. I co-chaired the Student AI Symposium for 150+ people, then wrote a playbook, funded by OpenAI, so students at other schools can run their own. And as an AI intern with the One-U Responsible AI Initiative, I prototyped the university's chatbot. Making someone's hard day a little easier is the best feeling I know, and it's the reason I want to keep doing this long after I graduate. Eco Stylist comes from the same place. Looking put-together shouldn't depend on how much you can spend. Joy of Living should be for everyone.</p>
+          <p>Giving back is the part of all this that means the most to me. Pebble gave nonverbal students a way to choose their own words. PiecesOfThem helps parents of kids with Sanfilippo syndrome get what they notice at home taken seriously. As VP of the Kahlert Technology Initiative I brought leaders from Lucid, Adobe, Zions, DeepSee.ai and NVIDIA to campus, and I co-chaired a Student AI Symposium for 150+ people. Making someone's hard day a little easier is the best feeling I know.</p>
         </div>
       </details>
-      <p class="bridge reveal">So here's where it all ends up.</p>
     </section>
 
     <!-- ══════════════ CLOSING ══════════════ -->
@@ -539,22 +534,12 @@
       <details class="reflect reveal" open>
         <summary>Closing reflection<span>The program as a whole</span></summary>
         <div class="reflect-body">
-          <p>GCSP asked me to pick one problem and keep coming back to it for three years, and that changed how I build. Research taught me to answer from what's real before making anything up. Consulting and FinTech made me ask who's paying, and whether it works for them. Art and accessibility taught me to keep the person in charge. Service kept showing me who gets left out, and it's the part I care about most. It all ended up in Eco Stylist: Sustainability and Joy of Living in one app that helps people wear what they already own, built closet-first because our users asked for it.</p>
-          <p>I used to judge a project by what it could do. Now I care more about whether people actually use it, whether they come back to it, and whether it leaves them in control of the choices that matter to them. I've learned to throw away a working design when users show me a better one, like when we turned off web matching in Eco Stylist. Next, I want to run the trust study from my thesis and find out if I'm right. Then bring all of it into every product I work on.</p>
+          <p>When I joined GCSP in October 2023, I signed up under Cybersecurity. Three years later, my challenge is about something much closer to me: what we wear, and why we keep buying more. My mom was a textile designer, so maybe it's no surprise I ended up here.</p>
+          <p>I came in thinking a good project was one that could do a lot. I'm leaving thinking a good project is one people actually use, that leaves them in charge, and that someone would miss if it were gone. Eco Stylist taught me that the hard way, when we turned off web matching because our users showed us something better.</p>
           <p>This whole thing started with a closet full of clothes and nothing to wear. I'd like to keep building until that sentence stops being true.</p>
         </div>
       </details>
 
-      <details class="reflect reveal" open>
-        <summary>Archive<span>Before the U</span></summary>
-        <div class="reflect-body archive-grid">
-          <div><h4>Hoga Kal Sunehra</h4><p>National TV singing honor, 2020</p></div>
-          <div><h4>Hillcrest High School</h4><p>Girls Who Code · National Honor Society · Psychology Club founder &amp; president · Career Club president · Art Club VP · Earth Club officer</p></div>
-          <div><h4>Delhi Public School</h4><p>House / Class Prefect · Music Team · Bulletin Board Design Lead · Art Coordinator · IT Support</p></div>
-          <div><h4>Pre-college volunteering</h4><p>National Service Scheme educator · Global Cancer Concern India · Samarthanam Trust for the Disabled · SOS Children's Villages · Kerala cyclone fundraiser · Help Ukraine donations</p></div>
-          <div><h4>Web Content Writer</h4><p>Bloody Donuts, 2022</p></div>
-        </div>
-      </details>
     </section>
 
     <!-- ══════════════ CONTACT ══════════════ -->
