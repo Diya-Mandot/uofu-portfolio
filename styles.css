@@ -1957,3 +1957,4 @@ body { overflow-x: hidden; }
 .photo-shot .ph-wrap { aspect-ratio: 1280 / 759; border-radius: var(--card-r); box-shadow: 0 1px 2px rgba(26,23,20,.04), 0 10px 30px -12px rgba(26,23,20,.18); }
 .photo-shot figcaption { margin-top: .75rem; font-family: var(--font-quote); font-style: italic; font-size: .95rem; color: var(--text-mid); }
 .yr-thumb { display: block; width: 160px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; border: 1px solid var(--divider); margin-bottom: .6rem; }
+.theme-tag--minor { border-style: dashed; color: var(--text-light); font-weight: 500; }
