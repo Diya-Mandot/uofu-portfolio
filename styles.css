@@ -1946,3 +1946,8 @@ body { overflow-x: hidden; }
 @media (min-width: 761px) { .photo-portrait { margin-left: calc(9.5rem + 1.75rem); } }
 .photo-wide .ph-wrap { aspect-ratio: 16 / 8; }
 .photo-wide { margin-top: var(--grid-gap); }
+
+/* service: 2 × 2 photo grid */
+.photo-pair--four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.photo-pair--four .ph-wrap { aspect-ratio: 4 / 3; }
+@media (max-width: 680px) { .photo-pair--four { grid-template-columns: 1fr; } }
