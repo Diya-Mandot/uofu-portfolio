@@ -50,10 +50,10 @@ Uses `devday-team.jpg`, `kahlert-karl-sun.jpg`, `kahlert-william-barkley.jpg`, `
 | `rock-the-routine-guide.jpg` | ✅ | First page of the Rock the Routine feature guide |
 | `piecesofthem.jpg` | ✅ | 1st place certificate, University of Utah × OpenAI hackathon |
 | `communityflow.jpg` | ✅ | Team photo, Intermountain Health hackathon (CommunityFlow AI) |
-| `wearth-model.jpg` | ✅ | Wearth × thrift stores partner model one-pager |
+| `wearth-model.jpg` | ✅ | Wearth × thrift stores partner model one-pager. Not on the page (Dec 2026): Wearth is part of Eco Stylist, so it was cut as a repeat. |
 | `kahlert-karl-sun.jpg` | ✅ | With Karl Sun (Lucid), Kahlert speaker series |
-| `kahlert-fireside.jpg` | ✅ | Diya hosting a fireside chat, Kahlert speaker series (Business photo pair) |
-| `kahlert-group.jpg` | ✅ | Group photo after a Kahlert speaker event (Business photo pair) |
+| `kahlert-fireside.jpg` | ✅ | Diya hosting a fireside chat, Kahlert speaker series (moved to the Service photo pair, beside the Impact Prize) |
+| `kahlert-group.jpg` | ✅ | Group photo after a Kahlert speaker event. Not on the page right now (Kahlert moved to Service, which has room for one photo of it) |
 | `kahlert-william-barkley.jpg` | ✅ | With William Barkley (NVIDIA) |
 | `fintech-evidence.png` | ⬜ | A FinTech class paper, slide or presentation (the GCSP plan asks for this) |
 
@@ -71,7 +71,7 @@ Uses `devday-team.jpg`, `kahlert-karl-sun.jpg`, `kahlert-william-barkley.jpg`, `
 | `ai-symposium.jpg` | ✅ | Speakers and organizers, Student AI Symposium |
 | `symposium-playbook.jpg` | ✅ | First page of the Student AI Symposium Playbook proposal for OpenAI |
 | `swe.jpg` | ⬜ | Society of Women Engineers event |
-| `kahlert-impact.jpg` | ✅ | Kahlert Impact Prize recipients |
+| `kahlert-impact.jpg` | ✅ | Kahlert Impact Prize recipients (Service photo pair) |
 | `pebble-group.jpg` | ✅ | Minds & Machines hackathon group photo |
 
 ## Closing

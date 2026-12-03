@@ -9,9 +9,9 @@ Plain HTML/CSS/JS, no build step, deployed by GitHub Pages from `main` (root).
 
 ## Content rules
 - Never invent facts, numbers, hours, courses, awards or quotes. Sources so far: Diya's brief, her resume, her honors thesis (Desktop/Mandot_Diya_EcoStylist_Honors_Thesis), the Eco Stylist poster + Beta deck + user study, and the old portfolio.
-- Anything still missing is a visible `<mark class="todo">…</mark>` (gold highlight). `grep -n 'class="todo"' index.html` lists them.
+- No TODO marks on the page (Diya, Dec 2026). If a fact is missing, leave that item off rather than flag it.
 - Photos use fixed filenames in `images/` (see `images/README.md`; keep it current). Each photo sits in `.ph-wrap` with a `.ph` placeholder label; `onerror` hides a missing image so the placeholder shows.
-- Service hours: set `data-hours="NN"` on `#hoursMeter` and replace the `__` TODO with the number.
+- Service hours: the `#hoursMeter` block is commented out in the Service section until Diya gives the total; restore it with `data-hours="NN"`.
 - Each mindset section: `.mtag` label, h2, `.connect` line, `.mosaic`, `.receipts`, `details.reflect` (1–2 paragraphs; the rubric grades it).
 
 ## Rubric (25 pts, 18 to pass)

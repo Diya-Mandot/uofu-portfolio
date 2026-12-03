@@ -19,8 +19,6 @@
   --accent-soft:  #F6EDEB;
   --dark:         #1A1714;
   --nav-bg:       rgba(255,255,255,.92);
-  --todo-bg:      #FBEAB0;
-  --todo-text:    #6B4E00;
   --dot-build:    #9A5F59;
   --dot-role:     #6F8794;
   --dot-award:    #C39A2E;
@@ -1464,7 +1462,7 @@ a:focus-visible, button:focus-visible {
   --divider: #37302C; --border-strong: #4A423D;
   --accent: #E0A49D; --accent-soft: #3A2A28; --accent-line: #4C3532;
   --dark: #0F0C0B; --nav-bg: rgba(31,27,25,.9);
-  --todo-bg: #4A3B12; --todo-text: #F6DE95;
+
   color-scheme: dark;
 }
 @media (prefers-color-scheme: dark) {
@@ -1475,7 +1473,7 @@ a:focus-visible, button:focus-visible {
     --divider: #37302C; --border-strong: #4A423D;
     --accent: #E0A49D; --accent-soft: #3A2A28; --accent-line: #4C3532;
     --dark: #0F0C0B; --nav-bg: rgba(31,27,25,.9);
-    --todo-bg: #4A3B12; --todo-text: #F6DE95;
+
     color-scheme: dark;
   }
 }
@@ -1587,9 +1585,6 @@ body { overflow-x: hidden; }
 .reflect-body p { line-height: var(--lh-body); color: var(--text-body); }
 .reflect-body strong { color: var(--text); }
 
-/* ── TODO marker ── */
-.todo { background: var(--todo-bg); color: var(--todo-text); border-radius: 4px; padding: .05em .35em; font-size: .92em; font-weight: 600; font-style: normal; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
-.todo::before { content: 'TODO · '; font-weight: 800; }
 
 /* ── timeline: four year cards (Awards card, reused) ── */
 .timeline-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--grid-gap); }
@@ -1770,3 +1765,124 @@ body { overflow-x: hidden; }
 
 /* once a photo loads, its placeholder never shows through */
 .ph-wrap.zoomable > .ph { display: none; }
+
+/* ── mindset "Year by year" rail: same rhythm as the top timeline ── */
+.yr-rail { padding-bottom: .5rem; }
+.yr-rail .award-group-title { margin-bottom: .25rem; }
+.yr-row {
+  display: grid; grid-template-columns: 8.5rem minmax(0, 1fr); gap: 1.75rem;
+  padding: 1.35rem 0; border-top: 1px solid var(--divider);
+}
+.yr-row:first-of-type { border-top: 0; }
+.yr-when h3 { font-family: var(--font-serif); font-size: 2rem; font-weight: 700; line-height: 1; letter-spacing: -0.02em; color: var(--text); }
+.yr-when .section-label { margin-top: .4rem; }
+.yr-when--text h3 { font-size: 1.5rem; }
+.yr-items { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.1rem 2rem; align-content: start; }
+.yr-item { position: relative; padding-left: 1.1rem; }
+.yr-item::before {
+  content: ''; position: absolute; left: 0; top: .5em; width: 7px; height: 7px; border-radius: 50%;
+  background: var(--dot-role);
+}
+.yr-item.b::before { background: var(--dot-build); }
+.yr-item.a::before { background: var(--dot-award); }
+.yr-item-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: .15rem .55rem; }
+.yr-name { font-weight: 600; color: var(--text); font-size: .95rem; line-height: 1.35; }
+.yr-meta { font-size: var(--fs-small); color: var(--text-light); }
+.yr-item-head .lead-badge { padding: .05rem .55rem; align-self: center; }
+.yr-desc { font-size: var(--fs-small); line-height: 1.5; color: var(--text-body); margin-top: .25rem; }
+@media (max-width: 760px) {
+  .yr-row { grid-template-columns: 1fr; gap: .9rem; }
+  .yr-when { display: flex; align-items: baseline; gap: .75rem; }
+  .yr-when .section-label { margin-top: 0; }
+  .yr-items { grid-template-columns: 1fr; }
+}
+
+/* ══════════════════════════════════════════════
+   EDITORIAL PASS (Dec 2026)
+   Reading serif for prose, drop caps, big numerals,
+   flatter cards and hairline rules. Delete this block to undo.
+══════════════════════════════════════════════ */
+
+/* sections breathe more, and each mindset opens on a hairline */
+.frame > section { padding-top: calc(var(--section-y) * 1.15); }
+#research, #multidisciplinary, #business, #multicultural, #service, #closing {
+  border-top: 1px solid var(--divider);
+  margin-top: calc(var(--section-y) * .5);
+}
+
+/* mindset opener: numeral on its own line, kicker beside the rule */
+.section-header .section-label .num {
+  display: block; margin: 0 0 .6rem;
+  font: italic 400 clamp(3.5rem, 2.6rem + 3vw, 5.25rem)/.85 var(--font-serif);
+  color: var(--accent);
+}
+.section-header .h2 { font-size: clamp(2.25rem, 1.5rem + 2.6vw, 3.25rem); line-height: 1.05; }
+.section-header .body {
+  font-family: var(--font-quote); font-size: 1.25rem; line-height: 1.55;
+  color: var(--text-mid); max-width: 52ch; margin-top: .9rem;
+}
+
+/* intro prose reads like an essay */
+.about-text .body { font-family: var(--font-quote); font-size: 1.15rem; line-height: 1.7; }
+
+/* cards: flatter, quieter */
+.award-group, .project-card, .lead-card, .glance-stat { box-shadow: none; }
+
+/* year-by-year rail: an editorial table, not a card */
+.yr-rail {
+  background: transparent; border: 0; border-radius: 0; box-shadow: none;
+  padding: 0; border-top: 2px solid var(--text); border-bottom: 1px solid var(--divider);
+  margin-top: 2.5rem;
+}
+.yr-rail .award-group-title { padding-top: .9rem; margin-bottom: 0; }
+.yr-row { grid-template-columns: 9.5rem minmax(0, 1fr); padding: 1.6rem 0; }
+.yr-when h3 { font-weight: 500; font-style: italic; font-size: 2.4rem; color: var(--accent); }
+.yr-when--text h3 { font-size: 1.75rem; }
+
+/* captions in italic serif */
+.photo-pair figcaption, .screen figcaption {
+  font-family: var(--font-quote); font-style: italic; font-weight: 400;
+  font-size: .95rem; color: var(--text-mid);
+}
+
+/* reflections: the essay part of each section */
+.reflect { border-top: 0; border-bottom: 0; margin-top: 3rem; }
+.reflect summary {
+  font-size: var(--fs-label); font-weight: 600; letter-spacing: .14em; text-transform: uppercase;
+  color: var(--accent); padding: 0 0 1.1rem; display: flex; align-items: center; gap: .9rem;
+}
+.reflect summary::before { content: ''; width: 2.5rem; height: 1px; background: var(--accent); flex-shrink: 0; order: -1; }
+.reflect summary span {
+  font-family: var(--font-quote); font-style: italic; font-size: 1rem; font-weight: 400;
+  letter-spacing: 0; text-transform: none; color: var(--text-light);
+}
+.reflect-body { max-width: 66ch; gap: 1.15rem; padding-bottom: .5rem; }
+.reflect-body > p {
+  font-family: var(--font-quote); font-size: 1.15rem; line-height: 1.75; color: var(--text-body);
+}
+.reflect-body:not(.archive-grid) > p:first-child::first-letter {
+  float: left; font: 500 4.1em/.8 var(--font-serif); color: var(--accent);
+  margin: .08em .1em 0 0; padding-top: .04em;
+}
+.reflect-body strong { font-weight: 500; font-style: italic; color: var(--accent); }
+
+/* closing: the thesis line gets the stage */
+.closing-meet { font-family: var(--font-serif); font-size: clamp(1.75rem, 1.2rem + 2vw, 2.5rem); text-align: center; margin: 3rem 0; }
+
+@media (max-width: 760px) {
+  .yr-row { grid-template-columns: 1fr; }
+  .reflect-body > p { font-size: 1.05rem; }
+}
+
+/* reflections sit in the same column as the year rail's entries */
+@media (min-width: 761px) {
+  .reflect-body:not(.archive-grid) { margin-left: calc(9.5rem + 1.75rem); max-width: 64ch; }
+}
+
+/* featured (dark) card keeps light text in both themes:
+   --white and --pink flip to dark values in dark mode, so use fixed colors here */
+.project-featured-text h3, .project-featured .pstat strong { color: #FFFFFF; }
+.project-featured h3 em { color: #D9B8B5; }
+.project-featured .ptag--award { color: #E8C4C0; background: rgba(217,184,181,.16); }
+.project-featured .hack-link { color: #E8C4C0; }
+.project-featured .hack-link:hover { color: #FFFFFF; }

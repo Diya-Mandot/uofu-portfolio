@@ -16,17 +16,17 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,700;1,400;1,500&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,700;1,400;1,500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
   <!-- bump ?v= on both files after editing them -->
-  <link rel="stylesheet" href="styles.css?v=12" />
+  <link rel="stylesheet" href="styles.css?v=17" />
 </head>
 <body>
   <a class="skip-link" href="#intro">Skip to content</a>
 
   <!--
     Same design system as diya-mandot.vercel.app.
-    Every mindset uses one template: header → feature card → two lists → photo pair → reflection.
-    Missing content: <mark class="todo">. Photos: images/README.md.
+    Every mindset uses one template: header → feature card → year-by-year rail → photos → reflection.
+    Photos: images/README.md.
   -->
 
   <div class="frame">
@@ -196,7 +196,7 @@
           <h3>2025</h3><p class="section-label">Junior</p>
           <ul class="year-list">
             <li>WGU ML/AI + SWE</li><li>Zions Bank IT</li><li>Goff Scholar</li><li>CacheAI</li><li>Outlier</li><li>AI Symposium Co-Chair</li>
-            <li class="b">U of U ML research</li><li class="b">BioGraphRAG published</li><li class="b">Cache simulator</li>
+            <li class="b">U of U chatbot prototype</li><li class="b">BioGraphRAG published</li><li class="b">Cache simulator</li>
           </ul>
         </div>
         <div class="award-group year-card reveal">
@@ -227,7 +227,7 @@
     <!-- ══════════════ 01 · RESEARCH ══════════════ -->
     <section id="research">
       <div class="section-header reveal">
-        <span class="section-label"><span class="num">01</span> · Talent / Research</span>
+        <span class="section-label"><span class="num">01</span>Talent / Research</span>
         <h2 class="h2">Retrieval first, <em>recommendation second.</em></h2>
         <p class="body">My research is AI that answers from real data instead of guessing. Eco Stylist points that idea at a closet: it retrieves what you already own before it suggests anything new.</p>
       </div>
@@ -259,26 +259,23 @@
         </div>
       </div>
 
-      <div class="awards-grid mindset-lists">
-        <div class="award-group reveal">
-          <h3 class="award-group-title">Research &amp; builds</h3>
-          <ul class="award-list">
-            <li class="award"><span class="award-badge">2nd</span><div class="award-body"><div class="award-head"><span class="award-name">Fashionistas · AI stylist agent</span><span class="award-meta">Codex DevDay Utah</span></div><p class="award-desc">Plans an outfit from your closet, the weather and the occasion. Built in under 24 hours.</p></div></li>
-            <li class="award"><span class="award-badge award-badge--year">'24</span><div class="award-body"><div class="award-head"><span class="award-name">BioGraphRAG</span><span class="award-meta">Published Jul 2025</span></div><p class="award-desc">Biomedical knowledge graphs + LLMs via GraphRAG, on Nebula Graph.</p></div></li>
-            <li class="award"><span class="award-badge award-badge--year">'26</span><div class="award-body"><div class="award-head"><span class="award-name">Rare-disease RAG</span><span class="award-meta">Utah AI Convergence</span></div><p class="award-desc">Conference talk on Sanfilippo syndrome research.</p></div></li>
-            <li class="award"><span class="award-badge award-badge--year">'24</span><div class="award-body"><div class="award-head"><span class="award-name">Summer of Code</span></div><p class="award-desc">Knowledge graphs + RAG for medical question answering.</p></div></li>
-            <li class="award"><span class="award-badge award-badge--year">'25</span><div class="award-body"><div class="award-head"><span class="award-name">Cache Cost Calculator</span></div><p class="award-desc">A cache simulator in Java.</p></div></li>
-          </ul>
-        </div>
-        <div class="award-group reveal">
-          <h3 class="award-group-title">Research &amp; engineering roles</h3>
-          <ul class="award-list">
-            <li class="award"><span class="award-badge award-badge--year">'26</span><div class="award-body"><div class="award-head"><span class="award-name">Summer Analyst · Goldman Sachs</span><span class="award-meta">Jun–Aug 2026</span></div><p class="award-desc">Tax Engineering: RFC Automation, full-stack React/Java with Spring Boot Batch.</p></div></li>
-            <li class="award"><span class="award-badge award-badge--year">'25</span><div class="award-body"><div class="award-head"><span class="award-name">ML/AI Intern · WGU</span><span class="award-meta">Aug 2025–Mar 2026</span></div><p class="award-desc">Databricks RAG evaluation framework, 40+ trace evaluations. Earlier: Associate SWE Intern.</p></div></li>
-            <li class="award"><span class="award-badge award-badge--year">'25</span><div class="award-body"><div class="award-head"><span class="award-name">ML &amp; AI Research Assistant</span><span class="award-meta">University of Utah</span></div><p class="award-desc">RAG chatbot over structured data, May–Aug 2025.</p></div></li>
-            <li class="award"><span class="award-badge award-badge--year">'24</span><div class="award-body"><div class="award-head"><span class="award-name">ML/AI Intern · CourtEasy.ai</span><span class="award-meta">Nov 2024–Jul 2025</span></div><p class="award-desc">Plus Garje Marathi Global (project intern) and Outlier (LLM trainer).</p></div></li>
-          </ul>
-        </div>
+      <div class="award-group yr-rail mindset-lists reveal">
+        <h3 class="award-group-title">Year by year</h3>
+        <div class="yr-row"><div class="yr-when"><h3>2024</h3><p class="section-label">Sophomore</p></div><ul class="yr-items">
+          <li class="yr-item b"><div class="yr-item-head"><span class="yr-name">Summer of Code</span></div><p class="yr-desc">Knowledge graphs + RAG for medical question answering.</p></li>
+          <li class="yr-item b"><div class="yr-item-head"><span class="yr-name">BioGraphRAG</span><span class="yr-meta">Published Jul 2025</span></div><p class="yr-desc">Biomedical knowledge graphs + LLMs via GraphRAG, on Nebula Graph.</p></li>
+          <li class="yr-item r"><div class="yr-item-head"><span class="yr-name">ML/AI Intern · CourtEasy.ai</span><span class="yr-meta">Nov 2024–Jul 2025</span></div><p class="yr-desc">Plus Garje Marathi Global (project intern) and Outlier (LLM trainer).</p></li>
+        </ul></div>
+        <div class="yr-row"><div class="yr-when"><h3>2025</h3><p class="section-label">Junior</p></div><ul class="yr-items">
+          <li class="yr-item r"><div class="yr-item-head"><span class="yr-name">AI Intern · One-U Responsible AI</span><span class="yr-meta">May–Aug 2025</span></div><p class="yr-desc">Prototyped the University of Utah's chatbot: RAG over structured university data.</p></li>
+          <li class="yr-item r"><div class="yr-item-head"><span class="yr-name">ML/AI Intern · WGU</span><span class="yr-meta">Aug 2025–Mar 2026</span></div><p class="yr-desc">Databricks RAG evaluation framework, 40+ trace evaluations. Earlier: Associate SWE Intern.</p></li>
+          <li class="yr-item b"><div class="yr-item-head"><span class="yr-name">Cache Cost Calculator</span></div><p class="yr-desc">A cache simulator in Java.</p></li>
+        </ul></div>
+        <div class="yr-row"><div class="yr-when"><h3>2026</h3><p class="section-label">Senior</p></div><ul class="yr-items">
+          <li class="yr-item a"><div class="yr-item-head"><span class="yr-name">Fashionistas · AI stylist agent</span><span class="yr-meta">Codex DevDay Utah</span><span class="lead-badge">2nd</span></div><p class="yr-desc">Plans an outfit from your closet, the weather and the occasion. Built in under 24 hours.</p></li>
+          <li class="yr-item b"><div class="yr-item-head"><span class="yr-name">Rare-disease RAG</span><span class="yr-meta">Utah AI Convergence</span></div><p class="yr-desc">Conference talk on Sanfilippo syndrome research.</p></li>
+          <li class="yr-item r"><div class="yr-item-head"><span class="yr-name">Summer Analyst · Goldman Sachs</span><span class="yr-meta">Jun–Aug 2026</span></div><p class="yr-desc">Tax Engineering: RFC Automation, full-stack React/Java with Spring Boot Batch.</p></li>
+        </ul></div>
       </div>
 
       <div class="screens reveal">
@@ -290,7 +287,7 @@
         </div>
       </div>
 
-      <details class="reflect reveal">
+      <details class="reflect reveal" open>
         <summary>Reflection<span>What I learned, and how it connects</span></summary>
         <div class="reflect-body">
           <p>My research is retrieval-augmented generation: AI that answers from real data instead of guessing. From BioGraphRAG and rare-disease work to RAG evaluation at WGU, the lesson kept repeating: a model is only as good as what it retrieves. Eco Stylist uses that idea on a closet. Each item becomes a vector, so the app retrieves what you own before it suggests anything new. <strong>Retrieval first, recommendation second. That is how clothes stay in use.</strong></p>
@@ -302,7 +299,7 @@
     <!-- ══════════════ 02 · MULTIDISCIPLINARY ══════════════ -->
     <section id="multidisciplinary">
       <div class="section-header reveal">
-        <span class="section-label"><span class="num">02</span> · Multidisciplinary</span>
+        <span class="section-label"><span class="num">02</span>Multidisciplinary</span>
         <h2 class="h2">If it doesn't feel good, <em>nobody opens it twice.</em></h2>
         <p class="body">Sustainable fashion is a behavior problem. Consulting, design and accessibility work taught me to build for how people actually behave.</p>
       </div>
@@ -317,26 +314,25 @@
         </div>
       </div>
 
-      <div class="awards-grid mindset-lists">
-        <div class="award-group reveal">
-          <h3 class="award-group-title">Business, art &amp; design</h3>
-          <ul class="award-list">
-            <li class="award"><span class="award-badge award-badge--year">'25</span><div class="award-body"><div class="award-head"><span class="award-name">Goff Scholar</span><span class="award-meta">Aug 2025–Feb 2026</span></div><p class="award-desc">Consulting for Korn Ferry, Pantry Products, Make Salt Lake and the West High School Clinic.</p></div></li>
-            <li class="award"><span class="award-badge award-badge--year">'24</span><div class="award-body"><div class="award-head"><span class="award-name">Adobe Creative Cloud Consultant</span><span class="award-meta">Jun 2024–Feb 2026</span></div><p class="award-desc">Workshops and campus adoption.</p></div></li>
-            <li class="award"><span class="award-badge award-badge--year">'23</span><div class="award-body"><div class="award-head"><span class="award-name">Culture Wars · UCLA</span><span class="award-meta">Nov 2023</span></div><p class="award-desc">Five paintings on social issues, exhibited.</p></div></li>
-            <li class="award"><span class="award-badge award-badge--year">'23</span><div class="award-body"><div class="award-head"><span class="award-name">Journal Editor</span><span class="award-meta">Oct 2023–Jun 2024</span></div><p class="award-desc">Hinckley Editorial Journal Board.</p></div></li>
-            <li class="award"><span class="award-badge award-badge--year">'25</span><div class="award-body"><div class="award-head"><span class="award-name">IT Intern · Zions Bancorporation</span><span class="award-meta">May 2025–Mar 2026</span></div><p class="award-desc">Audit, access management, cybersecurity and risk compliance.</p></div></li>
-          </ul>
-        </div>
-        <div class="award-group reveal">
-          <h3 class="award-group-title">Courses &amp; certifications</h3>
-          <ul class="award-list">
-            <li class="award"><span class="award-badge award-badge--wide">HON</span><div class="award-body"><div class="award-head"><span class="award-name">Honors IT courses</span></div><p class="award-desc">Honors Core Thematic: Evil · Humans &amp; Animals. Plus Ethics and Human Nature, Aging and the Arts.</p></div></li>
-            <li class="award"><span class="award-badge award-badge--wide">CS</span><div class="award-body"><div class="award-head"><span class="award-name">Design &amp; ethics</span></div><p class="award-desc">Ethics in Computing · Intro to Design Thinking · Design Ecologies · AI for Human-Centered Computing.</p></div></li>
-            <li class="award"><span class="award-badge award-badge--year">'25</span><div class="award-body"><div class="award-head"><span class="award-name">Prompt Engineering &amp; Programming with OpenAI</span><span class="award-meta">Columbia+</span></div><p class="award-desc"><a href="images/columbia-certificate.jpg" target="_blank" rel="noopener" class="award-project">Certificate</a></p></div></li>
-            <li class="award"><span class="award-badge">×7</span><div class="award-body"><div class="award-head"><span class="award-name">Adobe certifications</span><span class="award-meta">Aug 2024</span></div><p class="award-desc">Data Storytelling, Presentation Design, Health &amp; Science Communication and four more.</p></div></li>
-          </ul>
-        </div>
+      <div class="award-group yr-rail mindset-lists reveal">
+        <h3 class="award-group-title">Year by year</h3>
+        <div class="yr-row"><div class="yr-when"><h3>2023</h3><p class="section-label">Freshman</p></div><ul class="yr-items">
+          <li class="yr-item r"><div class="yr-item-head"><span class="yr-name">Journal Editor</span><span class="yr-meta">Oct 2023–Jun 2024</span></div><p class="yr-desc">Hinckley Editorial Journal Board.</p></li>
+          <li class="yr-item b"><div class="yr-item-head"><span class="yr-name">Culture Wars · UCLA</span><span class="yr-meta">Nov 2023</span></div><p class="yr-desc">Five paintings on social issues, exhibited.</p></li>
+        </ul></div>
+        <div class="yr-row"><div class="yr-when"><h3>2024</h3><p class="section-label">Sophomore</p></div><ul class="yr-items">
+          <li class="yr-item r"><div class="yr-item-head"><span class="yr-name">Adobe Creative Cloud Consultant</span><span class="yr-meta">Jun 2024–Feb 2026</span></div><p class="yr-desc">Workshops and campus adoption.</p></li>
+          <li class="yr-item a"><div class="yr-item-head"><span class="yr-name">Adobe certifications</span><span class="yr-meta">Aug 2024</span><span class="lead-badge">×7</span></div><p class="yr-desc">Data Storytelling, Presentation Design, Health &amp; Science Communication and four more.</p></li>
+        </ul></div>
+        <div class="yr-row"><div class="yr-when"><h3>2025</h3><p class="section-label">Junior</p></div><ul class="yr-items">
+          <li class="yr-item r"><div class="yr-item-head"><span class="yr-name">IT Intern · Zions Bancorporation</span><span class="yr-meta">May 2025–Mar 2026</span></div><p class="yr-desc">Audit, access management, cybersecurity and risk compliance.</p></li>
+          <li class="yr-item r"><div class="yr-item-head"><span class="yr-name">Goff Scholar</span><span class="yr-meta">Aug 2025–Feb 2026</span></div><p class="yr-desc">Consulting for Korn Ferry, Pantry Products, Make Salt Lake and the West High School Clinic.</p></li>
+          <li class="yr-item a"><div class="yr-item-head"><span class="yr-name">Prompt Engineering &amp; Programming with OpenAI</span><span class="yr-meta">Columbia+</span></div><p class="yr-desc"><a href="images/columbia-certificate.jpg" target="_blank" rel="noopener" class="award-project">Certificate</a></p></li>
+        </ul></div>
+        <div class="yr-row"><div class="yr-when yr-when--text"><h3>Courses</h3><p class="section-label">Across all years</p></div><ul class="yr-items">
+          <li class="yr-item b"><div class="yr-item-head"><span class="yr-name">Honors IT courses</span></div><p class="yr-desc">Honors Core Thematic: Evil · Humans &amp; Animals. Plus Ethics and Human Nature, Aging and the Arts.</p></li>
+          <li class="yr-item b"><div class="yr-item-head"><span class="yr-name">Design &amp; ethics</span></div><p class="yr-desc">Ethics in Computing · Intro to Design Thinking · Design Ecologies · AI for Human-Centered Computing.</p></li>
+        </ul></div>
       </div>
 
       <div class="photo-pair">
@@ -344,7 +340,7 @@
         <figure class="reveal"><div class="ph-wrap"><div class="ph"><b>Diya's paintings</b><code>paintings.jpg</code></div><img src="images/paintings.jpg" alt="Two of Diya's acrylic portraits hanging on a wall" loading="lazy" onerror="this.hidden=true" /></div><figcaption>Two of my acrylic portraits</figcaption></figure>
       </div>
 
-      <details class="reflect reveal">
+      <details class="reflect reveal" open>
         <summary>Reflection<span>What I learned, and how it connects</span></summary>
         <div class="reflect-body">
           <p>As a Goff Scholar I consulted for Korn Ferry, Pantry Products, Make Salt Lake and the West High School Clinic on revenue growth and operations. At Zions I worked on audit and access management, and as an Adobe consultant I ran workshops to get people on campus using the tools. Across all three, the question was rarely "does it work?" It was "will people use it, and does it fit how they already work?"</p>
@@ -356,7 +352,7 @@
     <!-- ══════════════ 03 · BUSINESS ══════════════ -->
     <section id="business">
       <div class="section-header reveal">
-        <span class="section-label"><span class="num">03</span> · Viable Business / Entrepreneurship</span>
+        <span class="section-label"><span class="num">03</span>Viable Business / Entrepreneurship</span>
         <h2 class="h2">A business that works <em>without selling more.</em></h2>
         <p class="body">Eco Stylist has to work as a business without selling more clothes. Every competition taught me to check the idea with real people before building it.</p>
       </div>
@@ -371,32 +367,20 @@
         </div>
       </div>
 
-      <div class="awards-grid mindset-lists">
-        <div class="award-group reveal">
-          <h3 class="award-group-title">Competitions &amp; pitches</h3>
-          <ul class="award-list">
-            <li class="award"><span class="award-badge">1st</span><div class="award-body"><div class="award-head"><span class="award-name">PiecesOfThem</span><span class="award-meta">OpenAI × U of U</span></div><p class="award-desc">Agentic RAG that turns parents' voice memos and journals into clinical evidence for Sanfilippo syndrome. <a href="images/piecesofthem.jpg" target="_blank" rel="noopener" class="award-project">Certificate</a></p></div></li>
-            <li class="award"><span class="award-badge">Top 5</span><div class="award-body"><div class="award-head"><span class="award-name">CommunityFlow AI</span><span class="award-meta">Intermountain Health</span></div><p class="award-desc">Honorable Mention of 40+. Replaced a Forms → email → Excel workflow with AI routing, in 6 hours.</p></div></li>
-            <li class="award"><span class="award-badge award-badge--wide">$15:1</span><div class="award-body"><div class="award-head"><span class="award-name">Wearth thrift partner model</span></div><p class="award-desc">Stores pay only when a closet gap becomes a secondhand sale. <a href="images/wearth-model.jpg" target="_blank" rel="noopener" class="award-project">One-pager</a> <mark class="todo">event</mark></p></div></li>
-          </ul>
-        </div>
-        <div class="award-group reveal">
-          <h3 class="award-group-title">FinTech &amp; ventures</h3>
-          <ul class="award-list">
-            <li class="award"><span class="award-badge award-badge--wide">FIN</span><div class="award-body"><div class="award-head"><span class="award-name">FinTech minor</span><span class="award-meta">Eccles</span></div><p class="award-desc">Intro to Global Fintech · Financial Management · Goff Scholars practicum.</p></div></li>
-            <li class="award"><span class="award-badge award-badge--year">'26</span><div class="award-body"><div class="award-head"><span class="award-name">Product Specialist · Redo</span><span class="award-meta">Sep 2026–now</span></div><p class="award-desc">Product analytics and strategy.</p></div></li>
-            <li class="award"><span class="award-badge award-badge--year">'24</span><div class="award-body"><div class="award-head"><span class="award-name">VP · Kahlert Technology Initiative</span><span class="award-meta">2024–25</span></div><p class="award-desc">Brought Lucid, Adobe, Zions, DeepSee.ai and NVIDIA to campus.</p></div></li>
-            <li class="award"><span class="award-badge award-badge--year">'25</span><div class="award-body"><div class="award-head"><span class="award-name">Project Intern · CacheAI</span><span class="award-meta">May–Jul 2025</span></div><p class="award-desc">Startup. Plus Adobe's Product Pitches Using Generative AI certification.</p></div></li>
-          </ul>
-        </div>
+      <div class="award-group yr-rail mindset-lists reveal">
+        <h3 class="award-group-title">Year by year</h3>
+        <div class="yr-row"><div class="yr-when"><h3>2025</h3><p class="section-label">Junior</p></div><ul class="yr-items">
+          <li class="yr-item r"><div class="yr-item-head"><span class="yr-name">Project Intern · CacheAI</span><span class="yr-meta">May–Jul 2025</span></div><p class="yr-desc">Startup. Plus Adobe's Product Pitches Using Generative AI certification.</p></li>
+        </ul></div>
+        <div class="yr-row"><div class="yr-when"><h3>2026</h3><p class="section-label">Senior</p></div><ul class="yr-items">
+          <li class="yr-item r"><div class="yr-item-head"><span class="yr-name">Product Specialist · Redo</span><span class="yr-meta">Sep 2026–now</span></div><p class="yr-desc">Product analytics and strategy.</p></li>
+        </ul></div>
+        <div class="yr-row"><div class="yr-when yr-when--text"><h3>Alongside</h3><p class="section-label">Coursework</p></div><ul class="yr-items">
+          <li class="yr-item b"><div class="yr-item-head"><span class="yr-name">FinTech minor</span><span class="yr-meta">Eccles</span></div><p class="yr-desc">Intro to Global Fintech · Financial Management · Goff Scholars practicum.</p></li>
+        </ul></div>
       </div>
 
-      <div class="photo-pair">
-        <figure class="reveal"><div class="ph-wrap"><div class="ph"><b>Kahlert fireside chat</b><code>kahlert-fireside.jpg</code></div><img src="images/kahlert-fireside.jpg" alt="Diya hosting a fireside chat with Steve Shillingford, both holding microphones" loading="lazy" style="object-position:center 60%" onerror="this.hidden=true" /></div><figcaption>Fireside chat with Steve Shillingford, CEO of DeepSee.ai · Kahlert speaker series</figcaption></figure>
-        <figure class="reveal"><div class="ph-wrap"><div class="ph"><b>Kahlert speaker series group</b><code>kahlert-group.jpg</code></div><img src="images/kahlert-group.jpg" alt="Diya with Steve Shillingford and organizers after a Kahlert Technology Initiative event" loading="lazy" style="object-position:center 33%" onerror="this.hidden=true" /></div><figcaption>With Steve Shillingford after the talk · Kahlert Technology Initiative</figcaption></figure>
-      </div>
-
-      <details class="reflect reveal">
+      <details class="reflect reveal" open>
         <summary>Reflection<span>What I learned, and how it connects</span></summary>
         <div class="reflect-body">
           <p>Our first Red Rocks idea was all AI and dashboards. One call with the program's director rewrote it, it won first place, and Red Rocks leadership wants to explore making it real. The lesson I keep: <strong>the hardest bug to fix is building the wrong thing.</strong></p>
@@ -408,7 +392,7 @@
     <!-- ══════════════ 04 · MULTICULTURALISM ══════════════ -->
     <section id="multicultural">
       <div class="section-header reveal">
-        <span class="section-label"><span class="num">04</span> · Multiculturalism</span>
+        <span class="section-label"><span class="num">04</span>Multiculturalism</span>
         <h2 class="h2">Many cultures <em>already re-wear.</em></h2>
         <p class="body">Many cultures already re-wear, alter, hand down and share clothes. A styling app should learn from that.</p>
       </div>
@@ -422,27 +406,26 @@
         </div>
       </div>
 
-      <div class="awards-grid mindset-lists">
-        <div class="award-group reveal">
-          <h3 class="award-group-title">Community</h3>
-          <ul class="award-list">
-            <li class="award"><span class="award-badge award-badge--year">'24</span><div class="award-body"><div class="award-head"><span class="award-name">Resident Advisor</span><span class="award-meta">Aug 2024–now</span></div><p class="award-desc">A full floor of residents from different backgrounds.</p></div></li>
-            <li class="award"><span class="award-badge award-badge--wide">CLUB</span><div class="award-body"><div class="award-head"><span class="award-name">Bollywood club</span><span class="award-meta">Ongoing</span></div><p class="award-desc"><mark class="todo">role, events and competitions</mark></p></div></li>
-            <li class="award"><span class="award-badge award-badge--year">'23</span><div class="award-body"><div class="award-head"><span class="award-name">Solace Sanctuary</span><span class="award-meta">Jul 2023</span></div><p class="award-desc">2-day website build on mental health in tech.</p></div></li>
-            <li class="award"><span class="award-badge award-badge--year">'22</span><div class="award-body"><div class="award-head"><span class="award-name">Notes of Encouragement</span><span class="award-meta">XMission</span></div><p class="award-desc">Wrote to students learning English in Mali.</p></div></li>
-          </ul>
-        </div>
-        <div class="award-group reveal">
-          <h3 class="award-group-title">Background</h3>
-          <ul class="award-list">
-            <li class="award"><span class="award-badge award-badge--wide">BLR</span><div class="award-body"><div class="award-head"><span class="award-name">Bangalore → Utah</span></div><p class="award-desc">Delhi Public School, Bangalore South, then Hillcrest High School (IB diploma).</p></div></li>
-            <li class="award"><span class="award-badge">5</span><div class="award-body"><div class="award-head"><span class="award-name">Languages</span></div><p class="award-desc">English · Urdu · Hindi · Kannada · German</p></div></li>
-            <li class="award"><span class="award-badge award-badge--wide">HON</span><div class="award-body"><div class="award-head"><span class="award-name">International Children's Literature</span></div><p class="award-desc">Honors course, international requirement.</p></div></li>
-          </ul>
-        </div>
+      <div class="award-group yr-rail mindset-lists reveal">
+        <h3 class="award-group-title">Year by year</h3>
+        <div class="yr-row"><div class="yr-when yr-when--text"><h3>Before</h3><p class="section-label">High school</p></div><ul class="yr-items">
+          <li class="yr-item r"><div class="yr-item-head"><span class="yr-name">Bangalore → Utah</span></div><p class="yr-desc">Delhi Public School, Bangalore South, then Hillcrest High School (IB diploma).</p></li>
+          <li class="yr-item r"><div class="yr-item-head"><span class="yr-name">Notes of Encouragement</span><span class="yr-meta">XMission · 2022</span></div><p class="yr-desc">Wrote to students learning English in Mali.</p></li>
+        </ul></div>
+        <div class="yr-row"><div class="yr-when"><h3>2023</h3><p class="section-label">Freshman</p></div><ul class="yr-items">
+          <li class="yr-item b"><div class="yr-item-head"><span class="yr-name">Solace Sanctuary</span><span class="yr-meta">Jul 2023</span></div><p class="yr-desc">2-day website build on mental health in tech.</p></li>
+        </ul></div>
+        <div class="yr-row"><div class="yr-when"><h3>2024</h3><p class="section-label">Sophomore</p></div><ul class="yr-items">
+          <li class="yr-item r"><div class="yr-item-head"><span class="yr-name">Resident Advisor</span><span class="yr-meta">Aug 2024–now</span></div><p class="yr-desc">A full floor of residents from different backgrounds.</p></li>
+        </ul></div>
+        <div class="yr-row"><div class="yr-when yr-when--text"><h3>Ongoing</h3><p class="section-label">Throughout</p></div><ul class="yr-items">
+          <li class="yr-item r"><div class="yr-item-head"><span class="yr-name">Bollywood club</span></div></li>
+          <li class="yr-item r"><div class="yr-item-head"><span class="yr-name">Five languages</span></div><p class="yr-desc">English · Urdu · Hindi · Kannada · German</p></li>
+          <li class="yr-item b"><div class="yr-item-head"><span class="yr-name">International Children's Literature</span><span class="yr-meta">Honors</span></div><p class="yr-desc">Honors course, international requirement.</p></li>
+        </ul></div>
       </div>
 
-      <details class="reflect reveal">
+      <details class="reflect reveal" open>
         <summary>Reflection<span>What I learned, and how it connects</span></summary>
         <div class="reflect-body">
           <p>I grew up in Bangalore, finished high school in Utah and speak five languages. At the U I built an app through TECHNOVATION Girls with teammates in Texas and California and a mentor from Amazon, and as a Resident Advisor I look after a full floor of residents from different backgrounds. Many cultures already re-wear, alter, hand down and share clothes, and a styling app should learn from that rather than treat every outfit as a new purchase.</p>
@@ -454,7 +437,7 @@
     <!-- ══════════════ 05 · SERVICE ══════════════ -->
     <section id="service">
       <div class="section-header reveal">
-        <span class="section-label"><span class="num">05</span> · Social Consciousness</span>
+        <span class="section-label"><span class="num">05</span>Social Consciousness</span>
         <h2 class="h2">Looking put-together <em>shouldn't cost money.</em></h2>
         <p class="body">Borrowing and re-styling what you own makes looking put-together possible without spending money.</p>
       </div>
@@ -465,44 +448,41 @@
           <span class="card-label">Nov 2025 · <span class="lead-badge">150+ attendees</span></span>
           <h3>Student AI Symposium · Co-Chair &amp; Host</h3>
           <p>Helped run an AI symposium for 150+ people, then wrote a playbook, funded by OpenAI, so students at other universities can launch their own.</p>
-          <!-- set data-hours="NN" once the number is final -->
-          <div class="meter" id="hoursMeter" data-hours="" data-goal="60">
-            <div class="meter-top"><span class="section-label">Service hours</span><span class="meter-num"><span class="meter-value"><mark class="todo">__</mark></span> <small>/ 60</small></span></div>
+          <!-- Service hours meter hidden until the total is known. To restore, put back:
+          <div class="meter" id="hoursMeter" data-hours="NN" data-goal="60">
+            <div class="meter-top"><span class="section-label">Service hours</span><span class="meter-num"><span class="meter-value">NN</span> <small>/ 60</small></span></div>
             <div class="meter-track" role="progressbar" aria-label="Service hours toward 60" aria-valuemin="0" aria-valuemax="60"><span class="meter-fill"></span></div>
           </div>
+          -->
           <div class="lead-links"><a href="images/symposium-playbook.jpg" target="_blank" rel="noopener" class="lead-link">Playbook →</a></div>
         </div>
       </div>
 
-      <div class="awards-grid mindset-lists">
-        <div class="award-group reveal">
-          <h3 class="award-group-title">Service</h3>
-          <ul class="award-list">
-            <li class="award"><span class="award-badge award-badge--year">'26</span><div class="award-body"><div class="award-head"><span class="award-name">Retirement home volunteer</span></div><p class="award-desc"><mark class="todo">name of the home, hours, what I did</mark></p></div></li>
-            <li class="award"><span class="award-badge award-badge--year">'24</span><div class="award-body"><div class="award-head"><span class="award-name">Resident Advisor</span><span class="award-meta">Aug 2024–now</span></div><p class="award-desc">Community building for a full residence floor.</p></div></li>
-            <li class="award"><span class="award-badge award-badge--year">'23</span><div class="award-body"><div class="award-head"><span class="award-name">Society of Women Engineers</span><span class="award-meta">2023–now</span></div><p class="award-desc">Attendee and organizer.</p></div></li>
-            <li class="award"><span class="award-badge award-badge--wide">$500</span><div class="award-body"><div class="award-head"><span class="award-name">Kahlert Impact Prize</span><span class="award-meta">2026</span></div><p class="award-desc">Kahlert School of Computing, for leadership and tech-community impact.</p></div></li>
-          </ul>
-        </div>
-        <div class="award-group reveal">
-          <h3 class="award-group-title">Tools for people tech skips</h3>
-          <ul class="award-list">
-            <li class="award"><span class="award-badge">Top 4</span><div class="award-body"><div class="award-head"><span class="award-name">Pebble</span></div><p class="award-desc">For nonverbal students.</p></div></li>
-            <li class="award"><span class="award-badge">1st</span><div class="award-body"><div class="award-head"><span class="award-name">PiecesOfThem</span></div><p class="award-desc">For families of children with a rare disease.</p></div></li>
-            <li class="award"><span class="award-badge">Top 5</span><div class="award-body"><div class="award-head"><span class="award-name">CommunityFlow AI</span></div><p class="award-desc">For hospital staff stuck in spreadsheets.</p></div></li>
-          </ul>
-        </div>
+      <div class="award-group yr-rail mindset-lists reveal">
+        <h3 class="award-group-title">Year by year</h3>
+        <div class="yr-row"><div class="yr-when"><h3>2023</h3><p class="section-label">Freshman</p></div><ul class="yr-items">
+          <li class="yr-item r"><div class="yr-item-head"><span class="yr-name">Society of Women Engineers</span><span class="yr-meta">2023–now</span></div><p class="yr-desc">Attendee and organizer.</p></li>
+        </ul></div>
+        <div class="yr-row"><div class="yr-when"><h3>2024</h3><p class="section-label">Sophomore</p></div><ul class="yr-items">
+          <li class="yr-item r"><div class="yr-item-head"><span class="yr-name">VP · Kahlert Technology Initiative</span><span class="yr-meta">2024–25</span></div><p class="yr-desc">Brought leaders from Lucid, Adobe, Zions, DeepSee.ai and NVIDIA to campus so students could meet them.</p></li>
+        </ul></div>
+        <div class="yr-row"><div class="yr-when"><h3>2026</h3><p class="section-label">Senior</p></div><ul class="yr-items">
+          <li class="yr-item a"><div class="yr-item-head"><span class="yr-name">PiecesOfThem</span><span class="yr-meta">OpenAI × U of U</span><span class="lead-badge">1st</span></div><p class="yr-desc">So what parents of a child with a rare disease see at home counts as evidence. <a href="images/piecesofthem.jpg" target="_blank" rel="noopener" class="award-project">Certificate</a></p></li>
+          <li class="yr-item a"><div class="yr-item-head"><span class="yr-name">CommunityFlow AI</span><span class="yr-meta">Intermountain Health</span><span class="lead-badge">Top 5</span></div><p class="yr-desc">So hospital staff stop losing requests between forms, email and Excel.</p></li>
+          <li class="yr-item a"><div class="yr-item-head"><span class="yr-name">Kahlert Impact Prize</span><span class="yr-meta">Kahlert School of Computing</span><span class="lead-badge">$500</span></div><p class="yr-desc">For leadership and tech-community impact.</p></li>
+        </ul></div>
       </div>
 
-      <div class="photo-pair photo-single">
+      <div class="photo-pair">
+        <figure class="reveal"><div class="ph-wrap"><div class="ph"><b>Kahlert fireside chat</b><code>kahlert-fireside.jpg</code></div><img src="images/kahlert-fireside.jpg" alt="Diya hosting a fireside chat with Steve Shillingford, both holding microphones" loading="lazy" style="object-position:center 60%" onerror="this.hidden=true" /></div><figcaption>Fireside chat with Steve Shillingford, CEO of DeepSee.ai · Kahlert speaker series</figcaption></figure>
         <figure class="reveal"><div class="ph-wrap"><div class="ph"><b>Kahlert Impact Prize</b><code>kahlert-impact.jpg</code></div><img src="images/kahlert-impact.jpg" alt="Kahlert Impact Prize recipients with faculty" loading="lazy" onerror="this.hidden=true" /></div><figcaption>Kahlert Impact Prize recipients</figcaption></figure>
       </div>
 
-      <details class="reflect reveal">
+      <details class="reflect reveal" open>
         <summary>Reflection<span>What I learned, and how it connects</span></summary>
         <div class="reflect-body">
-          <p>Most of what I've built has been for people tech usually skips: Pebble for nonverbal students, PiecesOfThem for families of children with a rare disease, CommunityFlow AI for hospital staff. As co-chair of the Student AI Symposium I helped put on an event for 150+ people, then wrote a playbook, funded by OpenAI, so students at other universities could run their own. Eco Stylist carries the same idea into fashion: borrowing and re-styling what you own makes looking put-together possible without spending money.</p>
-          <p><mark class="todo">reflection on the retirement home: what I did there, who I met, and how it shaped my sense of responsibility as an engineer</mark></p>
+          <p>Every hackathon I entered, I ended up building for someone in a hard moment. Pebble gave nonverbal students a way to choose their own words. PiecesOfThem was for parents of children with Sanfilippo syndrome, a rare disease: it turns their voice memos and journals into clinical evidence, so what they see at home is taken seriously. CommunityFlow AI was for hospital staff whose requests kept getting lost between forms, email and Excel. None of these started from a technology. <strong>They started from a person who was being left out.</strong></p>
+          <p>Service also meant opening doors on my own campus. As VP of the Kahlert Technology Initiative I brought leaders from Lucid, Adobe, Zions, DeepSee.ai and NVIDIA to the U so students could hear from them and meet them in person. As co-chair of the Student AI Symposium I helped run an event for 150+ people, then wrote a playbook, funded by OpenAI, so students at other universities could run their own. As an AI intern with the One-U Responsible AI Initiative I prototyped the university's chatbot, so students can get answers without knowing which office to ask. Eco Stylist carries the same care into fashion: borrowing and re-styling what you own makes looking put-together possible without spending money.</p>
         </div>
       </details>
     </section>
@@ -535,7 +515,7 @@
         </div>
       </div>
 
-      <details class="reflect reveal">
+      <details class="reflect reveal" open>
         <summary>Closing reflection<span>The program as a whole</span></summary>
         <div class="reflect-body">
           <p>GCSP asked me to pick one problem and keep coming back to it, and that changed how I build. Research taught me retrieval: answer from what's real before you generate anything new. Consulting and FinTech taught me viability: an idea has to work for the people paying for it. Art and accessibility taught me care: the person using the tool stays in charge. Service taught me who gets left out. Eco Stylist is where they meet: an app that helps people wear what they already own, built closet-first because our users told us to.</p>
@@ -543,7 +523,7 @@
         </div>
       </details>
 
-      <details class="reflect reveal">
+      <details class="reflect reveal" open>
         <summary>Archive<span>Before the U</span></summary>
         <div class="reflect-body archive-grid">
           <div><h4>Hoga Kal Sunehra</h4><p>National TV singing honor, 2020</p></div>
