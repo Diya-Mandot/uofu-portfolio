@@ -26,6 +26,8 @@ Uses `devday-team.jpg`, `kahlert-karl-sun.jpg`, `kahlert-william-barkley.jpg`, `
 | `eco-additem.jpg` | ✅ | Add-item form ("Inside Eco Stylist" screens row) |
 | `eco-architecture.png` | ✅ | System architecture diagram (Beta deck) |
 | `eco-borrow.jpg` | ✅ | Borrow-from-friends screen (cropped from poster; not currently used on the page) |
+| `rare-disease-poster.jpg` | ✅ | Diya with her rare-disease RAG / PiecesOfThem poster (Research photo pair, left, above the Eco Stylist screens) |
+| `poster-day-prachi.jpg` | ✅ | Diya with Prachi Aswani, fellow student presenter, same poster day (Research photo pair, right) |
 | `devday-team.jpg` | ✅ | Codex DevDay Utah group photo (big tile in the "Along the way" gallery). |
 | `ai-convergence.jpg` | ⬜ | Presenting rare-disease RAG research at Utah AI Convergence |
 | `biographrag.png` | ⬜ | BioGraphRAG screenshot, slide, or the Nebula Graph post |
