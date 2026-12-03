@@ -77,6 +77,7 @@ Uses `devday-team.jpg`, `kahlert-karl-sun.jpg`, `kahlert-william-barkley.jpg`, `
 | `kahlert-impact.jpg` | ✅ | Kahlert Impact Prize recipients group. Not on the page now: replaced by the photo below. |
 | `kahlert-impact-diya.jpg` | ✅ | Diya receiving the Kahlert Impact Prize (Service photo row, middle) |
 | `symposium-team.jpg` | ✅ | Diya with the Student AI Symposium organizing team (Service photo grid, first). Small source (570px). |
+| `tech-moms.jpg` | ✅ | Tech Moms logo (Service, small thumbnail on the Tech Moms entry) |
 | `india.jpg` | ✅ | Diya in India, blue painted window frames (Multicultural, portrait photo before the reflection). Location not confirmed, so the caption just says India. |
 | `pebble-group.jpg` | ✅ | Minds & Machines hackathon group photo |
 
