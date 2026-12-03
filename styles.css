@@ -1886,3 +1886,25 @@ body { overflow-x: hidden; }
 .project-featured .ptag--award { color: #E8C4C0; background: rgba(217,184,181,.16); }
 .project-featured .hack-link { color: #E8C4C0; }
 .project-featured .hack-link:hover { color: #FFFFFF; }
+
+/* ── presenting: one big line per mindset to talk from while scrolling ── */
+.cue {
+  position: relative;
+  font: italic 500 clamp(1.9rem, 1.3rem + 2.2vw, 2.9rem)/1.15 var(--font-serif);
+  color: var(--text); letter-spacing: -0.01em;
+  max-width: 24ch; margin: 4rem 0 0; padding-left: 1.5rem;
+  border-left: 3px solid var(--accent);
+}
+@media (min-width: 761px) { .cue { margin-left: calc(9.5rem + 1.75rem - 1.5rem - 3px); } }
+/* snappier reveal so scrolling while talking never shows blank space */
+.js .reveal { transform: translateY(12px); transition: opacity .45s var(--ease), transform .45s var(--ease); }
+
+/* ── story: a hand-off line at the end of each mindset, leading into the next ── */
+.bridge {
+  margin: 4.5rem auto 0; max-width: 34ch; text-align: center;
+  font: italic 400 1.35rem/1.5 var(--font-quote); color: var(--text-mid);
+}
+.bridge::after {
+  content: '↓'; display: block; margin-top: .75rem;
+  font: normal 400 1.1rem/1 var(--font); color: var(--accent);
+}

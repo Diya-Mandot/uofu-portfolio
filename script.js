@@ -31,7 +31,7 @@ var revealObserver = new IntersectionObserver(function (entries) {
       revealObserver.unobserve(entry.target);
     }
   });
-}, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+}, { threshold: 0, rootMargin: '0px 0px 12% 0px' });  /* fires just before it scrolls in, so nothing is blank mid-talk */
 document.querySelectorAll('.reveal').forEach(function (el) { revealObserver.observe(el); });
 document.querySelectorAll('#hero .reveal').forEach(function (el, i) {
   setTimeout(function () { el.classList.add('visible'); }, 80 + i * 100);

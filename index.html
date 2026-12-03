@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,700;1,400;1,500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
   <!-- bump ?v= on both files after editing them -->
-  <link rel="stylesheet" href="styles.css?v=17" />
+  <link rel="stylesheet" href="styles.css?v=19" />
 </head>
 <body>
   <a class="skip-link" href="#intro">Skip to content</a>
@@ -138,9 +138,9 @@
         <div class="about-text">
           <span class="section-label reveal">Introduction</span>
           <h2 class="h2 reveal" style="margin-top:.75rem">A closet full of clothes <em>and nothing to wear.</em></h2>
-          <p class="body reveal">I'm Diya Mandot, a Computer Science student in the John and Marcia Price College of Engineering, with a second focus in Financial Technology at the Eccles School of Business and the Honors College. I graduate this fall.</p>
-          <p class="body reveal">Almost everyone has said it: I have a closet full of clothes and nothing to wear. The usual answer is to buy more, and fashion is a big source of textile waste. To me, <strong>Sustainability</strong> means helping people use what they own and buy less. <strong>Joy of Living</strong> means making getting dressed easier, more personal and more fun.</p>
-          <p class="body reveal">My mom was a textile designer and my dad works in tech. I ended up somewhere in between: someone who builds things and can't stop thinking about how they look and feel. I joined GCSP in October 2023 under Cybersecurity, and later defined my own challenge in Sustainability + Joy of Living.</p>
+          <p class="body reveal">I'm Diya. I study Computer Science in the John and Marcia Price College of Engineering, with a Financial Technology focus at the Eccles School of Business, and I'm in the Honors College. I graduate this fall.</p>
+          <p class="body reveal">You know the feeling. A closet full of clothes, and nothing to wear. The easy fix is to buy something new, and that's a big part of why fashion wastes so much textile. My challenge sits across two Grand Challenge themes. <strong>Sustainability</strong>, for me, means helping people use what they already have and buy less. <strong>Joy of Living</strong> means getting dressed should feel easier, more personal and more fun.</p>
+          <p class="body reveal">My mom was a textile designer. My dad works in tech. I got a bit of both, I think, because I can't build anything without caring how it looks and feels. I joined GCSP in October 2023 under Cybersecurity. When it came time to write my own challenge, I picked something closer to home: what we wear, and why we keep buying more. The rest of this page is how that played out over three years.</p>
         </div>
         <div class="card facts-card reveal">
           <h3>At a glance</h3>
@@ -229,7 +229,7 @@
       <div class="section-header reveal">
         <span class="section-label"><span class="num">01</span>Talent / Research</span>
         <h2 class="h2">Retrieval first, <em>recommendation second.</em></h2>
-        <p class="body">My research is AI that answers from real data instead of guessing. Eco Stylist points that idea at a closet: it retrieves what you already own before it suggests anything new.</p>
+        <p class="body">Most of my research is about getting AI to answer from real data instead of guessing. Eco Stylist does the same thing with a closet.</p>
       </div>
 
       <div class="projects-grid mindset-lists">
@@ -287,13 +287,16 @@
         </div>
       </div>
 
+      <p class="cue reveal">If it can style you from your own clothes, those clothes keep getting worn.</p>
+
       <details class="reflect reveal" open>
         <summary>Reflection<span>What I learned, and how it connects</span></summary>
         <div class="reflect-body">
-          <p>My research is retrieval-augmented generation: AI that answers from real data instead of guessing. From BioGraphRAG and rare-disease work to RAG evaluation at WGU, the lesson kept repeating: a model is only as good as what it retrieves. Eco Stylist uses that idea on a closet. Each item becomes a vector, so the app retrieves what you own before it suggests anything new. <strong>Retrieval first, recommendation second. That is how clothes stay in use.</strong></p>
-          <p>Building it taught me where AI belongs. In our formative study, 13 of 16 users said AI felt forced into places that didn't need it, so we moved from AI-first to closet-first. The best protection against over-trusting AI turned out to be structural: the AI fills only fields you haven't touched, leaves a field blank rather than guess, and always lets you fall back to your own photo. My honors thesis, mentored by John De St Germain, turns that into a research question.</p>
+          <p>Almost all of my research has been some version of the same problem. BioGraphRAG, the rare-disease work, the RAG evaluations I ran at WGU: every time, the model was only as good as what it could look up, and no amount of clever prompting fixed bad retrieval. So that's where Eco Stylist starts. Every item in your closet becomes a vector, and the app searches what you own before it suggests anything new. If it can style you from your own clothes, those clothes keep getting worn.</p>
+          <p>The harder lesson was about where AI shouldn't go. In our formative study, 13 of 16 people told us the AI felt forced into places that didn't need it. We listened. The app went from AI-first to closet-first, which meant rethinking most of the screens we already had. Now the AI only fills in fields you haven't touched. It leaves a field blank when it isn't sure, and you can always use your own photo instead. My honors thesis, mentored by John De St Germain, takes that worry and tests it: does a polished app make people miss the AI's mistakes?</p>
         </div>
       </details>
+      <p class="bridge reveal">Research taught me how to make the AI right. It didn't tell me whether anyone would want to use it.</p>
     </section>
 
     <!-- ══════════════ 02 · MULTIDISCIPLINARY ══════════════ -->
@@ -301,7 +304,7 @@
       <div class="section-header reveal">
         <span class="section-label"><span class="num">02</span>Multidisciplinary</span>
         <h2 class="h2">If it doesn't feel good, <em>nobody opens it twice.</em></h2>
-        <p class="body">Sustainable fashion is a behavior problem. Consulting, design and accessibility work taught me to build for how people actually behave.</p>
+        <p class="body">Getting people to wear what they own is about habits, not tech. Consulting, design and accessibility work taught me to start with how people actually behave.</p>
       </div>
 
       <div class="symposium-card reveal">
@@ -340,13 +343,16 @@
         <figure class="reveal"><div class="ph-wrap"><div class="ph"><b>Diya's paintings</b><code>paintings.jpg</code></div><img src="images/paintings.jpg" alt="Two of Diya's acrylic portraits hanging on a wall" loading="lazy" onerror="this.hidden=true" /></div><figcaption>Two of my acrylic portraits</figcaption></figure>
       </div>
 
+      <p class="cue reveal">The AI suggests. You decide.</p>
+
       <details class="reflect reveal" open>
         <summary>Reflection<span>What I learned, and how it connects</span></summary>
         <div class="reflect-body">
-          <p>As a Goff Scholar I consulted for Korn Ferry, Pantry Products, Make Salt Lake and the West High School Clinic on revenue growth and operations. At Zions I worked on audit and access management, and as an Adobe consultant I ran workshops to get people on campus using the tools. Across all three, the question was rarely "does it work?" It was "will people use it, and does it fit how they already work?"</p>
-          <p>Pebble made that concrete. For a nonverbal student, an AI that speaks for them takes their voice away, so our rule was simple: <strong>the AI suggests, the student chooses.</strong> Eco Stylist follows the same rule: it suggests an outfit, and you decide. Sustainable fashion is a behavior problem. If the app doesn't feel good to use, nobody opens it twice.</p>
+          <p>I've worked in very different rooms. As a Goff Scholar I consulted for Korn Ferry, Pantry Products, Make Salt Lake and the West High School Clinic on revenue and operations. At Zions I worked on audit and access management, and as an Adobe consultant I ran workshops to get people on campus actually using the tools. In all three, people rarely asked if something worked. They asked if anyone would use it, and if it fit the way they already did things.</p>
+          <p>Pebble is where it clicked. If you're a nonverbal student and an AI speaks for you, it's taken your voice. So we had one rule. The AI suggests, the student chooses. Eco Stylist works the same way. It suggests an outfit, and you decide. Getting dressed is personal, and if the app doesn't feel good to open, nobody's going to open it twice.</p>
         </div>
       </details>
+      <p class="bridge reveal">People using it is one thing. It also has to pay for itself, without selling more clothes.</p>
     </section>
 
     <!-- ══════════════ 03 · BUSINESS ══════════════ -->
@@ -354,7 +360,7 @@
       <div class="section-header reveal">
         <span class="section-label"><span class="num">03</span>Viable Business / Entrepreneurship</span>
         <h2 class="h2">A business that works <em>without selling more.</em></h2>
-        <p class="body">Eco Stylist has to work as a business without selling more clothes. Every competition taught me to check the idea with real people before building it.</p>
+        <p class="body">Eco Stylist has to make money without getting anyone to buy more clothes. Competitions taught me to test an idea on real people before I build it.</p>
       </div>
 
       <div class="symposium-card reveal">
@@ -380,13 +386,16 @@
         </ul></div>
       </div>
 
+      <p class="cue reveal">The hardest bug to fix is building the wrong thing.</p>
+
       <details class="reflect reveal" open>
         <summary>Reflection<span>What I learned, and how it connects</span></summary>
         <div class="reflect-body">
-          <p>Our first Red Rocks idea was all AI and dashboards. One call with the program's director rewrote it, it won first place, and Red Rocks leadership wants to explore making it real. The lesson I keep: <strong>the hardest bug to fix is building the wrong thing.</strong></p>
-          <p>Eco Stylist taught me the same lesson. Our testers cared more about understanding their own closet than about AI, so closet insights moved to the front and AI became optional. It also has a harder business problem than most apps: it has to work without selling more clothes. So the model follows the same order the app does: your closet first, then borrowing, then pre-loved, and buying new last. The thrift partner model earns when a shopper's closet gap becomes a secondhand sale, not a new one.</p>
+          <p>Our first idea for Red Rocks was all AI and dashboards. Then we got on one call with the program's director, and by the end of it most of that was gone, replaced by an idea about local businesses and athletes that we'd never have reached on our own. What we built instead won first place, and Red Rocks leadership wants to explore making it real. I keep coming back to that. The hardest bug to fix is building the wrong thing.</p>
+          <p>Same with Eco Stylist. Our testers cared more about understanding their own closet than about AI, so closet insights moved to the front and the AI became optional. The business side is harder than most apps, because it can't make money by getting people to shop more. So it follows the same order the app does. Your closet first, then borrowing from friends, then pre-loved, and buying new last. Our thrift partner model only earns when a gap in someone's closet gets filled secondhand.</p>
         </div>
       </details>
+      <p class="bridge reveal">And the people it's for don't all dress, shop or share the way I do.</p>
     </section>
 
     <!-- ══════════════ 04 · MULTICULTURALISM ══════════════ -->
@@ -394,7 +403,7 @@
       <div class="section-header reveal">
         <span class="section-label"><span class="num">04</span>Multiculturalism</span>
         <h2 class="h2">Many cultures <em>already re-wear.</em></h2>
-        <p class="body">Many cultures already re-wear, alter, hand down and share clothes. A styling app should learn from that.</p>
+        <p class="body">In a lot of cultures, re-wearing, altering, handing down and sharing clothes is just normal. A styling app should learn from that.</p>
       </div>
 
       <div class="symposium-card reveal">
@@ -425,13 +434,16 @@
         </ul></div>
       </div>
 
+      <p class="cue reveal">Not every outfit has to be a new purchase.</p>
+
       <details class="reflect reveal" open>
         <summary>Reflection<span>What I learned, and how it connects</span></summary>
         <div class="reflect-body">
-          <p>I grew up in Bangalore, finished high school in Utah and speak five languages. At the U I built an app through TECHNOVATION Girls with teammates in Texas and California and a mentor from Amazon, and as a Resident Advisor I look after a full floor of residents from different backgrounds. Many cultures already re-wear, alter, hand down and share clothes, and a styling app should learn from that rather than treat every outfit as a new purchase.</p>
-          <p>That is why "Borrow, don't buy" is a core feature of Eco Stylist and not an add-on. Sharing clothes between friends is an old habit in many cultures; the app just makes it easy to see what a friend has and ask for it. Our testers also pushed hard for control over who sees their closet, so privacy settings became a flagship part of the social side. Designing for people whose habits differ from mine meant asking them first, not assuming.</p>
+          <p>I grew up in Bangalore, finished high school in Utah, and speak five languages. At the U I built an app through TECHNOVATION Girls with teammates in Texas and California and a mentor from Amazon. As a Resident Advisor, I look after a whole floor of people from different backgrounds. In a lot of cultures, clothes get re-worn, altered, handed down and borrowed all the time. Not every outfit has to be a new purchase, and a styling app shouldn't act like it is.</p>
+          <p>That's why "Borrow, don't buy" was part of Eco Stylist from the start. Sharing clothes with friends is an old habit, and the app just makes it easier to see what your friend has and ask for it. Our testers also pushed hard for control over who sees their closet, so privacy settings became a big part of the social side. Designing for people whose habits aren't mine meant asking first. Every time.</p>
         </div>
       </details>
+      <p class="bridge reveal">Asking people first kept leading me to the ones who usually don't get asked.</p>
     </section>
 
     <!-- ══════════════ 05 · SERVICE ══════════════ -->
@@ -439,7 +451,7 @@
       <div class="section-header reveal">
         <span class="section-label"><span class="num">05</span>Social Consciousness</span>
         <h2 class="h2">Looking put-together <em>shouldn't cost money.</em></h2>
-        <p class="body">Borrowing and re-styling what you own makes looking put-together possible without spending money.</p>
+        <p class="body">If you can borrow and re-style what you already have, looking put-together doesn't have to cost anything.</p>
       </div>
 
       <div class="symposium-card reveal">
@@ -478,13 +490,16 @@
         <figure class="reveal"><div class="ph-wrap"><div class="ph"><b>Kahlert Impact Prize</b><code>kahlert-impact.jpg</code></div><img src="images/kahlert-impact.jpg" alt="Kahlert Impact Prize recipients with faculty" loading="lazy" onerror="this.hidden=true" /></div><figcaption>Kahlert Impact Prize recipients</figcaption></figure>
       </div>
 
+      <p class="cue reveal">None of them started from a technology. They started from a person.</p>
+
       <details class="reflect reveal" open>
         <summary>Reflection<span>What I learned, and how it connects</span></summary>
         <div class="reflect-body">
-          <p>Every hackathon I entered, I ended up building for someone in a hard moment. Pebble gave nonverbal students a way to choose their own words. PiecesOfThem was for parents of children with Sanfilippo syndrome, a rare disease: it turns their voice memos and journals into clinical evidence, so what they see at home is taken seriously. CommunityFlow AI was for hospital staff whose requests kept getting lost between forms, email and Excel. None of these started from a technology. <strong>They started from a person who was being left out.</strong></p>
-          <p>Service also meant opening doors on my own campus. As VP of the Kahlert Technology Initiative I brought leaders from Lucid, Adobe, Zions, DeepSee.ai and NVIDIA to the U so students could hear from them and meet them in person. As co-chair of the Student AI Symposium I helped run an event for 150+ people, then wrote a playbook, funded by OpenAI, so students at other universities could run their own. As an AI intern with the One-U Responsible AI Initiative I prototyped the university's chatbot, so students can get answers without knowing which office to ask. Eco Stylist carries the same care into fashion: borrowing and re-styling what you own makes looking put-together possible without spending money.</p>
+          <p>Looking back, every hackathon I did was for someone going through something hard. Pebble gave nonverbal students a way to choose their own words. PiecesOfThem was for parents of kids with Sanfilippo syndrome, a rare disease. It turns their voice memos and journals into clinical evidence, so what they notice at home gets taken seriously. CommunityFlow AI was for hospital staff whose requests kept falling through the cracks between forms, email and Excel. None of them started from a technology. They started from a person.</p>
+          <p>I wanted to open doors on my own campus too. As VP of the Kahlert Technology Initiative, I brought leaders from Lucid, Adobe, Zions, DeepSee.ai and NVIDIA to the U so students could meet them in person. I co-chaired the Student AI Symposium for 150+ people, then wrote a playbook, funded by OpenAI, so students at other schools can run their own. And as an AI intern with the One-U Responsible AI Initiative, I prototyped the university's chatbot. Eco Stylist comes from the same place. Looking put-together shouldn't depend on how much you can spend.</p>
         </div>
       </details>
+      <p class="bridge reveal">So here's where it all ends up.</p>
     </section>
 
     <!-- ══════════════ CLOSING ══════════════ -->
@@ -492,7 +507,7 @@
       <div class="section-header reveal">
         <span class="section-label">Closing reflection</span>
         <h2 class="h2">The hardest bug is building <em>the wrong thing.</em></h2>
-        <p class="body">Each mindset gave me one piece of how to build the right thing.</p>
+        <p class="body">Each mindset taught me a piece of how to build the right thing.</p>
       </div>
       <div class="threads">
         <div class="glance-stat thread reveal"><span class="glance-cat">Research</span><strong>retrieval</strong><span>answer from what's real first</span></div>
@@ -518,8 +533,9 @@
       <details class="reflect reveal" open>
         <summary>Closing reflection<span>The program as a whole</span></summary>
         <div class="reflect-body">
-          <p>GCSP asked me to pick one problem and keep coming back to it, and that changed how I build. Research taught me retrieval: answer from what's real before you generate anything new. Consulting and FinTech taught me viability: an idea has to work for the people paying for it. Art and accessibility taught me care: the person using the tool stays in charge. Service taught me who gets left out. Eco Stylist is where they meet: an app that helps people wear what they already own, built closet-first because our users told us to.</p>
-          <p>The program changed what I think engineering is. I used to measure a project by what it could do; now I measure it by whether people use it and whether it leaves them in charge. I learned to throw away a working design when users showed me a better one, as we did when we turned off web matching in Eco Stylist. Next, I want to test those ideas properly by running my thesis's trust study, and carry them into every product I work on.</p>
+          <p>GCSP asked me to pick one problem and keep coming back to it for three years, and that changed how I build. Research taught me to answer from what's real before making anything up. Consulting and FinTech made me ask who's paying, and whether it works for them. Art and accessibility taught me to keep the person in charge. Service kept showing me who gets left out. It all ended up in Eco Stylist, an app that helps people wear what they already own, built closet-first because our users asked for it.</p>
+          <p>I used to judge a project by what it could do. Now I care more about whether people actually use it, whether they come back to it, and whether it leaves them in control of the choices that matter to them. I've learned to throw away a working design when users show me a better one, like when we turned off web matching in Eco Stylist. Next, I want to run the trust study from my thesis and find out if I'm right. Then bring all of it into every product I work on.</p>
+          <p>This whole thing started with a closet full of clothes and nothing to wear. I'd like to keep building until that sentence stops being true.</p>
         </div>
       </details>
 
@@ -540,7 +556,7 @@
       <div class="contact-wrap">
         <div class="contact-left reveal">
           <h2 class="h2">Let's <em>connect.</em></h2>
-          <p class="body">Thank you for reading. If you're working on fashion, sustainability or AI that keeps people in charge, I'd love to hear from you.</p>
+          <p class="body">Thanks for reading! If you're working on fashion, sustainability, or AI that keeps people in charge, I'd really love to hear from you.</p>
           <div class="contact-links">
             <a href="https://www.linkedin.com/in/diya-mandot/" target="_blank" rel="noopener" class="contact-btn">
               <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
@@ -571,6 +587,6 @@
     <figure><img id="overlayImg" src="data:," alt="" /><figcaption id="overlayCap"></figcaption></figure>
   </div>
 
-  <script src="script.js?v=5"></script>
+  <script src="script.js?v=6"></script>
 </body>
 </html>
