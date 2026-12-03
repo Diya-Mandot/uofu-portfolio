@@ -1908,3 +1908,12 @@ body { overflow-x: hidden; }
   content: '↓'; display: block; margin-top: .75rem;
   font: normal 400 1.1rem/1 var(--font); color: var(--accent);
 }
+
+/* ── GCSP theme tags under each mindset kicker ── */
+.theme-tags { display: flex; flex-wrap: wrap; gap: .4rem; margin: .1rem 0 .9rem; }
+.theme-tag {
+  display: inline-flex; align-items: center; gap: .4rem;
+  font-size: var(--fs-label); font-weight: 600; letter-spacing: .02em; color: var(--text-mid);
+  border: 1px solid var(--divider); border-radius: 100px; padding: .2rem .65rem;
+}
+.theme-tag .theme-dot { width: 7px; height: 7px; border-radius: 50%; display: inline-block; margin: 0; }
