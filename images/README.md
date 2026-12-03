@@ -49,6 +49,7 @@ Uses `devday-team.jpg`, `kahlert-karl-sun.jpg`, `kahlert-william-barkley.jpg`, `
 |---|---|---|
 | `red-rocks.jpg` | ✅ | First Place Winners sign, Red Rocks AI Innovation Challenge |
 | `rock-the-routine-model.png` | ⬜ | Screenshot of the Rock the Routine 3-year financial model |
+| `voltvault.jpg` | ✅ | VoltVault team, 3rd place, Energy & Climate Solutions Hackathon, Wilkes Center, Feb 2026 (Business, wide photo before the reflection) |
 | `rock-the-routine-guide.jpg` | ✅ | First page of the Rock the Routine feature guide |
 | `piecesofthem.jpg` | ✅ | 1st place certificate, University of Utah × OpenAI hackathon |
 | `communityflow.jpg` | ✅ | Team photo, Intermountain Health hackathon (CommunityFlow AI) |
@@ -73,7 +74,9 @@ Uses `devday-team.jpg`, `kahlert-karl-sun.jpg`, `kahlert-william-barkley.jpg`, `
 | `ai-symposium.jpg` | ✅ | Speakers and organizers, Student AI Symposium |
 | `symposium-playbook.jpg` | ✅ | First page of the Student AI Symposium Playbook proposal for OpenAI |
 | `swe.jpg` | ⬜ | Society of Women Engineers event |
-| `kahlert-impact.jpg` | ✅ | Kahlert Impact Prize recipients (Service photo pair) |
+| `kahlert-impact.jpg` | ✅ | Kahlert Impact Prize recipients group. Not on the page now: replaced by the photo below. |
+| `kahlert-impact-diya.jpg` | ✅ | Diya receiving the Kahlert Impact Prize (Service photo row, middle) |
+| `india.jpg` | ✅ | Diya in India, blue painted window frames (Multicultural, portrait photo before the reflection). Location not confirmed, so the caption just says India. |
 | `pebble-group.jpg` | ✅ | Minds & Machines hackathon group photo |
 
 ## Closing
